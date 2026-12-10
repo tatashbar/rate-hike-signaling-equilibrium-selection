@@ -1,0 +1,20 @@
+newton 0 |F| 4.709e-05 3.1s tthhhhhhhhhhhhhh
+newton 1 |F| 4.319e-11 2.9s tthhhhhhhhhhhhhh
+newton 2 |F| 3.331e-16 2.5s tthhhhhhhhhhhhhh
+saved x_J16_K40_a500_9_kap3o1000_rho4o5_sig1.npy
+Pi(p)/p: [0.004794 0.004794 0.004795 0.004795 0.004795 0.004795 0.004795 0.004795
+ 0.004795 0.004795 0.004795 0.004795 0.004795 0.004795 0.004795 0.004795]
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/research/signaling-hikes/status-table/nonlinear_r9/cert/krawczyk.py", line 19, in <module>
+    X=IA(_dn(x-r),_up(x+r)); FX,JX,info=M.F(X,xmid=x)
+                                        ~~~^^^^^^^^^^
+  File "/mnt/attach/project-files/research/signaling-hikes/status-table/nonlinear_r9/cert/mn13.py", line 265, in F
+    a_,b_,kd,m0,inf=s.stage(Pd,j,Pm); Pu.append(a_[0] if a_.v.lo.shape else a_); Xu.append(b_[0] if b_.v.lo.shape else b_); inf.update(kind=kd,m0=m0); info.append(inf)
+                    ~~~~~~~^^^^^^^^^
+  File "/mnt/attach/project-files/research/signaling-hikes/status-table/nonlinear_r9/cert/mn13.py", line 232, in stage
+    vs=s.v_path(v0[0] if v0.v.lo.ndim>0 and v0.v.lo.shape!=() else v0,A,Dl)
+  File "/mnt/attach/project-files/research/signaling-hikes/status-table/nonlinear_r9/cert/mn13.py", line 175, in v_path
+    if not (L.lo>0 and L.hi<float(s.vmax.lo)): raise ValueError('v enclosure leaves the band at step %d'%k)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: v enclosure leaves the band at step 1
+EXIT 1

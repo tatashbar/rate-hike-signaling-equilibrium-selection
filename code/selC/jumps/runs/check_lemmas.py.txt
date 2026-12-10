@@ -1,0 +1,4 @@
+symbolic identities 1-8: OK
+disagreements: Lemma 5 says deleted but no GRID type covers (continuum coverers lie between grid points): 102; Lemma 5 says survives but a grid type covers: 0
+IC profiles used: 200
+Lemma 5 vs brute-force D1 (grid types, grid beliefs): agree 79741, disagree 102, not covered by Lemma 5 5054

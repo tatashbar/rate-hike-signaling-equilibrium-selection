@@ -1,0 +1,1 @@
+{"fail_intervals": [], "fail_measure": 0, "rho": 0.5, "f": 1.08, "Np": 31, "K": 321, "r": 7e-06, "x": "kc2_x2_0.5_1.08.npy", "p_cells_initial": 160, "depth_limit": 14, "m_cells_per_side": 1500, "cells_passed": 244, "node_cells": 8, "max_depth_used": 3, "failures": 0, "fail_examples": [], "Dglob": [1.0084898800454705, 1.0234146052019213], "secs": 50, "all_priors_ok": true}

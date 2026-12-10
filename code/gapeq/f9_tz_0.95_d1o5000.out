@@ -1,0 +1,6 @@
+f9_tz f=0.95 psi_hat=15723101/320819132 q=120805681/557894992; ball delta=1/5000 about Pi_L, M=1/100 (scaled units)
+  Dl in [0.9932845801, 0.9948685801]; lambda in [0.9933729965, 0.9949204459]; c_- = 0.00513142
+  Lambda1: BOUND4 interval closed form 136.255 ; TZ1'(i) Phi_D,hi/B_lo = 0.98000524
+  B_lo = 1.0204935, g' = 150.96273, ell1 = 0.219826, T_tz = 1.0082907
+  through-zero row: qN_c 0.207863 + (1-q)[0.391029, 0.183565, 0.0169611] = 0.79941773  (< 1: True)
+  through-zero ||S(P)''|| <= 0.00667153 vs M = 0.01 (ok: True)

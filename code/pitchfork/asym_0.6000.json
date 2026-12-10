@@ -1,0 +1,33 @@
+{
+ "f": 0.6,
+ "c": 0.1,
+ "res": 1.6653345369377348e-16,
+ "Pi0": 0.07704588062082501,
+ "X0": 0.00889524083326122,
+ "Pi_range": [
+  -0.07417986010489892,
+  0.22566097752649786
+ ],
+ "dist_to_odd": 0.07861519090257106,
+ "asymmetry": 0.15409176124165003,
+ "specrad_DT_at_xa": 0.9746597013059365,
+ "cert_xa": {
+  "ok": true,
+  "r": 3e-12,
+  "lhs": 2.9776740308006897e-12,
+  "kinds": "ttttthhhhhhhhhhhhhhhhhhhhhhhhhhh",
+  "counts_not_canonical": []
+ },
+ "cert_Rxa": {
+  "ok": true,
+  "r": 1e-11,
+  "lhs": 5.720425471371441e-12,
+  "kinds": "lllllllllllllllllllllllllllttttt",
+  "counts_not_canonical": []
+ },
+ "cert_odd": {
+  "ok": false
+ },
+ "separated": false,
+ "secs": 119.99010491371155
+}

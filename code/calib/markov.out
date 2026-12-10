@@ -1,0 +1,57 @@
+iid check s=0.200 rho=0.8 q=0.1000: Markov D=0.233875099647, iid D=0.233875099647, diff=0.0
+iid check s=0.500 rho=0.6 q=0.3000: Markov D=0.72628181124, iid D=0.72628181124, diff=0.0
+iid check s=0.333 rho=0.8 q=0.0202: Markov D=0.34447493722, iid D=0.34447493722, diff=0.0
+rho=0.5: qC_bar = 1/lambda_max(M) = 1.4658; det(I - 0.9444 M) = +0.23382
+rho=0.8: qC_bar = 1/lambda_max(M) = 0.9161; det(I - 0.9444 M) = -0.01396
+rho=0.9: qC_bar = 1/lambda_max(M) = 0.8144; det(I - 0.9444 M) = -0.06123
+
+s=0.070 rho=0.8 a=1 qU=0.0202 D_M=0.2560 qC_bar=0.9161
+  qC=0.0202: D=0.0720 (D<D_M) u=0.5674 psiU=0.00358 psi_c=0.1037 chi_c=1.0088 psiC=0.0036 chiC=0.0074
+  qC=0.2500: D=0.0731 (D<D_M) u=0.5684 psiU=0.00555 psi_c=0.1609 chi_c=1.2766 psiC=0.0420 chiC=0.3038
+  qC=0.5000: D=0.0759 (D<D_M) u=0.5709 psiU=0.01069 psi_c=0.3092 chi_c=1.8496 psiC=0.1569 chiC=0.9051
+  qC=0.7500: D=0.0887 (D<D_M) u=0.5819 psiU=0.03367 psi_c=0.9667 chi_c=3.8960 psiC=0.7286 chiC=2.8914
+  qC=0.8500: D=0.1228 (D<D_M) u=0.6105 psiU=0.09527 psi_c=2.6815 chi_c=8.7132 psiC=2.2855 chiC=7.3559
+  qC=0.9000: D=0.3236 (D>=D_M) u=0.7542 psiU=0.45742 psi_c=11.4574 chi_c=32.7232 psiC=10.3348 chiC=29.3192
+  qC=0.9100: no zero on (s,1)
+  qC=0.9150: no zero on (s,1)
+
+s=0.200 rho=0.8 a=1 qU=0.0202 D_M=0.3600 qC_bar=0.9161
+  qC=0.0202: D=0.2061 (D<D_M) u=0.6746 psiU=0.00388 psi_c=0.1040 chi_c=1.0096 psiC=0.0039 chiC=0.0081
+  qC=0.2500: D=0.2095 (D<D_M) u=0.6771 psiU=0.00603 psi_c=0.1614 chi_c=1.2778 psiC=0.0425 chiC=0.3048
+  qC=0.5000: D=0.2184 (D<D_M) u=0.6835 psiU=0.01165 psi_c=0.3103 chi_c=1.8523 psiC=0.1579 chiC=0.9075
+  qC=0.7500: D=0.2591 (D<D_M) u=0.7120 psiU=0.03734 psi_c=0.9716 chi_c=3.9090 psiC=0.7332 chiC=2.9030
+  qC=0.8500: D=0.3774 (D>=D_M) u=0.7869 psiU=0.11199 psi_c=2.7142 chi_c=8.8007 psiC=2.3158 chiC=7.4351
+  qC=0.9000: no zero on (s,1)
+  qC=0.9100: no zero on (s,1)
+  qC=0.9150: no zero on (s,1)
+
+s=0.333 rho=0.8 a=1 qU=0.0202 D_M=0.4667 qC_bar=0.9161
+  qC=0.0202: D=0.3445 (D<D_M) u=0.7671 psiU=0.00422 psi_c=0.1044 chi_c=1.0104 psiC=0.0042 chiC=0.0088
+  qC=0.2500: D=0.3507 (D<D_M) u=0.7709 psiU=0.00657 psi_c=0.1620 chi_c=1.2793 psiC=0.0430 chiC=0.3060
+  qC=0.5000: D=0.3670 (D<D_M) u=0.7808 psiU=0.01277 psi_c=0.3115 chi_c=1.8554 psiC=0.1591 chiC=0.9102
+  qC=0.7500: D=0.4446 (D<D_M) u=0.8248 psiU=0.04215 psi_c=0.9781 chi_c=3.9260 psiC=0.7393 chiC=2.9181
+  qC=0.8500: D=0.7431 (D>=D_M) u=0.9535 psiU=0.15520 psi_c=2.7988 chi_c=9.0269 psiC=2.3941 chiC=7.6395
+  qC=0.9000: no zero on (s,1)
+  qC=0.9100: no zero on (s,1)
+  qC=0.9150: no zero on (s,1)
+
+grid s,rho,D,qC<qC_bar (a=1): d psi_c/d qC <= 0 at 11919 of 122740 points
+
+s=0.070 rho=0.8: zero reaches D_M at qC=0.8951
+s=0.200 rho=0.8: zero reaches D_M at qC=0.8441
+s=0.333 rho=0.8: zero reaches D_M at qC=0.7721
+s=0.500 rho=0.8: zero reaches D_M at qC=0.6353
+
+data qU=2/99, qC=34/36, a=1:
+rho=0.30 qC_bar=2.4431 | s=0.07: D=0.0710 <D_M | s=0.20: D=0.2030 <D_M | s=0.33: D=0.3384 <D_M
+rho=0.35 qC_bar=2.0940 | s=0.07: D=0.0714 <D_M | s=0.20: D=0.2042 <D_M | s=0.33: D=0.3405 <D_M
+rho=0.40 qC_bar=1.8323 | s=0.07: D=0.0720 <D_M | s=0.20: D=0.2059 <D_M | s=0.33: D=0.3434 <D_M
+rho=0.45 qC_bar=1.6287 | s=0.07: D=0.0728 <D_M | s=0.20: D=0.2083 <D_M | s=0.33: D=0.3477 <D_M
+rho=0.50 qC_bar=1.4658 | s=0.07: D=0.0740 <D_M | s=0.20: D=0.2120 <D_M | s=0.33: D=0.3541 <D_M
+rho=0.55 qC_bar=1.3326 | s=0.07: D=0.0759 <D_M | s=0.20: D=0.2178 <D_M | s=0.33: D=0.3643 <D_M
+rho=0.60 qC_bar=1.2215 | s=0.07: D=0.0791 <D_M | s=0.20: D=0.2276 <D_M | s=0.33: D=0.3819 <D_M
+rho=0.65 qC_bar=1.1276 | s=0.07: D=0.0853 <D_M | s=0.20: D=0.2467 <D_M | s=0.33: D=0.4169 <D_M
+rho=0.70 qC_bar=1.0470 | s=0.07: D=0.1005 <D_M | s=0.20: D=0.2953 <D_M | s=0.33: D=0.5105 <D_M
+rho=0.75 qC_bar=0.9772 | s=0.07: D=0.1799 <D_M | s=0.20: D=0.6094 >=D_M | s=0.33: none
+rho=0.80 qC_bar=0.9161 | s=0.07: qC>=qC_bar | s=0.20: qC>=qC_bar | s=0.33: qC>=qC_bar
+rho=0.85 qC_bar=0.8623 | s=0.07: qC>=qC_bar | s=0.20: qC>=qC_bar | s=0.33: qC>=qC_bar

@@ -1,0 +1,52 @@
+{
+ "f": 0.95,
+ "rho": 0.605,
+ "grid": "32/40",
+ "frozen_at": "centre",
+ "float_res": 3.3306690738754696e-16,
+ "full_krawczyk": [
+  [
+   1e-10,
+   false,
+   2.3428674010782737
+  ],
+  [
+   1e-09,
+   false,
+   14.512730207143282
+  ]
+ ],
+ "odd_kraw_normB": 0.0026477226807089397,
+ "r": 6e-12,
+ "odd_krawczyk_ok": true,
+ "kraw_lhs_max": 3.756422522515891e-12,
+ "centre_odd_dev": 5e-324,
+ "counts_not_canonical": [],
+ "kinds": "llllllllllllllltthhhhhhhhhhhhhhh",
+ "sym_kinds": true,
+ "sym_nodes": true,
+ "sym_Wbar": true,
+ "sym_counts": true,
+ "n_frozen_counts": 2,
+ "impl_equiv_test_max": 2.220446049250313e-16,
+ "max_width_DT": 0.0009444296510244948,
+ "odd_float": 0.7437119316189971,
+ "odd_bound": 0.7440194074969311,
+ "odd_k": 2048,
+ "even_float": [
+  1.0050011437795763,
+  0.0
+ ],
+ "even_eig_certified": true,
+ "even_eig_lower": 1.0046370449780755,
+ "even_detail": {
+  "la": 1.0046370449780755,
+  "lb": 1.5046370449967061,
+  "sign_a": -1,
+  "sign_b": 1,
+  "cw_a": 0.9999999973282533,
+  "cw_b": 0.0007652859366642183,
+  "ok": true
+ },
+ "secs": 40.59589409828186
+}

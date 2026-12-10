@@ -1,0 +1,19 @@
+engine band [470241/500000, 14714/15625] ...
+engine: ok True, TV2 mix2 6914.4, A0max 0.083392 [732s]
+ball 1 try 0: D 0.940966206 Q-range D [0.940978000, 0.941001181] q [0.1693195322, 0.1693419837] r 7/250000 theta 0.820838 eta 4.922e-06 etaQ 3.784e-06 lhs 2.6767e-05 ok True glue True [93s]
+ball 2 try 0: D 0.940990019 Q-range D [0.941001181, 0.941024347] q [0.1693419837, 0.1693644191] r 7/250000 theta 0.820888 eta 4.936e-06 etaQ 3.728e-06 lhs 2.6713e-05 ok True glue True [90s]
+ball 3 try 0: D 0.941013084 Q-range D [0.941024347, 0.941047436] q [0.1693644191, 0.1693867783] r 7/250000 theta 0.820936 eta 4.949e-06 etaQ 3.731e-06 lhs 2.6717e-05 ok True glue True [94s]
+ball 4 try 0: D 0.941036074 Q-range D [0.941047436, 0.941070451] q [0.1693867783, 0.1694090642] r 7/250000 theta 0.820987 eta 4.962e-06 etaQ 3.733e-06 lhs 2.6721e-05 ok True glue True [93s]
+ball 5 try 0: D 0.941058990 Q-range D [0.941070451, 0.941093391] q [0.1694090642, 0.1694312759] r 7/250000 theta 0.821036 eta 4.976e-06 etaQ 3.736e-06 lhs 2.6725e-05 ok True glue True [93s]
+ball 6 try 0: D 0.941081832 Q-range D [0.941093391, 0.941116257] q [0.1694312759, 0.1694534143] r 7/250000 theta 0.821085 eta 4.989e-06 etaQ 3.739e-06 lhs 2.6729e-05 ok True glue True [92s]
+ball 7 try 0: D 0.941104599 Q-range D [0.941116257, 0.941139049] q [0.1694534143, 0.1694754796] r 7/250000 theta 0.821134 eta 5.002e-06 etaQ 3.742e-06 lhs 2.6733e-05 ok True glue True [89s]
+ball 8 try 0: D 0.941127293 Q-range D [0.941139049, 0.941161767] q [0.1694754796, 0.1694974716] r 7/250000 theta 0.821182 eta 5.016e-06 etaQ 3.744e-06 lhs 2.6737e-05 ok True glue True [89s]
+ball 9 try 0: D 0.941149913 Q-range D [0.941161767, 0.941184411] q [0.1694974716, 0.1695193905] r 7/250000 theta 0.821230 eta 5.029e-06 etaQ 3.747e-06 lhs 2.6742e-05 ok True glue True [97s]
+ball 10 try 0: D 0.941172459 Q-range D [0.941184411, 0.941206981] q [0.1695193905, 0.1695412361] r 7/250000 theta 0.821277 eta 5.042e-06 etaQ 3.750e-06 lhs 2.6746e-05 ok True glue True [94s]
+ball 11 try 0: D 0.941194931 Q-range D [0.941206981, 0.941229477] q [0.1695412361, 0.1695630086] r 7/250000 theta 0.821325 eta 5.056e-06 etaQ 3.753e-06 lhs 2.6750e-05 ok True glue True [96s]
+ball 12 try 0: D 0.941217329 Q-range D [0.941229477, 0.941251899] q [0.1695630086, 0.1695847080] r 7/250000 theta 0.821374 eta 5.069e-06 etaQ 3.755e-06 lhs 2.6754e-05 ok True glue True [87s]
+ball 13 try 0: D 0.941239653 Q-range D [0.941251899, 0.941274247] q [0.1695847080, 0.1696063342] r 7/250000 theta 0.821422 eta 5.082e-06 etaQ 3.758e-06 lhs 2.6758e-05 ok True glue True [89s]
+ball 14 try 0: D 0.941261904 Q-range D [0.941274247, 0.941296522] q [0.1696063342, 0.1696278883] r 7/250000 theta 0.821470 eta 5.095e-06 etaQ 3.761e-06 lhs 2.6762e-05 ok True glue True [93s]
+[stop] band end or zero step at Dm = 0.941296522
+[stop] ball 15 not certified
+[state] 14 balls certified and glued; branch reaches D = 470648261/500000000, q >= 0.1696278883

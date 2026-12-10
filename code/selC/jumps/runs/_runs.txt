@@ -1,0 +1,12 @@
+certify_core.py -> exit 0 in 6s
+threshold.py -> exit 0 in 0s
+check_vs_core.py 0 1500 -> exit 0 in 1s
+check_vs_core.py 1 1500 -> exit 0 in 1s
+check_vs_core.py 2 1500 -> exit 0 in 1s
+shapeI_brute.py -> exit 1 in 0s
+core_verify.py 0.9 0.72 2.0 -0.3 0.3 2001 400 -> exit 0 in 6s
+iterated_test.py -> exit 0 in 1s
+core_refinements.py 0.9 0.72 2.0 -0.3 0.3 -> exit 0 in 1s
+check_lemmas.py -> exit 0 in 24s
+shapeI_brute.py 0 12 -> exit 0
+threshold_exact.py -> exit 0

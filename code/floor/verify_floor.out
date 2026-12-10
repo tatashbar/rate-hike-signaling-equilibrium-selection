@@ -1,0 +1,28 @@
+identity residual: 0
+K check: 0
+sign rule: 32154 cases, 0 mismatches with 'J<0 iff P0>0 and r0>(2-c)z0'
+
+Family A, B=0.5, a=1 (note: J=+0.015 at -0.465, +0.066 at -0.327, +0.110 at -0.258; J<0 for r_l<=-0.53)
+  r_l=-0.700: z0=-0.7117 J=-0.0205
+  r_l=-0.600: z0=-0.5594 J=-0.0124
+  r_l=-0.530: z0=-0.4632 J=-0.0004
+  r_l=-0.500: z0=-0.4245 J=+0.0062
+  r_l=-0.465: z0=-0.3814 J=+0.0152
+  r_l=-0.400: z0=-0.3077 J=+0.0357
+  r_l=-0.327: z0=-0.2377 J=+0.0665
+  r_l=-0.258: z0=-0.1954 J=+0.1099
+  r_l=-0.230: z0=-0.1993 J=+0.1403
+  r_l=-0.210: none
+Family A B=0.8 a=1 r_l=-0.525: [(-0.4749, np.float64(0.1458))]
+Family A B=0.5 a=4 r_l=-0.282: [(-0.2306, np.float64(0.1288))]
+
+selection-free sign spot check: 8378 family-B members, 0 with J_B<0 while J_A>=0; max J_B=0.218
+
+brute-force best deviation gain (should be <= ~0):
+  A B=0.5 a=1 r_l=-0.327 z0=-0.2377 J=+0.0665: max gain +0.00e+00
+  A B=0.5 a=1 r_l=-0.6 z0=-0.5594 J=-0.0124: max gain +0.00e+00
+  A B=0.8 a=1 r_l=-0.525 z0=-0.4749 J=+0.1458: max gain +0.00e+00
+  A B=0.5 a=4 r_l=-0.282 z0=-0.2306 J=+0.1288: max gain +0.00e+00
+  B-family B=0.5 a=1 r_l=-0.322 z0=-0.2335 r0=-0.3219 J=+0.0691: max gain -1.23e-15
+  B-family B=0.5 a=1 r_l=-0.322 z0=-0.2249 r0=-0.3108 J=+0.0749: max gain -1.23e-15
+  B-family B=0.5 a=1 r_l=-0.322 z0=-0.2169 r0=-0.2997 J=+0.0812: max gain -1.23e-15

@@ -1,0 +1,29 @@
+/mnt/attach/project-files/research/signaling-hikes/fix_r6/hyp/h5_lp.py:44: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+  D2 = (sparse.diags([-1, 1], [0, 1], shape=(len(yu)-2, len(yu)-1))@Dsl)@sparse.csr_matrix(Iu)   # slope jumps of v_Pi
+/mnt/attach/project-files/research/signaling-hikes/fix_r6/hyp/h5_lp.py:46: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+  Dn = sparse.diags([-1, 1], [0, 1], shape=(n-1, n)).tocsr()
+/mnt/attach/project-files/research/signaling-hikes/fix_r6/hyp/h5_ls_lp.py:29: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+  I = sparse.eye(n); Dn = sparse.diags([-1, 1], [0, 1], shape=(n-1, n))
+Pi cell 0: M 5.490e-04 F -0.000e+00 Ls(L1=.8) 0.002 Ls(L1=.05) 1.152
+Pi cell 32: M 5.335e-04 F -0.000e+00 Ls(L1=.8) 0.000 Ls(L1=.05) 1.138
+Pi cell 64: M 5.165e-04 F -0.000e+00 Ls(L1=.8) 0.000 Ls(L1=.05) 1.124
+Pi cell 96: M 4.995e-04 F -0.000e+00 Ls(L1=.8) 0.000 Ls(L1=.05) 1.115
+Pi cell 128: M 4.835e-04 F -0.000e+00 Ls(L1=.8) 0.000 Ls(L1=.05) 1.112
+Pi cell 160: M 5.005e-04 F -0.000e+00 Ls(L1=.8) 0.000 Ls(L1=.05) 1.115
+Pi cell 192: M 5.176e-04 F -0.000e+00 Ls(L1=.8) 0.000 Ls(L1=.05) 1.125
+Pi cell 224: M 5.346e-04 F -0.000e+00 Ls(L1=.8) 0.000 Ls(L1=.05) 1.139
+Pi: linearized worst-case Lip(J_0 v) over U = 5.4896e-04 at p in [-1.000,-0.992]; max F at (10, 0.8) = -0.000e+00; L_s needed: 0.002 (L1=0.8), 1.153 (L1=0.05)
+X cell 0: M 1.384e-03 F -0.000e+00 Ls(L1=.8) 0.025 Ls(L1=.05) 2.136
+X cell 32: M 1.357e-03 F -0.000e+00 Ls(L1=.8) 0.000 Ls(L1=.05) 1.782
+X cell 64: M 1.314e-03 F -0.000e+00 Ls(L1=.8) 0.000 Ls(L1=.05) 1.702
+X cell 96: M 1.275e-03 F -0.000e+00 Ls(L1=.8) 0.000 Ls(L1=.05) 1.652
+X cell 128: M 1.243e-03 F -0.000e+00 Ls(L1=.8) 0.000 Ls(L1=.05) 1.636
+X cell 160: M 1.277e-03 F -0.000e+00 Ls(L1=.8) 0.000 Ls(L1=.05) 1.654
+X cell 192: M 1.317e-03 F -0.000e+00 Ls(L1=.8) 0.000 Ls(L1=.05) 1.707
+X cell 224: M 1.359e-03 F -0.000e+00 Ls(L1=.8) 0.000 Ls(L1=.05) 1.787
+X: linearized worst-case Lip(J_0 v) over U = 1.3848e-03 at p in [0.984,0.992]; max F at (10, 0.8) = -0.000e+00; L_s needed: 0.025 (L1=0.8), 2.136 (L1=0.05)
+done in 324s
+
+real	5m25.324s
+user	5m19.272s
+sys	0m0.763s

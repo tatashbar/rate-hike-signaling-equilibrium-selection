@@ -1,0 +1,93 @@
+switch point p_s = 0.8612923042 (paper 0.8612923042); kinds on grid: ttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttthhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
+Pi: C2 (uninformed, with 1-q) by step: h=0.0020: 1.339e-04 at p=-0.9980, h=0.0040: 1.320e-04 at p=-0.9960, h=0.0081: 1.281e-04 at p=-0.9919
+X: C2 (uninformed, with 1-q) by step: h=0.0020: 1.308e-03 at p=-0.9980, h=0.0040: 1.289e-03 at p=-0.9960, h=0.0081: 1.251e-03 at p=-0.9919
+near p_s: Pi side -1 d=1e-02 |D2|/d^2 = 1.842e-06 kinds ttt
+near p_s: Pi side -1 d=3e-03 |D2|/d^2 = 1.884e-06 kinds ttt
+near p_s: Pi side -1 d=1e-03 |D2|/d^2 = 1.897e-06 kinds ttt
+near p_s: Pi side -1 d=3e-04 |D2|/d^2 = 1.864e-06 kinds ttt
+near p_s: Pi side -1 d=1e-04 |D2|/d^2 = 2.926e-06 kinds ttt
+near p_s: Pi side -1 d=3e-05 |D2|/d^2 = 5.833e-06 kinds ttt
+near p_s: Pi side -1 d=1e-05 |D2|/d^2 = 4.861e-05 kinds ttt
+near p_s: Pi side -1 d=3e-06 |D2|/d^2 = 5.204e-05 kinds ttt
+near p_s: Pi side -1 d=1e-06 |D2|/d^2 = 1.908e-04 kinds ttt
+near p_s: Pi side +1 d=1e-02 |D2|/d^2 = 2.320e-05 kinds hhh
+near p_s: Pi side +1 d=3e-03 |D2|/d^2 = 7.584e-06 kinds hhh
+near p_s: Pi side +1 d=1e-03 |D2|/d^2 = 3.796e-06 kinds hhh
+near p_s: Pi side +1 d=3e-04 |D2|/d^2 = 2.471e-06 kinds hhh
+near p_s: Pi side +1 d=1e-04 |D2|/d^2 = 2.092e-06 kinds hhh
+near p_s: Pi side +1 d=3e-05 |D2|/d^2 = 1.966e-06 kinds hhh
+near p_s: Pi side +1 d=1e-05 |D2|/d^2 = 1.769e-06 kinds hhh
+near p_s: Pi side +1 d=3e-06 |D2|/d^2 = 1.927e-06 kinds hhh
+near p_s: Pi side +1 d=1e-06 |D2|/d^2 = 2.776e-05 kinds hhh
+near p_s: X side -1 d=1e-02 |D2|/d^2 = 4.046e-06 kinds ttt
+near p_s: X side -1 d=3e-03 |D2|/d^2 = 4.479e-06 kinds ttt
+near p_s: X side -1 d=1e-03 |D2|/d^2 = 4.594e-06 kinds ttt
+near p_s: X side -1 d=3e-04 |D2|/d^2 = 4.709e-06 kinds ttt
+near p_s: X side -1 d=1e-04 |D2|/d^2 = 2.596e-06 kinds ttt
+near p_s: X side -1 d=3e-05 |D2|/d^2 = 2.722e-06 kinds ttt
+near p_s: X side -1 d=1e-05 |D2|/d^2 = 1.080e-04 kinds ttt
+near p_s: X side -1 d=3e-06 |D2|/d^2 = 8.866e-05 kinds ttt
+near p_s: X side -1 d=1e-06 |D2|/d^2 = 3.331e-04 kinds ttt
+near p_s: X side +1 d=1e-02 |D2|/d^2 = 1.982e-04 kinds hhh
+near p_s: X side +1 d=3e-03 |D2|/d^2 = 6.147e-05 kinds hhh
+near p_s: X side +1 d=1e-03 |D2|/d^2 = 2.359e-05 kinds hhh
+near p_s: X side +1 d=3e-04 |D2|/d^2 = 1.033e-05 kinds hhh
+near p_s: X side +1 d=1e-04 |D2|/d^2 = 6.548e-06 kinds hhh
+near p_s: X side +1 d=3e-05 |D2|/d^2 = 5.250e-06 kinds hhh
+near p_s: X side +1 d=1e-05 |D2|/d^2 = 2.429e-06 kinds hhh
+near p_s: X side +1 d=3e-06 |D2|/d^2 = 3.855e-06 kinds hhh
+near p_s: X side +1 d=1e-06 |D2|/d^2 = 3.053e-04 kinds hhh
+{
+ "u": "u_N (exactly odd 32/40 centre)",
+ "grid_step": 0.0020161290322580645,
+ "n_points_pos": 496,
+ "switch_point": 0.8612923041707332,
+ "odd_check_maxdev": 5.6066262743570405e-14,
+ "H3_C2_uninformed_max": {
+  "Pi": 0.00013386962587524923,
+  "X": 0.0013084639456586447
+ },
+ "H3_C2_uninformed_without_1mq": {
+  "Pi": 0.00024331156167770753,
+  "X": 0.002378167593549997
+ },
+ "C2_certain_part": {
+  "Pi": 5.756391368118868e-06,
+  "X": 3.0217170145292202e-05
+ },
+ "C2_total_delta": {
+  "Pi": 0.00013936291537319792,
+  "X": 0.0013386811033058168
+ },
+ "defect_max_on_grid": {
+  "Pi": 1.8047580309238365e-06,
+  "X": 1.8047580309654698e-05
+ },
+ "H5_Lip_defect": {
+  "Pi": 2.113209113052683e-05,
+  "at_Pi": [
+   0.9354838709677419,
+   0.9375
+  ],
+  "X": 0.00020960378364875965,
+  "at_X": [
+   0.9354838709677419,
+   0.9375
+  ]
+ },
+ "thresholds": {
+  "H3_C2": 0.001,
+  "Lip_defect_Pi": 0.0001,
+  "Lip_defect_X": 0.001
+ },
+ "paper_float": {
+  "H3_C2": 0.00012,
+  "H3_C2_Pi_diffquot": 0.00014,
+  "Lip_defect_Pi": 2.2e-05
+ },
+ "secs": 314.615029335022
+}
+
+real	5m16.297s
+user	4m9.825s
+sys	0m2.876s

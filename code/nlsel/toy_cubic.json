@@ -1,0 +1,1164 @@
+[
+ {
+  "lo_used": 0.43500000000000005,
+  "D": 0.5,
+  "C": 1.0,
+  "c3": 0.3,
+  "a": 1.0,
+  "lo": 0.43500000000000005,
+  "hi": 1.0,
+  "b": 0.4985625,
+  "ell_plus_b": 0.018488311477075192,
+  "width": 0.3240656250000001,
+  "eG": 0.051078871008325144,
+  "ic_violation": 0.0,
+  "runs": [
+   {
+    "eps_over_ell": 0.3,
+    "eps": 0.005546493443122557,
+    "T_plus_pred": 3,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 4,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      5
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 4,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      5
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 0.6,
+    "eps": 0.011092986886245115,
+    "T_plus_pred": 2,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 2,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      3
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 2,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      3
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 0.9,
+    "eps": 0.016639480329367674,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 1,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      2
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 1,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      2
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 1.1,
+    "eps": 0.020337142624782714,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 1.5,
+    "eps": 0.02773246721561279,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 2.5,
+    "eps": 0.04622077869268798,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "lo_used": 0.6100000000000001,
+  "D": 0.5,
+  "C": 1.0,
+  "c3": 0.3,
+  "a": 1.0,
+  "lo": 0.6100000000000001,
+  "hi": 1.0,
+  "b": 0.7001875000000001,
+  "ell_plus_b": 0.018739783474584937,
+  "width": 0.4551218750000001,
+  "eG": 0.05529909034958491,
+  "ic_violation": 0.0,
+  "runs": [
+   {
+    "eps_over_ell": 0.3,
+    "eps": 0.0056219350423754805,
+    "T_plus_pred": 6,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 6,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      7
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 6,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      7
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 0.6,
+    "eps": 0.011243870084750961,
+    "T_plus_pred": 3,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 4,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      5
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 4,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      5
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 0.9,
+    "eps": 0.016865805127126442,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 1,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      2
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 1,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      2
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 1.1,
+    "eps": 0.02061376182204343,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 1.5,
+    "eps": 0.028109675211877405,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 2.5,
+    "eps": 0.04684945868646234,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "lo_used": 0.305,
+  "D": 0.5,
+  "C": 1.0,
+  "c3": 0.3,
+  "a": 1.0,
+  "lo": 0.305,
+  "hi": 1.0,
+  "b": 0.3484375,
+  "ell_plus_b": 0.014038798507690409,
+  "width": 0.22648437500000004,
+  "eG": 0.039258285226440426,
+  "ic_violation": 0.0,
+  "runs": [
+   {
+    "eps_over_ell": 0.3,
+    "eps": 0.0042116395523071224,
+    "T_plus_pred": 2,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 2,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      3
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 2,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      3
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 0.6,
+    "eps": 0.008423279104614245,
+    "T_plus_pred": 1,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 1,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      2
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 1,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      2
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 0.9,
+    "eps": 0.012634918656921368,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 1.1,
+    "eps": 0.015442678358459451,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 1.5,
+    "eps": 0.021058197761535613,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 2.5,
+    "eps": 0.03509699626922602,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "lo_used": 0.405,
+  "D": 0.5,
+  "C": 1.0,
+  "c3": 0.3,
+  "a": 4.0,
+  "lo": 0.405,
+  "hi": 1.0,
+  "b": 0.5016875000000001,
+  "ell_plus_b": 0.027559598519311557,
+  "width": 0.521755,
+  "eG": 0.07873556711306157,
+  "ic_violation": 0.0,
+  "runs": [
+   {
+    "eps_over_ell": 0.3,
+    "eps": 0.008267879555793467,
+    "T_plus_pred": 7,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 7,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      8
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 7,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      8
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 0.6,
+    "eps": 0.016535759111586935,
+    "T_plus_pred": 4,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 4,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      5
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 4,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      5
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 0.9,
+    "eps": 0.0248036386673804,
+    "T_plus_pred": 1,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 1,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      2
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 1,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      2
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 1.1,
+    "eps": 0.030315558371242717,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 1.5,
+    "eps": 0.041339397778967335,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 2.5,
+    "eps": 0.06889899629827889,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "lo_used": 0.495,
+  "D": 0.5,
+  "C": 1.0,
+  "c3": 0.3,
+  "a": 0.25,
+  "lo": 0.495,
+  "hi": 1.0,
+  "b": 0.5013125,
+  "ell_plus_b": 0.0018852964701416286,
+  "width": 0.11028875000000005,
+  "eG": 0.0049026241263916415,
+  "ic_violation": 0.0,
+  "runs": [
+   {
+    "eps_over_ell": 0.3,
+    "eps": 0.0005655889410424885,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 0.6,
+    "eps": 0.001131177882084977,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 0.9,
+    "eps": 0.0016967668231274659,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 1.1,
+    "eps": 0.0020738261171557915,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 1.5,
+    "eps": 0.002827944705212443,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 2.5,
+    "eps": 0.0047132411753540715,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "lo_used": 0.43625,
+  "D": 0.5,
+  "C": 1.2,
+  "c3": 0.6,
+  "a": 1.0,
+  "lo": 0.43625,
+  "hi": 0.8,
+  "b": 0.49990625000000005,
+  "ell_plus_b": 0.019899311924322594,
+  "width": 0.32493906250000004,
+  "eG": 0.05124438544971316,
+  "ic_violation": 0.0,
+  "runs": [
+   {
+    "eps_over_ell": 0.3,
+    "eps": 0.005969793577296778,
+    "T_plus_pred": 6,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 6,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      7
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 6,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      7
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 0.6,
+    "eps": 0.011939587154593556,
+    "T_plus_pred": 3,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 4,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      5
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 4,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      5
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 0.9,
+    "eps": 0.017909380731890336,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 1,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      2
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 1,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      2
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 1.1,
+    "eps": 0.021889243116754855,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 1.5,
+    "eps": 0.02984896788648389,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 2.5,
+    "eps": 0.049748279810806484,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "lo_used": 0.29500000000000004,
+  "D": 0.5,
+  "C": 1.0,
+  "c3": 0.3,
+  "a": 1.0,
+  "lo": 0.29500000000000004,
+  "hi": 1.0,
+  "b": 0.59903125,
+  "ell_plus_b": 0.06926871747977603,
+  "width": 0.5990312499999999,
+  "eG": 0.247246330995401,
+  "ic_violation": 0.0,
+  "runs": [
+   {
+    "eps_over_ell": 0.3,
+    "eps": 0.02078061524393281,
+    "T_plus_pred": 11,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 11,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      12
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 11,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      12
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 0.6,
+    "eps": 0.04156123048786562,
+    "T_plus_pred": 6,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 7,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      8
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 7,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      8
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 0.9,
+    "eps": 0.06234184573179843,
+    "T_plus_pred": 1,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 2,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      3
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 2,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      3
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 1.1,
+    "eps": 0.07619558922775364,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 1.5,
+    "eps": 0.10390307621966405,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   },
+   {
+    "eps_over_ell": 2.5,
+    "eps": 0.17317179369944008,
+    "T_plus_pred": 0,
+    "T_ok": true,
+    "I2": true,
+    "D1": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    },
+    "D2": {
+     "deterred": false,
+     "round": 2,
+     "theta1_above": 0,
+     "theta1_has_b": true,
+     "theta_sizes": [
+      1
+     ]
+    }
+   }
+  ]
+ }
+]

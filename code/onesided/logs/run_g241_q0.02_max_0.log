@@ -1,0 +1,24 @@
+it 0 err 8.12e-02  (8s)
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+it 5 err 5.19e-03  (62s)
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+it 10 err 5.74e-04  (112s)
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: invalid value encountered in scalar multiply
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: invalid value encountered in scalar multiply
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+it 15 err 6.79e-05  (171s)
+it 20 err 9.20e-06  (222s)
+it 25 err 1.38e-06  (273s)
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: invalid value encountered in scalar multiply
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+it 30 err 2.23e-07  (323s)
+it 35 err 3.74e-08  (371s)
+it 39 err 9.11e-09  (411s)
+wrote /tmp/chk/r17/out/sol_1_4_0.8_0.02_max_0_g241.json err 9.108173903678643e-09 iters 39

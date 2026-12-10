@@ -1,0 +1,18 @@
+B=0.5 C=0.3 a=1.0 D=0.200  u+=0.670156 c+=0.970156
+pool [0.25,0.35] rate r_p=0.2808137 posterior 0.3; branch start r_b=0.3553268; r(hi)=0.9701616
+branch slope r' in [0.7472,0.9701] (need >= C for global IC)
+on-path IC: max (U(z) - best on-path loss) = 3.33e-16  (<=0 up to rounding)
+gaps (0.242539,0.280814) and (0.280814,0.355327): witness types z_R in [0.1019,0.1493], max right end R = 0.8510 (<hi=1), max gain of any type at belief z_R = -1.3309e-02 (<0)
+outside the range: max over types and all beliefs of the gain = -2.806e-11 (<=0: deterred under any belief)
+midpoint of lower gap: y=0.2697; formula R=y+xbar=0.6267, z_R=0.1099; numerical R=0.6267, z_R=0.1099
+P at z1-: -0.1175, in pool: -0.1308, at z2+: -0.1803; max increase of P between adjacent types = 0.00e+00 (<=0: no backfire)
+
+B=0.5 C=0.1 a=1.0 D=0.400  u+=0.800000 c+=0.900000
+pool [0.295,0.305] rate r_p=0.2698458 posterior 0.3; branch start r_b=0.2745253; r(hi)=0.9000000
+branch slope r' in [0.8995,0.9000] (need >= C for global IC)
+on-path IC: max (U(z) - best on-path loss) = 2.22e-16  (<=0 up to rounding)
+gaps (0.265500,0.269846) and (0.269846,0.274525): witness types z_R in [0.2414,0.2496], max right end R = 0.7487 (<hi=1), max gain of any type at belief z_R = -6.4143e-03 (<0)
+outside the range: max over types and all beliefs of the gain = -4.000e-11 (<=0: deterred under any belief)
+midpoint of lower gap: y=0.2974; formula R=y+xbar=0.7300, z_R=0.2433; numerical R=0.7300, z_R=0.2433
+P at z1-: -0.1180, in pool: -0.1198, at z2+: -0.1220; max increase of P between adjacent types = 0.00e+00 (<=0: no backfire)
+

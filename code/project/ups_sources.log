@@ -1,0 +1,11 @@
+psi* = 0.202020 ; threshold of Claim cor:C: Ups/psi* <= 2.9e-03
+
+(a)+(b) per grid: certified Ups/psi* (read_off on the box), threshold/certified, float Ups/psi* at centre, certified PC_dev
+   32/40  r=1e-09  cert Ups/psi*=2.8605e-04  thr/cert=10.14  float Ups/psi*=2.7684e-04  cert PC_dev=1.299e-06
+   32/80  r=1e-09  cert Ups/psi*=1.5987e-04  thr/cert=18.14  float Ups/psi*=1.5066e-04  cert PC_dev=1.835e-07
+   48/60  r=1e-10  cert Ups/psi*=2.1550e-04  thr/cert=13.46  float Ups/psi*=2.1336e-04  cert PC_dev=3.813e-07
+   64/40  r=1e-10  cert Ups/psi*=4.8758e-04  thr/cert=5.95  float Ups/psi*=4.8371e-04  cert PC_dev=1.280e-06
+   64/80  r=1e-10  cert Ups/psi*=1.8669e-04  thr/cert=15.53  float Ups/psi*=1.8283e-04  cert PC_dev=1.641e-07
+   64/160 r=1e-10  cert Ups/psi*=1.2961e-04  thr/cert=22.38  float Ups/psi*=1.2574e-04  cert PC_dev=2.262e-08
+
+(c) r11_T2bv.py formula on r6_gap_results.json (spline solver, Np=31): TV(Pi')/psi* = 9.3764e-05, threshold/value = 30.9

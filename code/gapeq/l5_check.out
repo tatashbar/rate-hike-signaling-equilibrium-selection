@@ -1,0 +1,8 @@
+l5_check: Lemma L pointwise claims, Y = 1e-06, a = 7.92, b = 3.96; K_x = 0.746496, rho_x = 1.00005735, M <= 4.22964, R12 <= 8178.25
+  D = 0.9362489182 A0 = 1e-12: min x^2/(K c+ y/u) = 1.0520 ; max |mu|/x / bound = 0.4677 ; max |mu12|/x / bound = 2.875e-03
+  D = 0.9362489182 A0 = 1e-16: min x^2/(K c+ y/u) = 1.0520 ; max |mu|/x / bound = 0.4677 ; max |mu12|/x / bound = 2.875e-03
+  D = 0.9362489182 A0 = 1e-20: min x^2/(K c+ y/u) = 1.0520 ; max |mu|/x / bound = 0.4677 ; max |mu12|/x / bound = 2.875e-03
+  D = 0.9362805982 A0 = 1e-12: min x^2/(K c+ y/u) = 1.0521 ; max |mu|/x / bound = 0.4677 ; max |mu12|/x / bound = 2.875e-03
+  D = 0.9362805982 A0 = 1e-16: min x^2/(K c+ y/u) = 1.0521 ; max |mu|/x / bound = 0.4677 ; max |mu12|/x / bound = 2.875e-03
+  D = 0.9362805982 A0 = 1e-20: min x^2/(K c+ y/u) = 1.0521 ; max |mu|/x / bound = 0.4677 ; max |mu12|/x / bound = 2.875e-03
+  worst: 1.0520 (>= 1 claimed), 0.4677 (<= 1), 2.875e-03 (<= 1)  -> consistent

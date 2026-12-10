@@ -1,0 +1,4 @@
+core B=0.8 C=0.76 a=0.25 zh=0.4: iterated-D1 failures at 80/80 gap rates
+split B=0.8 C=0.76 a=0.25 zh=0.4: iterated-D1 failures at 44/120 gap rates
+core B=0.9 C=0.81 a=0.5 zh=0.4: iterated-D1 failures at 80/80 gap rates
+split B=0.9 C=0.81 a=0.5 zh=0.4: iterated-D1 failures at 52/120 gap rates

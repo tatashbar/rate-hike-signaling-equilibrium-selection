@@ -1,0 +1,77 @@
+cert_all.py: saved centres, Krawczyk at the paper radius, read-off on the certified box (sub-cells=32, step counts frozen: centre)
+--- thm:E, rho=0.5, f=0.1 ---
+grid 32/40             r=1e-09 Kraw PASS ratio=0.3385 | Pi' in [0.108513, 0.108538] = [0.53714, 0.53727] psi* | Ups=2.860e-04 psi* | z_min=0.656392 | D3iii cell +0.063906  sub(32) +0.065585 | PC_dev=1.30e-06 | X' >= 0.547879 (direct), 0.547854 (z-sigma*max Pi') | PASS (50s)
+grid 32/80             r=1e-09 Kraw PASS ratio=0.3503 | Pi' in [0.108524, 0.108539] = [0.53719, 0.53727] psi* | Ups=1.599e-04 psi* | z_min=0.656501 | D3iii cell +0.063917  sub(32) +0.065596 | PC_dev=1.84e-07 | X' >= 0.547977 (direct), 0.547962 (z-sigma*max Pi') | PASS (55s)
+grid 48/60             r=1e-10 Kraw PASS ratio=0.2939 | Pi' in [0.108518, 0.108539] = [0.53717, 0.53727] psi* | Ups=2.155e-04 psi* | z_min=0.656443 | D3iii cell +0.064501  sub(32) +0.065608 | PC_dev=3.81e-07 | X' >= 0.547925 (direct), 0.547904 (z-sigma*max Pi') | PASS (98s)
+grid 64/40             r=1e-10 Kraw PASS ratio=0.7247 | Pi' in [0.108509, 0.108539] = [0.53712, 0.53727] psi* | Ups=4.876e-04 psi* | z_min=0.656348 | D3iii cell +0.064782  sub(32) +0.065608 | PC_dev=1.28e-06 | X' >= 0.547839 (direct), 0.547809 (z-sigma*max Pi') | PASS (154s)
+grid 64/80             r=1e-10 Kraw PASS ratio=0.7511 | Pi' in [0.108521, 0.108539] = [0.53718, 0.53727] psi* | Ups=1.867e-04 psi* | z_min=0.656469 | D3iii cell +0.064794  sub(32) +0.065620 | PC_dev=1.64e-07 | X' >= 0.547948 (direct), 0.547930 (z-sigma*max Pi') | PASS (212s)
+grid 64/160            r=1e-10 Kraw PASS ratio=0.7650 | Pi' in [0.108526, 0.108539] = [0.53720, 0.53727] psi* | Ups=1.296e-04 psi* | z_min=0.656524 | D3iii cell +0.064800  sub(32) +0.065626 | PC_dev=2.26e-08 | X' >= 0.547998 (direct), 0.547985 (z-sigma*max Pi') | PASS (286s)
+--- cor:batch, grid 32/40 ---
+rho=0.5 f=0.1          r=1e-09 Kraw PASS ratio=0.3385 | Pi' in [0.108513, 0.108538] = [0.53714, 0.53727] psi* | Ups=2.860e-04 psi* | z_min=0.656392 | D3iii cell +0.063906  sub(32) +0.065585 | PC_dev=1.30e-06 | X' >= 0.547879 (direct), 0.547854 (z-sigma*max Pi') | PASS (25s)
+rho=0.5 f=0.4          r=1e-10 Kraw PASS ratio=0.3872 | Pi' in [0.133347, 0.133728] = [0.66007, 0.66195] psi* | Ups=3.787e-03 psi* | z_min=0.805271 | D3iii cell +0.078395  sub(32) +0.080458 | PC_dev=8.32e-07 | X' >= 0.671924 (direct), 0.671544 (z-sigma*max Pi') | PASS (22s)
+rho=0.5 f=0.7          r=1e-10 Kraw PASS ratio=0.4258 | Pi' in [0.162085, 0.163743] = [0.80232, 0.81053] psi* | Ups=1.642e-02 psi* | z_min=0.974995 | D3iii cell +0.094898  sub(32) +0.097405 | PC_dev=4.10e-07 | X' >= 0.812910 (direct), 0.811252 (z-sigma*max Pi') | PASS (13s)
+rho=0.5 f=0.95         r=1e-10 Kraw FAIL ratio=29.9074 residual 2.9e-09 (15s); counts frozen at saved centre, differ from centre at {}
+rho=0.7 f=0.1          r=1e-09 Kraw PASS ratio=0.0283 | Pi' in [0.048370, 0.048404] = [0.33521, 0.33544] psi* | Ups=5.163e-04 psi* | z_min=0.196663 | D3iii cell +0.017142  sub(32) +0.019587 | PC_dev=2.75e-06 | X' >= 0.148293 (direct), 0.148259 (z-sigma*max Pi') | PASS (48s)
+rho=0.7 f=0.4          r=1e-09 Kraw PASS ratio=0.0406 | Pi' in [0.065335, 0.066081] = [0.45277, 0.45794] psi* | Ups=1.037e-02 psi* | z_min=0.262497 | D3iii cell +0.022822  sub(32) +0.026124 | PC_dev=2.12e-06 | X' >= 0.197161 (direct), 0.196415 (z-sigma*max Pi') | PASS (36s)
+rho=0.7 f=0.7          r=1e-09 Kraw FAIL ratio=27.0476 residual 2.7e-08 (23s); counts frozen at saved centre, differ from centre at {}
+rho=0.7 f=0.95         r=1e-09 Kraw FAIL ratio=51.1548 residual 4.8e-08 (22s); counts frozen at saved centre, differ from centre at {}
+rho=0.9 f=0.1          r=1e-09 Kraw PASS ratio=0.0005 | Pi' in [0.013339, 0.013364] = [0.11885, 0.11907] psi* | Ups=4.772e-04 psi* | z_min=0.027738 | D3iii cell -0.000680  sub(32) +0.002663 | PC_dev=4.25e-06 | X' >= 0.014399 (direct), 0.014374 (z-sigma*max Pi') | PASS (55s)
+rho=0.9 f=0.4          r=1e-09 Kraw PASS ratio=0.0009 | Pi' in [0.019736, 0.020355] = [0.17585, 0.18136] psi* | Ups=1.104e-02 psi* | z_min=0.039643 | D3iii cell -0.001186  sub(32) +0.003760 | PC_dev=3.87e-06 | X' >= 0.019906 (direct), 0.019288 (z-sigma*max Pi') | PASS (41s)
+rho=0.9 f=0.7          r=1e-09 Kraw PASS ratio=0.0012 | Pi' in [0.025836, 0.028449] = [0.23020, 0.25348] psi* | Ups=4.658e-02 psi* | z_min=0.050088 | D3iii cell -0.001794  sub(32) +0.004685 | PC_dev=3.46e-06 | X' >= 0.024252 (direct), 0.021639 (z-sigma*max Pi') | PASS (31s)
+rho=0.9 f=0.95         r=1e-09 Kraw PASS ratio=0.0017 | Pi' in [0.030676, 0.036421] = [0.27332, 0.32451] psi* | Ups=1.024e-01 psi* | z_min=0.058658 | D3iii cell -0.002396  sub(32) +0.005454 | PC_dev=3.07e-06 | X' >= 0.027982 (direct), 0.022237 (z-sigma*max Pi') | PASS (13s)
+--- summary ---
+{
+ "grids": {
+  "all_pass": true,
+  "failures": [],
+  "slope_lo_min": 0.10850925991080348,
+  "slope_hi_max": 0.10853899776086193,
+  "L_over_psi_min": 0.5371208365584766,
+  "S_over_psi_max": 0.5372680389162673,
+  "Ups_over_psi_max": 0.00048757705267878516,
+  "z_min_min": 0.6563477719862364,
+  "D3iii_cell_min": 0.063906312821936,
+  "D3iii_sub_min": 0.06558487987457838,
+  "PC_dev_max": 1.2985929813691401e-06,
+  "Xslope_direct_min": 0.547838512075433,
+  "Xslope_via_z_min": 0.5478087742253744
+ },
+ "batch": {
+  "all_pass": false,
+  "failures": [
+   "rho=0.5 f=0.95",
+   "rho=0.7 f=0.7",
+   "rho=0.7 f=0.95"
+  ],
+  "slope_lo_min": 0.013339142941923472,
+  "slope_hi_max": 0.1637430748617551,
+  "L_over_psi_min": 0.11885176361253798,
+  "S_over_psi_max": 0.8105282205656889,
+  "Ups_over_psi_max": 0.10238155416957422,
+  "z_min_min": 0.027737908625957312,
+  "D3iii_cell_min": -0.00239638286319651,
+  "D3iii_sub_min": 0.0026627414721293557,
+  "PC_dev_max": 4.248218567926011e-06,
+  "Xslope_direct_min": 0.014398765684033801,
+  "Xslope_via_z_min": 0.0143738158887615
+ },
+ "batch_rho_0.5": {
+  "D3iii_cell_min": 0.063906312821936,
+  "D3iii_sub_min": 0.06558487987457838,
+  "D3iii_cell_max": 0.0948981361114575,
+  "D3iii_sub_max": 0.09740538281215239
+ },
+ "batch_rho_0.7": {
+  "D3iii_cell_min": 0.0171423650239567,
+  "D3iii_sub_min": 0.01958657124974587,
+  "D3iii_cell_max": 0.022822378215030626,
+  "D3iii_sub_max": 0.0261238621817893
+ },
+ "batch_rho_0.9": {
+  "D3iii_cell_min": -0.00239638286319651,
+  "D3iii_sub_min": 0.0026627414721293557,
+  "D3iii_cell_max": -0.0006799653694738174,
+  "D3iii_sub_max": 0.00545358721349828
+ }
+}
+total 1197s

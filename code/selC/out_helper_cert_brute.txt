@@ -1,0 +1,46 @@
+## cert_uniform 0.5 0.3 1 0.25 0.35
+c+=0.970156  pool [0.250,0.350] rate 0.280814 mean 0.300 ; upper branch starts 0.355327 ; r(hi)=0.970162
+max over rates of Psi(zR) = -1.3309e-02 (need <0); max R(zR) = 0.8510 (need < hi=1)
+ r=0.26168: zR=0.1099, gain sets reach beliefs up to 0.6267, max gain at belief zR = -1.4993e-02
+ r=0.31807: zR=0.1336, gain sets reach beliefs up to 0.7618, max gain at belief zR = -2.4300e-02
+## cert_uniform 0.5 0.1 1 0.295 0.305
+c+=0.900000  pool [0.295,0.305] rate 0.269846 mean 0.300 ; upper branch starts 0.274525 ; r(hi)=0.900000
+max over rates of Psi(zR) = -6.4136e-03 (need <0); max R(zR) = 0.7487 (need < hi=1)
+ r=0.26767: zR=0.2433, gain sets reach beliefs up to 0.7300, max gain at belief zR = -6.5109e-03
+ r=0.27219: zR=0.2474, gain sets reach beliefs up to 0.7423, max gain at belief zR = -6.7323e-03
+## brute_uniform (Example A)
+r 0.24602 deterred True (np.float64(0.10799999999999987), np.float64(0.2469999999999999), np.float64(0.10799999999999987))
+r 0.24950 deterred True (np.float64(0.10933333333333328), np.float64(0.25), np.float64(0.10933333333333328))
+r 0.25298 deterred True (np.float64(0.11099999999999999), np.float64(0.2489999999999999), np.float64(0.11099999999999999))
+r 0.25646 deterred True (np.float64(0.1123333333333334), np.float64(0.2489999999999999), np.float64(0.1123333333333334))
+r 0.25994 deterred True (np.float64(0.11399999999999988), np.float64(0.2496666666666667), np.float64(0.11399999999999988))
+r 0.26342 deterred True (np.float64(0.11533333333333329), np.float64(0.2496666666666667), np.float64(0.11533333333333329))
+r 0.26690 deterred True (np.float64(0.11699999999999999), np.float64(0.25), np.float64(0.11699999999999999))
+r 0.27038 deterred True (np.float64(0.1183333333333334), np.float64(0.2496666666666667), np.float64(0.1183333333333334))
+r 0.27385 deterred True (np.float64(0.11999999999999988), np.float64(0.2496666666666667), np.float64(0.11999999999999988))
+r 0.27733 deterred True (np.float64(0.1213333333333333), np.float64(0.2496666666666667), np.float64(0.1213333333333333))
+r 0.28759 deterred True (np.float64(0.1243333333333334), np.float64(0.349), np.float64(0.1243333333333334))
+r 0.29436 deterred True (np.float64(0.1299999999999999), np.float64(0.3493333333333333), np.float64(0.1299999999999999))
+r 0.30114 deterred True (np.float64(0.1316666666666666), np.float64(0.34966666666666657), np.float64(0.1316666666666666))
+r 0.30791 deterred True (np.float64(0.133), np.float64(0.3493333333333333), np.float64(0.133))
+r 0.31468 deterred True (np.float64(0.13866666666666672), np.float64(0.34966666666666657), np.float64(0.13866666666666672))
+r 0.32146 deterred True (np.float64(0.1403333333333332), np.float64(0.34966666666666657), np.float64(0.1403333333333332))
+r 0.32823 deterred True (np.float64(0.1416666666666666), np.float64(0.34966666666666657), np.float64(0.1416666666666666))
+r 0.33501 deterred True (np.float64(0.1476666666666666), np.float64(0.34966666666666657), np.float64(0.1476666666666666))
+r 0.34178 deterred True (np.float64(0.14900000000000002), np.float64(0.34966666666666657), np.float64(0.14900000000000002))
+r 0.34855 deterred True (np.float64(0.1503333333333332), np.float64(0.34966666666666657), np.float64(0.1503333333333332))
+## outside_check
+r 0.970162 max gain over all types and beliefs -2.806e-10
+r 0.970163 max gain over all types and beliefs -2.806e-07
+r 0.971162 max gain over all types and beliefs -2.826e-04
+r 0.980162 max gain over all types and beliefs -3.006e-03
+r 1.070162 max gain over all types and beliefs -4.806e-02
+r 1.970162 max gain over all types and beliefs -2.281e+00
+r 5.970162 max gain over all types and beliefs -5.140e+01
+r -0.970156 max gain over all types and beliefs -2.806e-10
+r -0.970157 max gain over all types and beliefs -2.806e-07
+r -0.971156 max gain over all types and beliefs -2.826e-04
+r -0.980156 max gain over all types and beliefs -3.006e-03
+r -1.070156 max gain over all types and beliefs -4.806e-02
+r -1.970156 max gain over all types and beliefs -2.281e+00
+r -5.970156 max gain over all types and beliefs -5.140e+01

@@ -1,0 +1,19 @@
+apparent survivors: 322
+1 {'fails D1 (Prop PP)': 1}
+21 {'fails D1 (Prop PP)': 13, 'fails D1 (medium scan)': 8}
+41 {'fails D1 (Prop PP)': 21, 'fails D1 (medium scan)': 20}
+61 {'fails D1 (Prop PP)': 21, 'fails D1 (medium scan)': 32, 'fails D1 (dense scan)': 5, 'fails (fine d1)': 3}
+81 {'fails D1 (Prop PP)': 21, 'fails D1 (medium scan)': 39, 'fails D1 (dense scan)': 7, 'fails (fine d1)': 4, 'survives': 10}
+101 {'fails D1 (Prop PP)': 23, 'fails D1 (medium scan)': 50, 'fails D1 (dense scan)': 10, 'fails (fine d1)': 4, 'survives': 14}
+121 {'fails D1 (Prop PP)': 24, 'fails D1 (medium scan)': 67, 'fails D1 (dense scan)': 10, 'fails (fine d1)': 4, 'survives': 16}
+141 {'fails D1 (Prop PP)': 28, 'fails D1 (medium scan)': 81, 'fails D1 (dense scan)': 10, 'fails (fine d1)': 4, 'survives': 18}
+161 {'fails D1 (Prop PP)': 31, 'fails D1 (medium scan)': 93, 'fails D1 (dense scan)': 12, 'fails (fine d1)': 4, 'survives': 21}
+181 {'fails D1 (Prop PP)': 39, 'fails D1 (medium scan)': 104, 'fails D1 (dense scan)': 12, 'fails (fine d1)': 4, 'survives': 22}
+201 {'fails D1 (Prop PP)': 39, 'fails D1 (medium scan)': 113, 'fails D1 (dense scan)': 22, 'fails (fine d1)': 4, 'survives': 23}
+221 {'fails D1 (Prop PP)': 42, 'fails D1 (medium scan)': 127, 'fails D1 (dense scan)': 24, 'fails (fine d1)': 4, 'survives': 24}
+241 {'fails D1 (Prop PP)': 47, 'fails D1 (medium scan)': 138, 'fails D1 (dense scan)': 27, 'fails (fine d1)': 4, 'survives': 25}
+261 {'fails D1 (Prop PP)': 59, 'fails D1 (medium scan)': 143, 'fails D1 (dense scan)': 27, 'fails (fine d1)': 4, 'survives': 28}
+281 {'fails D1 (Prop PP)': 59, 'fails D1 (medium scan)': 153, 'fails D1 (dense scan)': 32, 'fails (fine d1)': 4, 'survives': 33}
+301 {'fails D1 (Prop PP)': 59, 'fails D1 (medium scan)': 165, 'fails D1 (dense scan)': 37, 'fails (fine d1)': 4, 'survives': 36}
+321 {'fails D1 (Prop PP)': 59, 'fails D1 (medium scan)': 183, 'fails D1 (dense scan)': 39, 'fails (fine d1)': 4, 'survives': 36}
+322 {'fails D1 (Prop PP)': 59, 'fails D1 (medium scan)': 183, 'fails D1 (dense scan)': 40, 'fails (fine d1)': 4, 'survives': 36}

@@ -1,0 +1,11 @@
+[1] P-(D-u)zbar = 0
+[2] e-(1-u)zbar = 0
+[3] P+a e - e(u) zbar = 0
+[4] u0 = (D+a)/(1+a): 0
+[5] dP-de - D dm = 0
+[6] det = B - C
+[7] gain-diff identity: 0
+[8] d/dt[L(r,mu,t)-a t^2] + 2a(r-C mu) = 0
+[9] L(cFI z,z,z) - a(D-1)^2 z^2/(1+a) = 0
+[10] quadratic in r: 0
+[11] u0-1 = (B - C - 1)/(a + 1)

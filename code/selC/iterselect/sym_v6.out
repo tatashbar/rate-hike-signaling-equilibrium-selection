@@ -1,0 +1,30 @@
+netrate form                                  residual = 0
+F decomposition                               residual = 0
+min_w Phi                                     residual = 0
+twin P+                                       residual = 0
+twin P-                                       residual = 0
+struct(d) P_p                                 residual = 0
+struct(d) -P_p                                residual = 0
+Step3(iii) display                            residual = 0
+gainG interval radius^2                       residual = 0
+g_hi(m_p)                                     residual = 0
+g_hi(m*)                                      residual = 0
+P_p+a tau bound at w_p=u0 hi                  residual = 0
+(T) expansion                                 residual = 0
+T slope in w_p                                residual = 0
+T at m_p=hi, w_p=u0 hi                        residual = 0
+T at m_p=0 = hi*T0/2                          residual = 0
+T0 closed form (1+a)C^2-D(2u0-D)              residual = 0
+Case1 identity                                residual = 0
+Case1 positivity decomposition                residual = 0
+Case1A L(cFI hi)                              residual = 0
+del identity                                  residual = 0
+del argmin                                    residual = 0
+Up' separated <=> w>=u0 t                     residual = 0
+notouch: indiff <=> delta*beta = D dm (P-+P+) residual = 0
+notouch: (1+a)u0=D+a                          residual = 0
+ODE form                                      residual = 0
+oneround L diff                               residual = 0
+D-u0                                          residual = 0
+1-u0                                          residual = 0
+u0-D positive form                            residual = 0

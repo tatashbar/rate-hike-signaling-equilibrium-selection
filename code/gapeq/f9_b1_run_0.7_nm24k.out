@@ -1,0 +1,35 @@
+b1_run  f=0.7  q_N=67668407/350636826 (=0.19298716501614693; float q 0.19298716501614693)  psi_hat=4825084/114876865 (=0.0420022256004)  Pihat slopes in [0.0419791221323, 0.0420253290686]
+  |h| <= 2.755e-05 on [-8/5, 8/5] (h = Pihat - psi_hat y); grid: 160 cells in p, 24000 uniform m steps
+  m grid: 24082 steps; first stretch eps = 1.0e-09;  sum I0 in [0.999999999986478, 1.000000000013555]
+  switch prior p_s in [0.32285554749513873, 0.32285554749514395] (Delta(p,2) > 0 below, < 0 above); Delta(0,-2) = -0.06716 < 0
+  Delta on 163 x 24083 points in 474.4s; max width 1.01e-07
+
+(a) nodes: 161 priors p_k = k/100 (k = 0..160); 448.1s.  lambda band width (tz) <= 7.73e-06, anchored Lemma P width <= 1.44e-04 (where f_z mass > 1e-6)
+    max |delta(p_k)| <= 4.1440e-08 ; max enclosure width 7.62e-08 ; |delta(0)| <= 6.70e-11 (oddness: delta(0) = 0)
+    float check: max |mid S_enc - S_gapmodel| = 2.07e-08 (gapmodel quadrature/spline approximation of A^2)
+    p=0.00 tz  delta in [-6.694e-11,  6.696e-11]
+    p=0.16 tz  delta in [-1.418e-10,  9.319e-11]
+    p=0.32 tz  delta in [-4.144e-08,  7.749e-12]
+    p=0.48 an  delta in [-2.176e-11, -1.139e-11]
+    p=0.64 an  delta in [-8.799e-11,  3.576e-11]
+    p=0.80 an  delta in [-5.018e-10,  3.448e-10]
+    p=0.96 an  delta in [-1.938e-09,  1.481e-09]
+    p=1.12 an  delta in [-5.455e-09,  4.393e-09]
+    p=1.28 an  delta in [-1.231e-08,  1.026e-08]
+    p=1.44 an  delta in [-2.372e-08,  2.028e-08]
+    p=1.60 an  delta in [-4.069e-08,  3.547e-08]
+
+(b) cells: 161 boxes (33 through-zero, 128 anchored); 736.0s
+    Pi_u' widths: max 4.07e-07 (tz), 4.67e-06 (anchored);  Pi_c' width max 8.04e-07
+    tz derivative side terms: max kappa(T1+T2) bound 1.54e-07; max N_nu 1.01e-03; max M_mu 4.57e-03
+    SLOPE NORM: ||delta'||_inf <= 3.4264e-06  (= 6.784e-05 psi*,  psi* = 0.050505)
+      cell [1.5900, 1.6000] an: delta' in [-3.426e-06,  2.197e-06]
+      cell [1.5800, 1.5900] an: delta' in [-3.365e-06,  2.493e-06]
+      cell [1.5700, 1.5800] an: delta' in [-3.302e-06,  2.443e-06]
+      cell [1.5600, 1.5700] an: delta' in [-3.239e-06,  2.395e-06]
+      cell [1.5500, 1.5600] an: delta' in [-3.177e-06,  2.346e-06]
+
+(c) SUP NORM: sup_{|p| <= 8/5} |delta(p)| <= 6.9735e-08   (nodes alone: 4.1440e-08)
+    in scaled units (RESULT.md, z in [-1,1]): sup |delta| <= 3.4868e-08; slope norm unchanged
+
+runtime 1663.0s

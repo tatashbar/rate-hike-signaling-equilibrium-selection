@@ -1,0 +1,2 @@
+|A d| max 1.0385477386787212e-06
+{"r": 3e-06, "ok": true, "kappa": 0.14822468175234463, "max_rhs": 1.528389522788173e-06, "max_tail_term": 7.117580470027221e-07, "max_kappa_r": 4.4467404525747857e-07, "tail_max": 3.3720796291259214e-07, "m0_bracket": [-0.00318038268909184, 0.00318038286539892], "D_node_lo": 1.0107655766285413, "D_gt_1": true, "kinds": "lllllllllllllllnhhhhhhhhhhhhhhh", "secs": 219}

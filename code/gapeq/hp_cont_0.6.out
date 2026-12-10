@@ -1,0 +1,10 @@
+hp_cont f=0.6: q_N = 35912317/195636363 = 0.183566676712 ; eta(q_N) <= 2.1216e-6 ; B: r = 1/100000, M = 1/200 (LOC radii, F95.md) ; M3 = 10.0
+[d/dq] sup_B ||(Pi_c - Pi_u)[P]||_X <= |Pi_c'| 0.131443 + |Pi_u'| 0.0205131 = 0.151956 ; sup_B ||(Pi_c - Pi_u)[P]''|| <= 0.00759002
+[Q] dq = 2.9e-6 : Q = [0.183563776712, 0.183569576712]
+  theta(Q) <= 0.7437711 < 1 ; eta(Q) <= 2.56227e-6 ; theta r + eta = 9.99998e-6 <= r = 1.0e-5 ; sup||S_q(P)''|| <= 0.0046107 <= M = 0.005 ; K3(Q) <= 7.43752 <= M3 ; theta2(Q) <= 0.43605704 < theta(Q) ; C21(Q) <= 273.47443
+  binding test at 1.01 dq: contraction radius theta r + eta <= r
+[Theorem 7'] for every q in Q: S_q has exactly one fixed point Pi_q in B, Pi_q in B3(M3), and
+  ||Pi_q - Pi_q'||_X <= 0.593048 |q - q'| ; |Pi_q - Pi_q'|_c <= 0.593048 |q - q'| (c = 0.0011252) ;
+  q -> Pi_q is C^{1,1} into X, dPi_q/dq = (I - D_q(Pi_q))^{-1} (Pi_c - Pi_u)[Pi_q], with ||(I - D_q)^{-1}||_X <= 3.9027605 ; the remainder uses L21(Q) <= 11075.753
+[aside] smallest certified M-invariant level at q_N (per-cell closures): M_min = 0.00440607 ; hence ||Pi*''|| <= 0.00440607
+[verdict] PASS ; 1s

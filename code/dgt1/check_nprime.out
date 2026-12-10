@@ -1,0 +1,14 @@
+P'=aDQ/(P+aQ): True
+rFI-r=(P+aQ)/(1+a) and =Delta(a-(1+a)lam) at P=-lam*Delta,Q=(1-lam)Delta: True
+m0 0.0 D_l(m0) 1.08 Delta(-1),Delta(1) 0.02282240016119741 -0.02282240016119741
+lam(lo)=0.0: P increasing True, P(m0-)=0.55108 (>0 means jump at node)
+lam(lo)=-0.5: P increasing True, P(m0-)=0.55785 (>0 means jump at node)
+lam(lo)=-3.0: P increasing True, P(m0-)=0.60383 (>0 means jump at node)
+m0-m 0.01 lambda 1.0969784684848483
+m0-m 0.0001 lambda 1.0970314426795733
+m0-m 1e-06 lambda 1.0970314479744154
+m0-m 1e-08 lambda 1.0970314476000007
+lambda_s(D_l(m0)) 1.0970314479804146
+lam(lo)=0.0: hi side min S=1.1022 >0, min lambda=27.057 >= lambda_b(Dbar)=6.153: True
+lam(lo)=-0.5: hi side min S=1.1157 >0, min lambda=27.279 >= lambda_b(Dbar)=6.153: True
+lam(lo)=-3.0: hi side min S=1.2077 >0, min lambda=28.783 >= lambda_b(Dbar)=6.153: True

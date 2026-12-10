@@ -1,0 +1,61 @@
+# command: python -I p10_stored.py uniform_survivors.json
+survivor 0: D=5.7964 a=7.1676 C=1.9925 I=[-1.000, 1.706] b=-0.5861 (relative position 0.153) delta=5.422e-04 a/(D(D-2))=0.326 ; midpoint beliefs: True ; indifference defect -1.9e-15
+   window below rB: rB - delta*[1e-6..1], 300    :  300 rates, not deterred at    0, largest margin -14.23
+   rB - delta*[1..1e4], 200                      :  184 rates, not deterred at    0, largest margin -14.23
+   window above rA: rA + delta*[1e-6..1], 300    :  300 rates, not deterred at    0, largest margin -380.7
+   rA + delta*[1..1e4], 200                      :  184 rates, not deterred at    0, largest margin -182.5
+   gap, 3000 equally spaced                      : 3000 rates, not deterred at    0, largest margin -176.4
+   above rB, 500 log-spaced to 40                :  500 rates, not deterred at    0, largest margin -2.905
+   below rA, 500 log-spaced to 40                :  500 rates, not deterred at    0, largest margin -2.481
+   variant (deleting type among types in play): 800 rates, not deterred at 0
+   TOTAL not deterred: 0  ->  SURVIVES in our engine
+survivor 1: D=5.8893 a=8.7468 C=1.8219 I=[-1.000, 0.537] b=0.3089 (relative position 0.852) delta=1.049e-06 a/(D(D-2))=0.382 ; midpoint beliefs: True ; indifference defect 1.9e-16
+   window below rB: rB - delta*[1e-6..1], 300    :  300 rates, not deterred at    0, largest margin -115.5
+   rB - delta*[1..1e4], 200                      :  200 rates, not deterred at    0, largest margin -114.9
+   window above rA: rA + delta*[1e-6..1], 300    :  300 rates, not deterred at    0, largest margin -5.737
+   rA + delta*[1..1e4], 200                      :  200 rates, not deterred at    0, largest margin -5.737
+   gap, 3000 equally spaced                      : 3000 rates, not deterred at    0, largest margin -53.1
+   above rB, 500 log-spaced to 40                :  500 rates, not deterred at    0, largest margin -0.2351
+   below rA, 500 log-spaced to 40                :  500 rates, not deterred at    0, largest margin -3.142
+   variant (deleting type among types in play): 800 rates, not deterred at 0
+   TOTAL not deterred: 0  ->  SURVIVES in our engine
+survivor 2: D=5.9511 a=11.5225 C=1.9427 I=[-1.000, 1.415] b=-0.2383 (relative position 0.315) delta=1.184e-05 a/(D(D-2))=0.490 ; midpoint beliefs: True ; indifference defect 5.6e-16
+   window below rB: rB - delta*[1e-6..1], 300    :  300 rates, not deterred at    0, largest margin -0.1619
+   rB - delta*[1..1e4], 200                      :  200 rates, not deterred at    0, largest margin -0.1618
+   window above rA: rA + delta*[1e-6..1], 300    :  300 rates, not deterred at    0, largest margin -239.6
+   rA + delta*[1..1e4], 200                      :  200 rates, not deterred at    0, largest margin -228.5
+   gap, 3000 equally spaced                      : 3000 rates, not deterred at    0, largest margin -85.56
+   above rB, 500 log-spaced to 40                :  500 rates, not deterred at    0, largest margin -6.137
+   below rA, 500 log-spaced to 40                :  500 rates, not deterred at    0, largest margin -0.1859
+   variant (deleting type among types in play): 800 rates, not deterred at 0
+   TOTAL not deterred: 0  ->  SURVIVES in our engine
+survivor 3: D=5.9823 a=7.4657 C=1.9676 I=[-1.000, 2.022] b=-0.7676 (relative position 0.077) delta=5.198e-03 a/(D(D-2))=0.313 ; midpoint beliefs: True ; indifference defect 4.2e-15
+   window below rB: rB - delta*[1e-6..1], 300    :  300 rates, not deterred at    0, largest margin -60.94
+   rB - delta*[1..1e4], 200                      :  138 rates, not deterred at    0, largest margin -61.02
+   window above rA: rA + delta*[1e-6..1], 300    :  300 rates, not deterred at    0, largest margin -548.6
+   rA + delta*[1..1e4], 200                      :  138 rates, not deterred at    0, largest margin -114.5
+   gap, 3000 equally spaced                      : 3000 rates, not deterred at    0, largest margin -60.95
+   above rB, 500 log-spaced to 40                :  500 rates, not deterred at    0, largest margin -11.17
+   below rA, 500 log-spaced to 40                :  500 rates, not deterred at    0, largest margin -0.3351
+   variant (deleting type among types in play): 800 rates, not deterred at 0
+   TOTAL not deterred: 0  ->  SURVIVES in our engine
+survivor 4: D=5.8520 a=8.9730 C=1.8393 I=[-1.000, 1.724] b=-0.4951 (relative position 0.185) delta=5.927e-05 a/(D(D-2))=0.398 ; midpoint beliefs: True ; indifference defect 2.6e-15
+   window below rB: rB - delta*[1e-6..1], 300    :  300 rates, not deterred at    0, largest margin -8.292
+   rB - delta*[1..1e4], 200                      :  200 rates, not deterred at    0, largest margin -8.292
+   window above rA: rA + delta*[1e-6..1], 300    :  300 rates, not deterred at    0, largest margin -345.4
+   rA + delta*[1..1e4], 200                      :  200 rates, not deterred at    0, largest margin -233.2
+   gap, 3000 equally spaced                      : 3000 rates, not deterred at    0, largest margin -155.9
+   above rB, 500 log-spaced to 40                :  500 rates, not deterred at    0, largest margin -6.989
+   below rA, 500 log-spaced to 40                :  500 rates, not deterred at    0, largest margin -1.973
+   variant (deleting type among types in play): 800 rates, not deterred at 0
+   TOTAL not deterred: 0  ->  SURVIVES in our engine
+survivor 5: D=5.2260 a=7.3307 C=1.9636 I=[-1.000, 1.479] b=-0.3527 (relative position 0.261) delta=2.451e-04 a/(D(D-2))=0.435 ; midpoint beliefs: True ; indifference defect 1.4e-15
+   window below rB: rB - delta*[1e-6..1], 300    :  300 rates, not deterred at    0, largest margin -2.19
+   rB - delta*[1..1e4], 200                      :  199 rates, not deterred at    0, largest margin -2.19
+   window above rA: rA + delta*[1e-6..1], 300    :  300 rates, not deterred at    0, largest margin -227.3
+   rA + delta*[1..1e4], 200                      :  199 rates, not deterred at    0, largest margin -94.51
+   gap, 3000 equally spaced                      : 3000 rates, not deterred at    0, largest margin -91.15
+   above rB, 500 log-spaced to 40                :  500 rates, not deterred at    0, largest margin -0.861
+   below rA, 500 log-spaced to 40                :  500 rates, not deterred at    0, largest margin -1.62
+   variant (deleting type among types in play): 800 rates, not deterred at 0
+   TOTAL not deterred: 0  ->  SURVIVES in our engine

@@ -1,0 +1,19 @@
+# command: python -I p10_brute.py 5.6 9 1.9 0 0.001 0.5
+D=5.6 a=9 C=1.9 b=0 delta=0.001 ; rate r = rB - 0.5*delta = 0.950000000 (rA=-0.950500 rB=0.950500)
+round 1: M = [-1.0000, 1.0000]; deletes 399 types, z from -1.0000 to 0.9950 (0 by empty gain set); survivors z in [0.2500, 1.0000] (2 types)
+    examples: z=-1.000 dominated by z'=-0.995 ; z=0.995 dominated by z'=1.000
+round 2 would delete every type: stop
+final M = [0.2500, 1.0000]; min over m in M of the largest gain = -26.0968 at m = 1.0000 (deterred iff <= 0); the type that gains most there: z = -1.000
+for comparison, over all m in [-1, 1]: min of the largest gain = -85.3768 at m = -1.0000
+D=5.6 a=9 C=1.9 b=0 delta=0.001 ; rate r = rB - 2*delta = 0.948500000 (rA=-0.950500 rB=0.950500)
+round 1: M = [-1.0000, 1.0000]; deletes 385 types, z from -1.0000 to 0.9950 (0 by empty gain set); survivors z in [-0.9950, 1.0000] (16 types)
+    examples: z=-1.000 dominated by z'=-0.995 ; z=0.995 dominated by z'=1.000
+round 2 deletes nothing: stop
+final M = [-0.9950, 1.0000]; min over m in M of the largest gain = -84.354 at m = -0.9950 (deterred iff <= 0); the type that gains most there: z = 1.000
+for comparison, over all m in [-1, 1]: min of the largest gain = -85.3015 at m = -1.0000
+D=5.6 a=9 C=1.9 b=0 delta=0.001 ; rate r = rB - -1*delta = 0.951500000 (rA=-0.950500 rB=0.950500)
+round 1: M = [-1.0000, 1.0000]; deletes 400 types, z from -1.0000 to 0.9950 (0 by empty gain set); survivors z in [1.0000, 1.0000] (1 types)
+    examples: z=-1.000 dominated by z'=-0.995 ; z=0.995 dominated by z'=1.000
+round 2 would delete every type: stop
+final M = [1.0000, 1.0000]; min over m in M of the largest gain = -26.0785 at m = 1.0000 (deterred iff <= 0); the type that gains most there: z = -1.000
+for comparison, over all m in [-1, 1]: min of the largest gain = -85.4521 at m = -1.0000

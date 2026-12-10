@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/research/signaling-hikes/fcr/kn128b/run.py", line 6, in <module>
+    runpy.run_path(C+'/r17_kn160.py',run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/project-files/research/signaling-hikes/code/r17_kn160.py", line 17, in <module>
+    ok,lhs,FX,kinds,secs,res,aB=krawczyk(M,x,np.full(len(x),r0))
+                                ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/project-files/research/signaling-hikes/code/r13_krawczyk.py", line 19, in krawczyk
+    X=IA(x-r,x+r); FX,JX,kinds=M.F(X,box=True)
+                               ~~~^^^^^^^^^^^^
+  File "/mnt/project-files/research/signaling-hikes/code/r13_disc.py", line 249, in F
+    a,b_,kd,m0=s.stage(Pd,sl,j,box); Pu.append(a); Xu.append(b_); kinds.append(kd)
+               ~~~~~~~^^^^^^^^^^^^^
+  File "/mnt/project-files/research/signaling-hikes/code/r13_disc.py", line 199, in stage
+    lams=s.lam_path(lam0,A,D,box)
+  File "/mnt/project-files/research/signaling-hikes/code/r13_disc.py", line 103, in lam_path
+    if not (np.all(Ak.v.lo>=0) and np.all(Dk.v.hi<=1) and np.all(w0.lo>0) and np.all(w0.hi<=1)): raise ValueError('g_lambda>=1 hypotheses fail')
+                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: g_lambda>=1 hypotheses fail

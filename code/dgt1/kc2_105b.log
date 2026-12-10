@@ -1,0 +1,2 @@
+{"S": 16000, "secs": 141, "width_P": 1.4181749340980156e-06, "width_X": 1.4181401637447523e-05, "mid_P": 3.137672927033819e-09, "mid_X": 3.139345661207216e-08}
+{"fail_intervals": [], "fail_measure": 0, "rho": 0.5, "f": 1.05, "Np": 31, "K": 321, "r": 4e-06, "x": "kc2_x2_0.5_1.05.npy", "p_cells_initial": 160, "depth_limit": 14, "m_cells_per_side": 1500, "cells_passed": 288, "node_cells": 4, "max_depth_used": 4, "failures": 0, "fail_examples": [], "Dglob": [0.9995473972172798, 1.0128467035802562], "secs": 65, "all_priors_ok": true}

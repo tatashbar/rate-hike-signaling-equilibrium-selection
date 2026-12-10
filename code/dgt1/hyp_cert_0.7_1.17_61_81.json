@@ -1,0 +1,20 @@
+{
+ "rho": 0.7,
+ "f": 1.17,
+ "Np": 61,
+ "K": 81,
+ "r": 1e-10,
+ "z_min": 0.4258883552314909,
+ "D2_ok": true,
+ "Dl_lo": 0.914025112234656,
+ "Dbar": 1.031050829229817,
+ "node_cond": true,
+ "Dl_pos": true,
+ "priors": 61,
+ "m_cells_per_side": 400,
+ "zero_crossing_cells": 1,
+ "failures": 0,
+ "fail_examples": [],
+ "secs": 1,
+ "all_ok": true
+}

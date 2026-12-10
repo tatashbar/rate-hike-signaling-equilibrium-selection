@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "code/selC/jumps/shapeI_brute.py", line 39, in <module>
+    rng=np.random.default_rng(int(sys.argv[1])); tot=0
+                                  ~~~~~~~~^^^
+IndexError: list index out of range

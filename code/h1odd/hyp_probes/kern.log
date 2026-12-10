@@ -1,0 +1,5 @@
+n=64 kernels in 202s; kinds llllltttttttttttttttttttttttttttttttttttttttttttttttttttttthhhhh
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+n=128 kernels in 749s; kinds llllllllltttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttthhhhhhhhh
+n=256 kernels in 1376s; kinds lllllllllllllllllltttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttthhhhhhhhhhhhhhhhhh

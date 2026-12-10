@@ -1,0 +1,66 @@
+newton 0 |F| 6.142e-05 7.8s tttttttttttttthh
+newton 1 |F| 8.696e-10 8.5s tttttttttttttthh
+newton 2 |F| 1.110e-16 8.3s tttttttttttttthh
+saved x_J16_K40_a3125_591_kap3o125_rho7o10_sig1.npy
+Pi(p)/p: [0.022385 0.022385 0.022385 0.022386 0.022386 0.022386 0.022387 0.022387
+ 0.022387 0.022388 0.022388 0.022388 0.022388 0.022389 0.022389 0.022389]
+{
+ "tag": "J16_K40_a3125_591_kap3o125_rho7o10_sig1",
+ "J": 16,
+ "K": 40,
+ "a": "3125/591",
+ "r": 1e-09,
+ "pass_": false,
+ "max_lhs_over_r": 1.6499873601729091,
+ "norm_I_AJ": 1.5781690299561553,
+ "residual": 1.1102230246251565e-16,
+ "secs": 22.607900381088257,
+ "kinds": "tttttttttttttthh",
+ "v_lo": 0.06761740533894885,
+ "v_hi": 0.0890457186120543,
+ "vband": 0.1590419806243271,
+ "Dl_lo": 0.5384796992272171,
+ "Dl_hi": 0.5591838549313501,
+ "Pi_over_p": [
+  0.022385,
+  0.022385,
+  0.022385,
+  0.022386,
+  0.022386,
+  0.022386,
+  0.022387,
+  0.022387,
+  0.022387,
+  0.022388,
+  0.022388,
+  0.022388,
+  0.022388,
+  0.022389,
+  0.022389,
+  0.022389
+ ],
+ "X_over_p": [
+  0.286418,
+  0.286418,
+  0.286417,
+  0.286416,
+  0.286415,
+  0.286414,
+  0.286414,
+  0.286413,
+  0.286413,
+  0.286411,
+  0.286411,
+  0.286411,
+  0.286411,
+  0.28641,
+  0.28641,
+  0.28641
+ ]
+}
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/research/signaling-hikes/status-table/nonlinear_r9/cert/readoff.py", line 12, in <module>
+    M=Model(a=a,J=J,K=K,**envpar()); x=np.load('x_%s.npy'%tag); kr=json.load(open('kraw_%s.json'%tag)); assert kr['pass_']; r=kr['r']
+                                                                                                               ~~^^^^^^^^^
+AssertionError
+EXIT 1

@@ -1,0 +1,13 @@
+458
+0
+50
+100
+150
+200
+250
+300
+350
+400
+450
+DONE Counter({('cpool', 'pool[riley,riley]', True): 105, ('any', 'pool[riley,riley]', True): 65, ('fullpool', 'pool[none,none]', False): 38, ('cpool', 'pool[none,none]', False): 36, ('real', 'double-Riley', True): 25, ('any', 'pool[none,none]', False): 20, ('fullpool', 'pool[none,none]', True): 19, ('fullpool', 'pool[none,riley]', True): 17, ('fullpool', 'pool[riley,riley]', True): 15, ('fullpool', 'Riley-top', True): 13, ('cpool', 'pool[none,riley]', False): 11, ('any', 'double-Riley', True): 11, ('fullpool', 'pool[riley,none]', True): 10, ('any', 'pool[none,none]', True): 10, ('cpool', 'pool[riley,none]', False): 9, ('any', 'pool[none,riley]', True): 8, ('any', 'pool[none,riley]', False): 8, ('cpool', 'pool[none,riley]', True): 6, ('cpool', 'Riley-top', True): 6, ('any', 'pool[riley,none]', True): 6, ('real', 'pool[none,riley]', False): 4, ('any', 'Riley-top', True): 4, ('any', 'pool[riley,none]', False): 4, ('cpool', 'pool[riley,none]', True): 3, ('fullpool', 'pool[none,riley]', False): 2, ('fullpool', 'pool[riley,none]', False): 1, ('cpool', 'pool[none,none]', True): 1, ('real', 'pool[none,none]', False): 1})
+dense survivors with a hike lowering P in the band: 0

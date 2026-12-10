@@ -1,0 +1,2 @@
+draws 1500, below-threshold draws 828, sufficient-test passes 148, passes violating the necessary condition 0
+min (C/D)/T among passes: 2.584

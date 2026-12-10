@@ -1,0 +1,24 @@
+b4_x2 f=0.95: q=120805681/557894992 psi_hat=44964815/919364697 D_L=0.993677947371 ; delta=1/5000, M=1/100 (scaled units)
+  BOUND2 (Pi_L): int|k|+c0 <= 0.9937564142, N2 <= 0.00716053, N3 = |d_m0 T| <= 0.0011, N_c <= 0.9599377, inf int min(A_c,B_c) >= 0.16628115
+  BOUND1/3: eps0 = ||Pihat'-psi_hat|| <= 0.00010884, eta = ||delta'|| <= 1.4657e-5 ; NL/G'>0 caps r < n/a (not in b3_nk2.out) ; C_W <= 6.927361298
+  ||Pihat''||_inf = 0.00088153975 (scaled, exact rational spline; = 2 x paper units)
+  ball: r = delta - eps0 = 9.116e-5 ; every P in B has ||P - Pi_L||_X <= delta
+  engine (ball delta): TV0 <= 1.71864, TV1(a,b) <= 6414.83, TV2(a,b) <= 5.46245e+07, TV1(2a,b) <= 12731.5, TV2(1,b/2a) <= 856980, TV1(eps_g,bM) <= 2.5606, TV1(|c|+eps_g,bM) <= 388.736
+[TZ constants] Dl in [0.9928859474, 0.9944699474]; lambda in [0.9929850566, 0.994530114]; x in [0.9859701131, 0.9890602279]
+  -Phi_lambda in [1.0220856, 1.028503]; g = 143.67136; g' = alpha_lo = 142.67136; alpha_hi/alpha_lo = 1.296576315; Phi_D <= 1.000099819; b <= 0.0071147627; |lambda*'| <= 78.453744
+  |Dl'| <= L_D = 0.171452 ; |lambda'| <= ell1 = 17.2922 ; ||T||_TV <= T_tz = 36.582873 (Lemma TZ1)
+[theta_B] through-zero priors: (1-q)[beta rho T_tz = 14.1873, rho|c|V12(a,b;1,0) = 12.8543, rho V12(a,b;g~) = 0.0966748] -> 27.346188
+  anchored priors: (1-q)[beta rho ||T|| = 1.37288, rho kappa |c| e1 = 407.95, rho kappa TV1 eps_g = 0.497552] -> 410.02846
+  q N_c = 0.20786336 ; theta_B = sup_{P in B} ||D(P)||_X <= 410.02846   [Certified, given BOUND4 Section 8]
+[contraction] need eta <= (1 - theta_B) r: r_min = eta/(1-theta_B) = -3.5833692e-8 <= r = 9.116e-5 : False
+[invariance] Nc2 = sup ||Pi_c''||/||P''|| <= 0.50123442 ; anchored constant term (1-q) rho^2 kappa c^2 e1(1,0) = 12.4676
+  sup_{P in B} ||S(P)''|| <= max(through-zero 0.462672, anchored 12.5784) vs M = 0.01 ; ||Pihat''|| = 0.00088154 <= M : False
+  equivalently ||S(P)''|| <= theta_M M + C_0 with theta_M (tz) = 46.2672, theta_M (an) = 11.0866
+  smallest M (bisection, same engine envelopes) with S(B_M) in K_M: M_min n/a (invariance fails at M)
+[X2] theta2 = q Nc2 + (1-q) beta rho^2 max(T_an, T_tz) <= 7.2022025   [Certified, all priors]
+  C21 (anchored priors) <= 32093.6 = (1-q) rho^2 [kappa (A2/a) TV2 A2 = 31930.4, 2 beta TV1(G_P') = 150.757, beta M TV1 = 12.4388]
+  X2 inverse: not available (theta_B or theta2 >= 1)
+[defect X2] ||S(Pihat)''|| <= 6.81604 ; ||delta''|| <= ||S(Pihat)''|| + ||Pihat''|| <= 6.81692 ; ||delta'|| <= 1.4657e-5
+[verdict] theta_B < 1: False ; contraction radius: False ; K_M invariance: False  ->  FAIL
+  => no conclusion: the bootstrap test fails at these (delta, M)
+total 0.8s

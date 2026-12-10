@@ -1,0 +1,20 @@
+{"f": 0.4, "res": 1.6653345369377348e-16, "odd": 0.5720591491257575, "even": [0.9639263991638931, 0.0], "odd_dev": 0.0, "Pi0": 0.0, "secs": 22.66639757156372}
+{"f": 0.41, "res": 6.050715484207103e-15, "odd": 0.5736663850184045, "even": [0.9662935976719637, 0.0], "odd_dev": 0.0, "Pi0": 0.0, "secs": 37.90413570404053}
+{"f": 0.42, "res": 5.1209037010835345e-15, "odd": 0.5752823523434554, "even": [0.9686759664196669, 0.0], "odd_dev": 0.0, "Pi0": 0.0, "secs": 37.552340030670166}
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/research/signaling-hikes/r9_pitchfork/branch.py", line 31, in <module>
+    M,x,res,_=solve(f,x)            # counts frozen at previous solution
+              ~~~~~^^^^^
+  File "/mnt/attach/project-files/research/signaling-hikes/r9_pitchfork/branch.py", line 18, in solve
+    Fv,J,k=M.F(IA.c(x)); r=Fv.mid
+           ~~~^^^^^^^^^
+  File "/mnt/project-files/research/signaling-hikes/papers/signaling-hikes-paper/code/project/r13_disc.py", line 249, in F
+    a,b_,kd,m0=s.stage(Pd,sl,j,box); Pu.append(a); Xu.append(b_); kinds.append(kd)
+               ~~~~~~~^^^^^^^^^^^^^
+  File "/mnt/project-files/research/signaling-hikes/papers/signaling-hikes-paper/code/project/r13_disc.py", line 190, in stage
+    mv,side,hs,_=s.build(m0d,segs,n)
+                 ~~~~~~~^^^^^^^^^^^^
+  File "/mnt/project-files/research/signaling-hikes/papers/signaling-hikes-paper/code/project/r13_disc.py", line 135, in build
+    dirn=1.0 if b>float(A.v.mid) else -1.0
+                        ^^^
+AttributeError: 'NoneType' object has no attribute 'v'

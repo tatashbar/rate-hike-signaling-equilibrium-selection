@@ -1,0 +1,41 @@
+# command: python -I p10_search2.py belowb 3000 401 NPROC (NPROC at most 4; not recorded)
+mode=belowb draws=3000 seed=401 time=909s
+  first failure window        : 2798
+  first failure outside       : 170
+  first failure window-dense  : 0
+  first failure outside-dense : 8
+  first failure SURVIVES      : 24
+  regime a > D(D-2): 0 draws, 0 survive
+  regime a < D(D-2): 3000 draws, 24 survive
+  outside-dense D=6.4875 a=15.4201 C=3.9733 b=+0.02672 delta=4.409e-06 a/(D(D-2))=0.530
+  SURVIVES D=5.6061 a=10.5774 C=3.4813 b=-0.00156 delta=5.903e-05 a/(D(D-2))=0.523
+  outside-dense D=5.5964 a=11.2663 C=3.3738 b=+0.02009 delta=6.402e-06 a/(D(D-2))=0.560
+  outside-dense D=5.7201 a=10.6772 C=3.1729 b=-0.02946 delta=7.586e-04 a/(D(D-2))=0.502
+  SURVIVES D=4.6312 a=5.3363 C=2.9905 b=+0.00932 delta=6.354e-03 a/(D(D-2))=0.438
+  SURVIVES D=5.7505 a=2.7470 C=3.9705 b=+0.01839 delta=2.811e-06 a/(D(D-2))=0.127
+  SURVIVES D=5.0869 a=5.9422 C=3.6041 b=-0.00628 delta=2.273e-06 a/(D(D-2))=0.378
+  SURVIVES D=4.5413 a=2.3134 C=3.3591 b=+0.00963 delta=1.095e-03 a/(D(D-2))=0.200
+  SURVIVES D=4.8973 a=3.9698 C=3.6386 b=+0.02883 delta=2.606e-03 a/(D(D-2))=0.280
+  SURVIVES D=5.1489 a=2.2866 C=3.6564 b=-0.00263 delta=7.609e-04 a/(D(D-2))=0.141
+  outside-dense D=3.8282 a=2.5598 C=2.9102 b=-0.02430 delta=1.101e-05 a/(D(D-2))=0.366
+  outside-dense D=3.9423 a=1.8311 C=3.4451 b=+0.00430 delta=1.779e-05 a/(D(D-2))=0.239
+  SURVIVES D=4.2738 a=1.6404 C=3.4449 b=-0.03792 delta=6.597e-05 a/(D(D-2))=0.169
+  SURVIVES D=6.5581 a=9.0050 C=3.7512 b=-0.01572 delta=2.326e-04 a/(D(D-2))=0.301
+  SURVIVES D=4.5593 a=1.1848 C=3.8157 b=+0.02699 delta=8.858e-03 a/(D(D-2))=0.102
+  SURVIVES D=4.9648 a=7.0032 C=3.9409 b=+0.00239 delta=3.092e-06 a/(D(D-2))=0.476
+  SURVIVES D=6.9579 a=12.3868 C=2.9187 b=-0.00034 delta=1.559e-05 a/(D(D-2))=0.359
+  SURVIVES D=5.2001 a=6.7400 C=3.9552 b=+0.03210 delta=2.754e-06 a/(D(D-2))=0.405
+  SURVIVES D=6.9113 a=6.6779 C=3.6938 b=+0.03413 delta=6.983e-04 a/(D(D-2))=0.197
+  SURVIVES D=4.3840 a=1.9911 C=3.4148 b=+0.00418 delta=7.902e-03 a/(D(D-2))=0.191
+  SURVIVES D=4.4225 a=3.0859 C=3.3845 b=-0.04354 delta=1.918e-04 a/(D(D-2))=0.288
+  SURVIVES D=4.9448 a=6.3841 C=3.8801 b=-0.01267 delta=1.775e-06 a/(D(D-2))=0.438
+  SURVIVES D=4.4743 a=1.8619 C=3.4785 b=+0.03291 delta=1.487e-04 a/(D(D-2))=0.168
+  outside-dense D=4.6796 a=4.7832 C=3.4195 b=-0.04753 delta=2.190e-05 a/(D(D-2))=0.381
+  SURVIVES D=5.1086 a=6.2893 C=3.8409 b=+0.01308 delta=2.016e-05 a/(D(D-2))=0.396
+  SURVIVES D=5.0442 a=4.2132 C=3.3872 b=+0.04959 delta=9.889e-04 a/(D(D-2))=0.274
+  SURVIVES D=5.8194 a=6.0916 C=3.6072 b=-0.04777 delta=5.385e-04 a/(D(D-2))=0.274
+  SURVIVES D=6.0011 a=10.4714 C=3.3613 b=-0.03376 delta=3.823e-03 a/(D(D-2))=0.436
+  SURVIVES D=6.3253 a=7.8443 C=3.4507 b=-0.00324 delta=4.175e-04 a/(D(D-2))=0.287
+  outside-dense D=5.4520 a=10.6878 C=3.0269 b=+0.00858 delta=1.299e-06 a/(D(D-2))=0.568
+  SURVIVES D=4.6584 a=4.2035 C=3.3362 b=+0.00640 delta=4.071e-05 a/(D(D-2))=0.339
+  outside-dense D=4.0108 a=3.4397 C=3.6809 b=+0.04385 delta=2.586e-03 a/(D(D-2))=0.427

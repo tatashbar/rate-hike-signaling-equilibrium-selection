@@ -1,0 +1,11 @@
+Delta(lo) = 0.00e+00; c- = 0.26919 < H'(lo) = 0.59687 < c+ = 0.91066 ; c_FI0 = 0.79581
+Gamma+: min(r - rFI) = 1.149e-08 (at the start 1.149e-08), min(rgap - r) = 1.693e-08, min(r' - H') = 0.2243, slope at start 0.91066
+Gamma-: r(hi) - rFI(hi) = -1.2912 (negative: fails at the top); max(r - rFI) = -5.266e-08
+global IC: best gain from mimicking = 0.00e+00
+rates above the range: beliefs at which a lower type gains more than hi: 0; best gain of any type under belief hi: -1.507e-02
+rates below the range: beliefs at which a higher type gains more than lo: 0; best gain of any type under ANY belief: -6.800e-04; under belief lo: -6.800e-04
+limit (v): sup distance of the D1 play of the perturbed game from Gamma+
+  eta = 1e-01: anchored side 4.322e-02 ; through-zero side 3.330e-02 (m0 - lo = 2.22e-01)
+  eta = 1e-02: anchored side 3.533e-03 ; through-zero side 3.474e-03 (m0 - lo = 2.08e-02)
+  eta = 1e-03: anchored side 3.485e-04 ; through-zero side 3.484e-04 (m0 - lo = 2.07e-03)
+  eta = 1e-04: anchored side 3.485e-05 ; through-zero side 3.485e-05 (m0 - lo = 2.07e-04)

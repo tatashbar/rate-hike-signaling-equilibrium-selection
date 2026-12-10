@@ -1,0 +1,18 @@
+B=0.800 C=0.760 a=0.250 x=0.400: monotone r True, P_R=-0.1676, one-round D1 fails 0/30, iterated D1 fails 30/30, (I2) True
+D1 jump eq: D=0.056 C/D=49.86 a=1.352 x=0.249  P_R=-0.284  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.419 C/D=42.69 a=5.549 x=0.768  P_R=-1.056  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.111 C/D=7.40 a=1.226 x=0.370  P_R=-0.400  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.190 C/D=47.21 a=2.324 x=0.862  P_R=-1.129  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.575 C/D=44.54 a=5.323 x=0.256  P_R=-0.316  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.074 C/D=32.42 a=1.624 x=0.272  P_R=-0.331  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.067 C/D=32.77 a=3.493 x=0.063  P_R=-0.096  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.249 C/D=26.90 a=0.933 x=0.257  P_R=-0.239  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.667 C/D=49.08 a=5.546 x=0.729  P_R=-0.847  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.754 C/D=39.64 a=6.150 x=0.425  P_R=-0.466  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.697 C/D=10.15 a=5.517 x=0.449  P_R=-0.509  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.234 C/D=28.85 a=5.138 x=0.158  P_R=-0.238  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.621 C/D=3.74 a=7.314 x=0.211  P_R=-0.262  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.171 C/D=8.10 a=3.603 x=0.055  P_R=-0.081  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.893 C/D=19.88 a=3.864 x=0.400  P_R=-0.359  iterated D1 fails 16/16  (I2) True
+D1 jump eq: D=0.541 C/D=3.60 a=5.448 x=0.303  P_R=-0.385  iterated D1 fails 16/16  (I2) True
+{'built': 120, 'mono': 120, 'd1': 16, 'd1_iter_survive': np.int64(0), 'd1_I2': 16, 'pred_fail': np.int64(16)}

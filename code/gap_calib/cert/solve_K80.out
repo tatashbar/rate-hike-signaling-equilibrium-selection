@@ -1,0 +1,7 @@
+newton 0 |F| 1.428e-03 5.6s tttttthhhhhhhhhh
+newton 1 |F| 3.111e-07 6.4s tttttthhhhhhhhhh
+newton 2 |F| 1.388e-14 6.7s tttttthhhhhhhhhh
+newton 3 |F| 4.441e-16 7.1s tttttthhhhhhhhhh
+saved x_J16_K80_a10_9.npy
+Pi(p)/p: [0.093487 0.093488 0.093488 0.093489 0.093489 0.093488 0.093487 0.093483
+ 0.093475 0.093459 0.093433 0.093396 0.093347 0.093286 0.093213 0.093128]

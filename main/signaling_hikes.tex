@@ -1,0 +1,939 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\usepackage{xr-hyper}
+\usepackage[hidelinks,hyperfootnotes=false]{hyperref}
+\externaldocument[S-]{supp_labels}[signaling_hikes_supplement.pdf]
+\externaldocument[C-]{../companion/comp_labels}[../companion/certified_computations.pdf]
+\usepackage{etoolbox}
+\DeclareTextCommandDefault{\textasteriskcentered}{\ensuremath{*}}
+\DeclareTextCommandDefault{\textbullet}{\ensuremath{\bullet}}
+\DeclareTextCommandDefault{\textsection}{\ensuremath{\mathsection}}
+\newcommand{\setstretch}[1]{\renewcommand{\baselinestretch}{#1}\selectfont}
+\renewcommand{\baselinestretch}{1.15}
+\newlength{\bibsep}
+\makeatletter
+\renewcommand\@biblabel[1]{}
+\renewenvironment{thebibliography}[1]{\section*{References}%
+  \list{}{\usecounter{enumiv}\setlength{\labelwidth}{0pt}\setlength{\labelsep}{0pt}\setlength{\leftmargin}{1.5em}%
+  \setlength{\itemindent}{-1.5em}\setlength{\itemsep}{\bibsep}\setlength{\parsep}{0pt}}%
+  \sloppy\clubpenalty4000\widowpenalty4000\sfcode`\.=\@m}{\endlist}
+\makeatother
+\setlength{\bibsep}{3pt}
+\setlength{\tabcolsep}{4.5pt}
+\setlength{\emergencystretch}{3em}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{assumption}{Assumption}
+\newtheorem{hypothesis}{Hypothesis}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\EP}{\mathbb{E}^{P}}
+\newcommand{\psis}{\psi^{*}}
+\newcommand{\Pib}{\bar\Pi}
+\newcommand{\Xb}{\bar X}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cU}{\mathcal{U}}
+\newcommand{\cB}{\mathfrak{B}}
+\newcommand{\cA}{\mathfrak{A}}
+\newcommand{\Dl}{D_{\ell}}
+\newcommand{\rFI}{r_{\mathrm{FI}}}
+\newcommand{\rgap}{r_{\mathrm{gap}}}
+\newcommand{\cFI}{c_{\mathrm{FI}}}
+\newcommand{\TV}{\operatorname{TV}}
+\newcommand{\Lip}{\operatorname{Lip}}
+% ====== END POINT OF THE CERTIFIED BRANCH (calibration s=4/5); same value as in the companion. ======
+\newcommand{\branchEndPct}{49.2}         % percent of the gap (rounded down)
+% ==========================================================================================
+\makeatletter
+\DeclareRobustCommand{\src}[1]{{\def\_{\string_}\edef\@srcpath{#1}\expandafter\href\expandafter{\expandafter.\expandafter.\expandafter/\@srcpath}{\nolinkurl{#1}}}}
+\makeatother
+\newcommand{\status}[1]{\textsc{[#1]}}
+
+\definecolor{s1}{HTML}{257DE0}
+\definecolor{s2}{HTML}{F47230}
+\definecolor{s3}{HTML}{00B894}
+
+\title{When Does a Rate Hike Backfire?\\ Equilibrium Selection in a Sticky-Price Signaling Game\\ with Frozen-Rate Risk}
+\author{Tohid Atashbar\thanks{The views expressed in this paper are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.}}
+\newcommand{\vdate}{10 December 2026}
+\date{Version v1.0, \vdate}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+When a better-informed central bank raises its rate by surprise, the public learns both that policy is tighter and that the bank may have seen stronger demand. Can the second effect make a hike raise inflation? In a discretionary New Keynesian model in which the rate is a signal, we ask which equilibrium the D1 refinement selects. The answer is damping, not reversal: in the selected equilibrium a hike lowers inflation in almost every state, and the information effect only weakens it, by a factor tied to the share of fundamental news in policy surprises, about $30\%$ at the share the data suggest (output weight $a=1$). A risk that next period's rate is frozen weakens hikes further but, with linear stage play, does not reverse them below a closed-form threshold; above it the result rests on slope conditions that hold in every computed case (numerical) and are certified in interval arithmetic only for a discretized model, with no proved bound on its distance from ours. Backfire returns at liftoff from a hard floor and when a slope coefficient exceeds one. The current-quarter output nowcast, not later forecasts, separates the equilibria.
+\end{abstract}
+
+\noindent\textbf{Keywords:} monetary policy; signaling; Fed information effect; D1 refinement; discretion; frozen policy rate; computer-assisted proof.\\
+\noindent\textbf{JEL codes:} E52, E58, D82, C72.
+
+\section{Introduction}\label{sec:intro}
+
+When a central bank raises its policy rate by surprise, the public learns two things: that policy is tighter, and that the bank may know something about the economy that the public does not. If the second lesson dominates, a hike could raise inflation and the forecasts that follow it. Fed forecasts carry information beyond private ones (\hyperlink{cite.romer2000}{Romer and Romer}, \hyperlink{cite.romer2000}{2000}), and after a contractionary surprise private forecasters revise their output forecasts \emph{up} (\hyperlink{cite.nakamura2018}{Nakamura and Steinsson}, \hyperlink{cite.nakamura2018}{2018}): the ``Fed information effect,'' whose size is disputed (\hyperlink{cite.jarocinski2020}{Jaroci{\'n}ski and Karadi}, \hyperlink{cite.jarocinski2020}{2020}; \hyperlink{cite.bauer2023}{Bauer and Swanson}, \hyperlink{cite.bauer2023}{2023}). Models with a better-informed bank study how policy reveals its information (\hyperlink{cite.cukierman1986}{Cukierman and Meltzer}, \hyperlink{cite.cukierman1986}{1986}; \hyperlink{cite.vickers1986}{Vickers}, \hyperlink{cite.vickers1986}{1986}; \hyperlink{cite.baeriswyl2010}{Baeriswyl and Cornand}, \hyperlink{cite.baeriswyl2010}{2010}), and some show that such reversals \emph{can} be equilibria (\hyperlink{cite.berkelmans2011}{Berkelmans}, \hyperlink{cite.berkelmans2011}{2011}; \hyperlink{cite.melosi2017}{Melosi}, \hyperlink{cite.melosi2017}{2017}; \hyperlink{cite.tang2015}{Tang}, \hyperlink{cite.tang2015}{2015}). But signaling games have many perfect Bayesian equilibria (PBE), and refinements are needed to make predictions (\hyperlink{cite.chokreps1987}{Cho and Kreps}, \hyperlink{cite.chokreps1987}{1987}; \hyperlink{cite.bankssobel1987}{Banks and Sobel}, \hyperlink{cite.bankssobel1987}{1987}). So the question for policy is one of selection: \emph{is the equilibrium in which hikes backfire the one that a standard refinement picks?}
+
+We answer it in a linearized Calvo economy. The bank acts under discretion, privately sees a natural-rate shock and a shock to its own output target, and both become public a period later. With probability $q$, known to all, next period's rate is frozen at its steady-state level, so that it can move neither down nor up; we call $q$ frozen-rate risk. We apply the D1 criterion of \hyperlink{cite.chokreps1987}{Cho and Kreps} (\hyperlink{cite.chokreps1987}{1987}), in the continuum form of \hyperlink{cite.ramey1996}{Ramey} (\hyperlink{cite.ramey1996}{1996}), period by period, in its standard form: it restricts beliefs only after rates that no type chooses, and on path beliefs follow Bayes' rule as a conditional distribution of the type given the rate. The \emph{selected} equilibrium is the one whose stage play survives D1 in every period, within the class of play that each result states.
+
+\paragraph{The answer: damping, not reversal.} In the selected equilibrium a hike lowers inflation. The public's inference that a hike signals strong demand pushes inflation up, but never by more than the direct effect of the tighter rate: per unit of the rate, the inflation response lies between $-(1-s)$ and $0$ in units of $\sigma\kappa$, where $s$ is the share of fundamental news in policy surprises (Theorem~\ref{thm:B}, Corollary~\ref{cor:size}). At the share the data suggest ($s\approx0.2$) a hike is about $30\%$ weaker than without the information effect when $a=1$, and about $22\%$ weaker when $a=5$. Frozen-rate risk weakens it further, at the threshold $q_M$ to between $44\%$ and $80\%$ of its size at $q=0$, without reversing it (Theorem~\ref{thm:A3}).
+
+\paragraph{What separates the equilibria in data.} With frozen-rate risk a hike lowers inflation, output and the forecast of current output, and \emph{raises} the forecasts of inflation and output for every later quarter (Propositions~\ref{prop:F} and~\ref{prop:G}). So rising longer-horizon forecasts after a hike, the usual evidence for the information effect, are consistent with a hike that works. The statistic that tells the equilibria apart is the revision of the current-quarter output nowcast: it falls in the selected equilibrium and rises in the backfiring one.
+
+\paragraph{Where backfire survives.} Backfire remains in equilibria that fail the refinement, and in refined play we find it in two departures. At liftoff from a hard floor on the current rate the lowest states can pool, and the hike that ends the pool raises inflation when the floor is shallow (Section~\ref{sec:floor}). And when frozen-rate risk is high enough that a slope coefficient $D$ exceeds one, refined play backfires for small shocks (Section~\ref{sec:dgt1}). In both cases the effects we compute are small.
+
+\paragraph{Magnitudes.} The signaling channel alone is small. At the central calibration the model raises four-quarter inflation forecasts by $0.0007$ points per point of the funds rate, against about $0.15$ in survey data (Section~\ref{sec:calib}). So in the model, signaling about current fundamentals accounts for a small part of the measured effect.
+
+\paragraph{Results.} The answer rests on five sets of results.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \emph{Reduction} (Proposition~\ref{prop:reduction}). With one-period publication the public's inference is static, as in the model with known lagged states of \hyperlink{cite.mertens2016}{Mertens} (\hyperlink{cite.mertens2016}{2016}) and, in a similar information structure, \hyperlink{cite.tang2015}{Tang} (\hyperlink{cite.tang2015}{2015}); we show that every stationary Markov equilibrium with linear stage play then reduces to a sequence of static signaling games $G(B,C,a)$ with loss $(Bm-r)^2+a(z+Cm-r)^2$ in the bank's type $z$, the public belief $m$ and the scaled rate $r$. At $q=0$, $B=s$ and $C=0$. A linear equilibrium $r=cz$ backfires iff $c<B$.
+\item \emph{No frozen-rate risk} (Theorem~\ref{thm:B}). Every D1 equilibrium among all PBE of the stage game, pooling, mixed and non-monotone ones included, plays the conventional linear strategy, and the belief after its rate is correct for almost every type. On a null set of types Bayes' rule leaves the belief free, and there inflation can have the other sign; under the pointwise form of Bayes' rule the result holds for every type.
+\item \emph{Belief-dependent continuation values} ($C>0$; Section~\ref{sec:allPBE}). Among linear and continuous increasing separating profiles the D1 play exists, is unique and never backfires (Theorems~\ref{thm:R} and~\ref{thm:N}); in the quadratic stage game it is the sender-best separating play of \hyperlink{cite.wengwuyin2023}{Weng et~al.} (\hyperlink{cite.wengwuyin2023}{2023}). Among all PBE one round of D1 admits pools whose jump can raise inflation; iterated D1 removes them and, when the prior has a density bounded away from zero and infinity, selects the conventional play among all pure-strategy PBE that satisfy a condition on beliefs (Theorem~\ref{thm:iterselectall}).
+\item \emph{Frozen-rate risk} (Sections~\ref{sec:dyn} and~\ref{sec:gap}). There are closed-form thresholds $q_M$ and $q^*$, with $q_M<q^*$ at every calibration we use (the order can fail when the fundamental share is small and persistence is high). Below $q_M$ the refined equilibrium with linear stage play is conventional and, among linear Markov equilibria without a constant term, it is the only one with conventional stage play and $D<D_M$ (Theorem~\ref{thm:A3}). Between $q_M$ and $q^*$ the absence of backfire follows from slope conditions on the equilibrium inflation function, which hold in every computed case of the continuous model and, in interval arithmetic, for a discretized model $M_N$ at twelve points; no error bound from $M_N$ to the continuous model is proved, so the certificate does not transfer. At low persistence $M_N$ also has a mirror pair of biased equilibria, and no hike backfires in them either. With a one-sided floor in place of the freeze, hikes in unconstrained periods still lower inflation in our computations, but later output forecasts can fall (Section~\ref{sec:onesided}).
+\item \emph{Departures} (Section~\ref{sec:depart}): a hard floor on the current rate, and $D>1$.
+\end{enumerate}
+
+\paragraph{What is proved and what is not.} The results of Sections~\ref{sec:stage} and~\ref{sec:dyn} are proved, apart from examples and searches marked as numerical. Section~\ref{sec:gap} combines a proved conditional reduction with numerical evidence for the continuous model and certificates for $M_N$, which are computer-assisted proofs in outward-rounded interval arithmetic; the companion's computer-assisted result for the continuous model is at another calibration and says nothing about the computed one. Table~\ref{tab:statusc} gives the status of the main results. The computations, and a map from each claim to the script that checks it, are in a companion paper (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}); the other proofs, and the results that Section~\ref{sec:depart} summarizes, are in the online supplement, whose numbers carry the prefix S.
+
+\section{Related literature}\label{sec:lit}
+
+\paragraph{The information effect in data.} \hyperlink{cite.romer2000}{Romer and Romer} (\hyperlink{cite.romer2000}{2000}) show that the Fed's internal forecasts are better than commercial ones and that private forecasters revise their inflation forecasts in the direction of the Fed's information after policy actions; \hyperlink{cite.campbell2012}{Campbell et~al.} (\hyperlink{cite.campbell2012}{2012}) distinguish ``Delphic'' from ``Odyssean'' guidance. \hyperlink{cite.nakamura2018}{Nakamura and Steinsson} (\hyperlink{cite.nakamura2018}{2018}) document that private output forecasts rise after contractionary surprises. \hyperlink{cite.jarocinski2020}{Jaroci{\'n}ski and Karadi} (\hyperlink{cite.jarocinski2020}{2020}) separate policy shocks from information shocks by the comovement of rates and stock prices, and \hyperlink{cite.bauer2023}{Bauer and Swanson} (\hyperlink{cite.bauer2023}{2023}) argue that much of the apparent effect is the Fed reacting to public news. \hyperlink{cite.miranda2021}{Miranda-Agrippino and Ricco} (\hyperlink{cite.miranda2021}{2021}) purge high-frequency surprises of the Fed's information and find conventional responses.
+
+\paragraph{Central bank signaling.} A central bank signals its preferences in \hyperlink{cite.cukierman1986}{Cukierman and Meltzer} (\hyperlink{cite.cukierman1986}{1986}) and \hyperlink{cite.vickers1986}{Vickers} (\hyperlink{cite.vickers1986}{1986}); in \hyperlink{cite.ellingsen2001}{Ellingsen and S{\"o}derstr{\"o}m} (\hyperlink{cite.ellingsen2001}{2001}) market rates move in opposite directions after a policy move depending on whether it is read as news about the economy or about the bank's preferences. \hyperlink{cite.kimchoi2023}{Kim and Choi} (\hyperlink{cite.kimchoi2023}{2023}) apply a refinement in a monetary signaling game with two types: a bank that commits to its rate signals a supply shock, and the intuitive criterion selects the least-cost separating equilibrium. We work with a continuum of types and a discretionary bank, and apply D1 to all perfect Bayesian equilibria of the canonical stage game and, when output expectations respond ($C>0$), iterated D1 to all pure-strategy ones. \hyperlink{cite.baeriswyl2010}{Baeriswyl and Cornand} (\hyperlink{cite.baeriswyl2010}{2010}), \hyperlink{cite.melosi2017}{Melosi} (\hyperlink{cite.melosi2017}{2017}) and \hyperlink{cite.tang2015}{Tang} (\hyperlink{cite.tang2015}{2015}) study a policy rate that signals the bank's information in models with linear equilibria. In \hyperlink{cite.melosi2017}{Melosi} (\hyperlink{cite.melosi2017}{2017}) a hike can raise inflation expectations because it signals demand shocks, but the rate follows a Taylor-type rule, so the question of which equilibrium the bank plays does not arise; here the bank chooses the rate, and the refinement selects among equilibria; \hyperlink{cite.tang2015}{Tang} (\hyperlink{cite.tang2015}{2015}) shows that discretionary signaling can have several linear equilibria, without selecting among them. \hyperlink{cite.mertens2016}{Mertens} (\hyperlink{cite.mertens2016}{2016}) derives optimal discretionary policy when the bank has private information about its own output target; when lagged states are revealed to the public the signal extraction is static and he obtains the linear equilibrium in closed form, unique among the linear time-invariant policies that his sign restriction admits. We use the same device and, as he does, a privately observed shock to the bank's output target; we add private information about demand, and we do not restrict the equilibrium to be linear. \hyperlink{cite.jia2022}{Jia} (\hyperlink{cite.jia2022}{2023}), \hyperlink{cite.kokonas2025}{Kokonas et~al.} (\hyperlink{cite.kokonas2025}{2025}) and the working paper of \hyperlink{cite.hanjia2025}{Han and Jia} (\hyperlink{cite.hanjia2025}{2025}) study the information effect in richer environments, with linear or unique equilibria. \hyperlink{cite.aihu2025}{Ai and Hu} (\hyperlink{cite.aihu2025}{2025}) obtain the information effect without any information advantage of the bank about the economy: the public learns the bank's long-run rate target from a policy rule with shocks, in a Markov equilibrium selected by minimum state variables. In their model the bank does not choose the rate strategically, so there is no signaling game and no selection among equilibria by a refinement.
+
+\paragraph{Signaling games, refinements and discretion.} The stage game is a signaling game in the tradition of \hyperlink{cite.spence1973}{Spence} (\hyperlink{cite.spence1973}{1973}) and of limit pricing (\hyperlink{cite.milgrom1982}{Milgrom and Roberts}, \hyperlink{cite.milgrom1982}{1982}). We use D1 (\hyperlink{cite.chokreps1987}{Cho and Kreps}, \hyperlink{cite.chokreps1987}{1987}) in the form of \hyperlink{cite.ramey1996}{Ramey} (\hyperlink{cite.ramey1996}{1996}) (\hyperlink{cite.bankssobel1987}{Banks and Sobel} (\hyperlink{cite.bankssobel1987}{1987}) define the related divinity criterion), and for $C>0$ also iterated refinements (\hyperlink{cite.kohlberg1986}{Kohlberg and Mertens}, \hyperlink{cite.kohlberg1986}{1986}) and the undefeated criterion of \hyperlink{cite.mailath1993}{Mailath et~al.} (\hyperlink{cite.mailath1993}{1993}). For signaling games with quadratic payoffs, \hyperlink{cite.wengwuyin2023}{Weng et~al.} (\hyperlink{cite.wengwuyin2023}{2023}) characterize the separating equilibrium that is best for the sender (their Riley equilibrium): it is linear exactly when a parameter of the payoffs is positive (in our notation $0<D<1$) and the state at which sender and receiver agree lies in the type space; otherwise it is not linear and starts with no distortion at an end type, or at both end types when the parameter is negative and that state is inside. On separating play our stage game is a special case of theirs after a change of variable, so the shapes of the separating profiles in Proposition~\ref{prop:Lprime} and Theorem~\ref{thm:R}, and of the two-branch profile for $D>1$, are theirs. They do not apply a refinement and do not consider pooling or mixed equilibria. Our results are which of these profiles the refinement selects, and in which class (among all perfect Bayesian equilibria when $C=0$; among linear and continuous increasing separating profiles, and by iterated D1 among pure-strategy equilibria, when $C>0$; for $D>1$ existence only), that the profile is a perfect Bayesian equilibrium of our game, and what it implies for inflation. Single crossing flips sign across the zero-inflation line in our stage game (Lemma~\ref{lem:SC}); \hyperlink{cite.chen2022}{Chen et~al.} (\hyperlink{cite.chen2022}{2022}) study double-crossing preferences and \hyperlink{cite.frankel2019}{Frankel and Kartik} (\hyperlink{cite.frankel2019}{2019}) two-dimensional types. In \hyperlink{cite.kartik2009}{Kartik} (\hyperlink{cite.kartik2009}{2009}) a cost of misreporting the type leads to inflated messages and pooling at the highest ones; here the cost of a rate is its effect on the bank's own loss. Under discretion Markov equilibria can be multiple without private information, the expectation traps of \hyperlink{cite.albanesi2003}{Albanesi et~al.} (\hyperlink{cite.albanesi2003}{2003}) and \hyperlink{cite.king2004}{King and Wolman} (\hyperlink{cite.king2004}{2004}). At the lower bound, \hyperlink{cite.eggertsson2003}{Eggertsson and Woodford} (\hyperlink{cite.eggertsson2003}{2003}) study optimal policy, \hyperlink{cite.adam2007}{Adam and Billi} (\hyperlink{cite.adam2007}{2007}) show that the risk of reaching it changes discretionary policy before it binds, and \hyperlink{cite.armenter2018}{Armenter} (\hyperlink{cite.armenter2018}{2018}) that discretion with a lower bound can have several Markov equilibria. Our device is cruder: in a constrained period the rate moves in neither direction, and the risk of such a period gives the bank a motive to manage the signal ($C>0$). Backfire at $D>1$ is not the neo-Fisherian effect of \hyperlink{cite.garcia2019}{Garc{\'\i}a-Schmidt and Woodford} (\hyperlink{cite.garcia2019}{2019}) and \hyperlink{cite.uribe2022}{Uribe} (\hyperlink{cite.uribe2022}{2022}): here the surprise is transitory. The New Keynesian framework follows \hyperlink{cite.clarida1999}{Clarida et~al.} (\hyperlink{cite.clarida1999}{1999}), \hyperlink{cite.woodford2003}{Woodford} (\hyperlink{cite.woodford2003}{2003}) and \hyperlink{cite.gali2015}{Gal{\'i}} (\hyperlink{cite.gali2015}{2015}), and E-stability \hyperlink{cite.evans2001}{Evans and Honkapohja} (\hyperlink{cite.evans2001}{2001}).
+
+\section{The model}\label{sec:model}
+
+\subsection{Economy, information and policy}
+
+Time is discrete, $t=0,1,2,\dots$ The economy is the linearized Calvo New Keynesian model with discount factor $\beta\in(0,1)$, Phillips-curve slope $\kappa>0$ and intertemporal elasticity $\sigma>0$:
+\begin{equation}\label{eq:NK}
+\pi_t=\beta\,\EP_t\pi_{t+1}+\kappa\,\EP_t x_t,\qquad x_t=\EP_t x_{t+1}-\sigma\big(i_t-\EP_t\pi_{t+1}\big)+\theta_t.
+\end{equation}
+$\EP_t$ is the public's expectation at $t$ after it observes the policy rate $i_t$; prices set at $t$ use only public information.
+
+\paragraph{Shocks and information.} The demand shock $\theta_t$, measured in units of output (so the natural rate is $\theta_t/\sigma$), is AR(1), $\theta_t=\rho\theta_{t-1}+e_t$ with $\rho\in[0,1)$. The policy shock $\nu_t$ is i.i.d.: a shock to the bank's output target, the ``pure monetary shock.'' The bank sees $(\theta_t,\nu_t)$ when it sets $i_t$; the public sees $i_t$ and past rates. Both $\theta_t$ and $\nu_t$ are published at the end of period $t$ (a one-period publication lag, as with data releases and minutes; this is the information structure with known lagged states of \hyperlink{cite.mertens2016}{Mertens}, \hyperlink{cite.mertens2016}{2016}). So the public's prior mean of $\theta_t$, $p_t=\rho\theta_{t-1}$, is common knowledge. Write $z_t=\theta_t+\nu_t$; the bank's stage type is $z=z_t-p_t=e_t+\nu_t$, and $s\in(0,1)$ denotes the fundamental share of its information. The publication lag makes the prior common knowledge and the period problem static: tomorrow's prior does not depend on today's rate. With noisy publication the type would be two-dimensional and the bank would also signal for reputational reasons (\hyperlink{cite.vickers1986}{Vickers}, \hyperlink{cite.vickers1986}{1986}; \hyperlink{cite.cukierman1986}{Cukierman and Meltzer}, \hyperlink{cite.cukierman1986}{1986}); the static case isolates the inference about the current shock that the information-effect literature measures.
+
+\begin{assumption}[Linear regression]\label{ass:LR}
+$\E[\theta_t-p_t\mid z_t-p_t]=s\,(z_t-p_t)$.
+\end{assumption}
+
+Assumption~\ref{ass:LR} holds for Gaussian shocks. D1 needs compact supports, so for the refined results we use:
+
+\begin{assumption}[Bounded shocks]\label{ass:LRb}
+$e_t$ and $\nu_t$ are sums of $n_1$ and $n_2$ i.i.d.\ copies of a bounded symmetric variable whose support has $\pm w$ as its endpoints. Then $s=n_1/(n_1+n_2)$, Assumption~\ref{ass:LR} holds, the stage type lies in $[-M,M]$ with $M=n_1w/s$, and reachable priors satisfy $|p|<\rho n_1 w/(1-\rho)$.
+\end{assumption}
+
+The \emph{computed model} used in Section~\ref{sec:gap} has $e,\nu\sim U[-1,1]$ independent, so $s=\tfrac12$, the type $m=e+\nu\in[-2,2]$ has density $(2-|m|)/4$, and reachable priors lie in $[-\bar P,\bar P]$ with $\bar P=\rho/(1-\rho)$. Throughout, $\beta=0.99$, $\kappa=0.1$, $\sigma=1$.
+
+\paragraph{Frozen-rate risk.} With probability $q\in[0,1)$, known to all, a period is \emph{constrained}: $\sigma i_t$ stays at its steady-state level whatever the state, so the rate can move neither down nor up, nothing is learned from it, and the demand shock passes through to output. The canonical case is $q=0$. We call $q$ \emph{frozen-rate risk}: the probability that next period's rate is frozen. The effective lower bound on interest rates motivates the device and gives the data proxy for $q$ in Section~\ref{sec:calib}, with one caveat: the freeze is symmetric and does not depend on the state, while an actual lower bound stops only cuts and binds only in low states. Section~\ref{sec:onesided} replaces the freeze by a one-sided floor. Nor is the freeze a floor on the rate the bank chooses today; Section~\ref{sec:floor} treats such a hard floor.
+
+\paragraph{The bank.} The bank acts under discretion (a Markov strategy, no commitment) and minimizes $\E\sum_t\beta^t[\pi_t^2+\varpi(x_t+\nu_t)^2]$ with output weight $\varpi>0$. We write $a=\varpi/\kappa^2$.
+
+\paragraph{Equilibrium and refinement.} An equilibrium is a stationary Markov perfect Bayesian equilibrium (MPBE): the bank's Borel, possibly mixed, strategy depends on the current state, and beliefs follow Bayes' rule, in the sense that the belief after a rate is a conditional distribution of the stage type given the rate. We refine by D1 (\hyperlink{cite.chokreps1987}{Cho and Kreps}, \hyperlink{cite.chokreps1987}{1987}), period by period, after every rate that no type chooses with positive probability; for pure strategies these are the rates outside the range of the strategy, as in the continuum version of \hyperlink{cite.ramey1996}{Ramey} (\hyperlink{cite.ramey1996}{1996}). This fixes the belief after the rates of almost every type, which is weaker than the pointwise form of \hyperlink{cite.mailath1987}{Mailath} (\hyperlink{cite.mailath1987}{1987}), in which the belief after each separating rate is the type that plays it. A rise in $\nu_t$ with $\theta_t$ fixed is a contractionary policy shock. It \emph{backfires} if it raises $\pi_t$, and \emph{does nothing} if it leaves $i_t$ and $\pi_t$ unchanged. We call a contractionary policy shock that raises $i_t$ a \emph{hike}, and a hike backfires when the shock does; a shock that does nothing is not a hike.
+
+\subsection{The stage game}
+
+For $B\ge0$, $C\ge0$, $a>0$ and a type interval $I=[\mathrm{lo},\mathrm{hi}]$, the stage game $G(B,C,a)$ has a sender of type $z\in I$ who chooses a scaled rate $r\in\R$, a receiver whose belief about $z$ has mean $m$, and sender loss
+\begin{equation}\label{eq:stageloss}
+L(r,m,z)=(Bm-r)^2+a\,(z+Cm-r)^2 .
+\end{equation}
+The first square is scaled inflation $\pi/\kappa$, the second the scaled output gap relative to target, $x+\nu$. We write $D=B-C$. A linear strategy is $r=cz$, and we write $u=c-C$. The full-information rate of type $z$ is $\rFI(z)=\cFI z$ with $\cFI=(B+a(1+C))/(1+a)$. On path in a linear equilibrium, inflation is $(B/c-1)r$, so a policy shock backfires iff $c<B$, i.e.\ iff $u<D$.
+
+Table~\ref{S-tab:notation} in the supplement collects the notation.
+
+\subsection{Reduction of the dynamic game}
+
+\begin{theorem}[Reduction, $q=0$]\label{thm:A}
+Under Assumption~\ref{ass:LR}, with $q=0$, in every stationary MPBE whose stage play in every period is a linear equilibrium of the stage game that does not backfire (for $0<D<1$, the conventional root of Proposition~\ref{prop:L}(iv)) and whose outcome functions $\Pi(p)=\E[\pi_\tau\mid p_\tau=p]$ and $X(p)=\E[x_\tau\mid p_\tau=p]$ are affine, the bank's period problem is $G(s,0,a)$ with type $z=z_t-p_t$, scaled rate $r=\sigma i_t-p_t$ and belief $m=\EP[z\mid r]$. Inflation is $\pi_t=\kappa(sm-r)$, the target gap is $x_t+\nu_t=z-r$, and the period loss is $\kappa^2L$. The parameters $\beta$, $\sigma$ and $\rho$ drop out.
+\end{theorem}
+
+\noindent The restriction to play that does not backfire is needed: the expectation-trap equilibria of Remark~\ref{rem:traps} are stationary linear MPBE at $q=0$ on the larger root with $D>1$, where that root backfires. The proof is in Supplement~\ref{S-app:mainproofs}.
+
+\medskip
+With frozen-rate risk the continuation values load on the public's belief. Conjecture stationary linear Markov outcomes $\E[\pi_\tau\mid p_\tau]=\psi p_\tau$ and $\E[x_\tau\mid p_\tau]=\chi p_\tau$, and define
+\begin{equation}\label{eq:coeffs}
+A=1+\rho\chi+\sigma\rho\psi,\qquad B=s\Big(A+\frac{\beta\rho\psi}{\kappa}\Big),\qquad C=s(A-1),\qquad D=B-C=s\Big(1+\frac{\beta\rho\psi}{\kappa}\Big).
+\end{equation}
+Let $\psis=\kappa(1-s)/(s\beta\rho)$ be the value of $\psi$ at which $D=1$; in the computed model $\psis=\kappa/(\beta\rho)$.
+
+\begin{proposition}[Exact reduction with frozen-rate risk]\label{prop:reduction}
+In a stationary linear Markov equilibrium, in an unconstrained period, $\pi/\kappa=Bm+\iota-r$ and $x+\nu=z+Cm-r$, with $\iota=\beta\rho\psi p/\kappa$ and $r=\sigma i-Ap$. The shift $z=z'+\delta$, $m=m'+\delta$, $r=r'+(1+C)\delta$ with $\delta=\iota/(1-D)$ restores $G(B,C,a)$ exactly on the shifted type interval. With stage play $r'=(u+C)z'$, the unconstrained outcomes are $\psi_u=\beta\rho\psi R$ and $\chi_u=(1-u)\beta\rho\psi/(\kappa(D-1))$ with $R=(D-u)/(D-1)$; in a constrained period $\chi_c=A$ and $\psi_c=\kappa A+\beta\rho\psi$. A stationary linear MPBE on the root branch $u(D)$ corresponds to a zero of
+\[
+\cG(q,D)=(1-q\rho)\big[\psi-q\psi_c-(1-q)\psi_u\big],\qquad \psi=\kappa(D/s-1)/(\beta\rho),
+\]
+with $\chi$ eliminated. At $D=1$ the shift is undefined; along the conventional root $u_+(1)=1$ and $u_+'(1)=0$, so $R\to1$ and the map extends continuously.
+\end{proposition}
+
+\noindent The proof is in Supplement~\ref{S-app:mainproofs}. The coefficient $D$ depends on $\psi$ alone, and $D\ge s>0$ whenever $\psi\ge0$. So an ``inaction region'' $D<0$, in which extreme states would pool, does not arise on the relevant branch; the region that matters is $D>1$, where (Proposition~\ref{prop:L}) every linear equilibrium backfires.
+
+\section{The stage game}\label{sec:stage}
+
+\subsection{Linear equilibria and learnability}
+
+\begin{proposition}[Linear equilibria]\label{prop:L}
+Linear equilibria $r=cz$ of $G(B,C,a)$ are the roots of
+\begin{equation}\label{eq:root}
+(1+a)u^2-(2D+a)u+D^2=0\iff (D-u)^2=a\,u(1-u),\qquad u=c-C.
+\end{equation}
+\begin{enumerate}[label=(\roman*),itemsep=1pt]
+\item Every real root has $u\in[0,1]$, so $c\in[C,1+C]$: a policy shock always lowers actual output.
+\item Real roots exist iff $D(D-1)\le a/4$ (the discriminant is $a(a+4D(1-D))$).
+\item An equilibrium backfires iff $u<D$.
+\item If $0<D<1$ there is exactly one root on each side of $D$, $u_-<D<u_+$, and $c_-<B<\cFI<c_+<1+C$ with $c_\pm=C+u_\pm$.
+\item If $D>1$ every root backfires.
+\end{enumerate}
+\end{proposition}
+
+The root equation and the condition for real roots in (ii) are those of \hyperlink{cite.wengwuyin2023}{Weng et~al.} (\hyperlink{cite.wengwuyin2023}{2023}, Proposition~2) after the change of variable $r\mapsto r-(B+aC)m/(1+a)$. We call $r=c_+z$ the \emph{conventional} equilibrium and $r=c_-z$ the \emph{backfiring} one. For $C=0$, $a=1$, $B=\tfrac12$ the two equilibria have $k=B/c=2\mp\sqrt2$, i.e.\ $k\approx0.586$ (conventional) and $k\approx3.414$ (backfiring). Under perceived beliefs $m=br$ the best response is $c(b)=a(1-Cb)/[(Bb-1)^2+a(1-Cb)^2]$; let $T(b)=1/c(b)$.
+
+\begin{proposition}[E-stability]\label{prop:E}
+At a linear equilibrium $b^*=1/c$, $T'(b^*)-1=(C+u)(2Du-D-u)/[u(u-D)]$. If $0\le D\le1$, the conventional root is E-stable and the backfiring root is E-unstable (at $D=1$, $u=1$, and at $D=0$, $u=0$, the formula is read as its limit along the branch; at $D=1$ the limit is $-(1+C)$, and at $D=0$, since the backfiring root is $u_-=D^2/a+O(D^3)$, it is $1$ if $C=0$ and $+\infty$ if $C>0$). If $D>1$, all roots backfire and the root with $u>D/(2D-1)$ is E-stable.
+\end{proposition}
+
+So for $D\le1$ learnability (\hyperlink{cite.evans2001}{Evans and Honkapohja}, \hyperlink{cite.evans2001}{2001}) agrees with the D1 selection below. For $D>1$ it selects a backfiring equilibrium, while D1 removes every linear equilibrium; this conflict is one of our open problems. Near the neutral state the two agree: the D1 play of Proposition~\ref{S-prop:Dgt1R} has the slope of the E-stable root at zero (part (b) of that proposition).
+
+\subsection{The canonical stage game: all PBE}
+
+\begin{theorem}[Canonical selection]\label{thm:B}
+Let $C=0$, $0<B<1$ and $a>0$. Let the prior of the type have a continuous density that is strictly positive on $(z_{\rm lo},z_{\rm hi})$, with $z_{\rm lo}<0<z_{\rm hi}$, and let rates be unrestricted in $\R$. Strategies may be mixed. Call a rate off path if no type chooses it with positive probability; let beliefs follow Bayes' rule, in the sense that the belief after a rate is a conditional distribution of the type given the rate; and require D1 after every off-path rate. Then the conventional linear equilibrium $r=cz$ (with $k=B/c<1$; belief $z$ after $cz$, $z_{\rm hi}$ above the range and $z_{\rm lo}$ below) is a PBE satisfying D1, and in every PBE satisfying D1 every type plays $r=cz$ with probability one, and the belief after $cz$ is $z$ for almost every $z$.
+\end{theorem}
+
+\noindent This is D1 in its usual form, after rates that no type chooses. A rate chosen by a null set of types is on path, and Bayes' rule leaves the belief after it free; this freedom changes no loss, but on such a null set the belief after $cz$ may have mean $(2c/B-1)z$, and there inflation has the opposite sign, which is why the theorem is stated for almost every type. Supplement~\ref{S-app:B} gives the proof, which assumes no linearity, symmetry of the prior or restriction on pooling, mixing or gaps; shows that two other readings of D1 break the result (Proposition~\ref{S-prop:stdD1readings}); and notes that under the pointwise form of Bayes' rule the belief after $cz$ is $z$ for every $z$.
+
+\subsection{Stage games with $C\ge0$}
+
+Write $L=W(r,m)-2az(r-Cm)+az^2$ with $W=(Bm-r)^2+a(Cm-r)^2$.
+
+\begin{lemma}[Single crossing flips at the zero-inflation line]\label{lem:SC}
+$L_m+C L_r=2D(Bm-r)$ and $\partial_z(L_r/L_m)=-4aD(Bm-r)/L_m^2$. So single crossing holds on each side of the line $r=Bm$ and changes sign across it.
+\end{lemma}
+
+That single crossing can fail in signaling games with quadratic payoffs is noted by \hyperlink{cite.wengwuyin2023}{Weng et~al.} (\hyperlink{cite.wengwuyin2023}{2023}, Section~6.2). Because a D1 deviation fixes $r$, which is a slanted line in the coordinates $(w,m)=(r-Cm,m)$ that would reduce $L$ to the $C=0$ case, Theorem~\ref{thm:B} does not transfer by substitution. Its conclusion fails too: for $C>0$, one round of D1 does not select among all PBE, although iterated D1 does among pure-strategy PBE under a condition on beliefs and on the prior (Section~\ref{sec:allPBE}). We therefore select by D1 within linear and increasing separating play, in steps. By increasing separating play we mean play in which the rate is continuous and strictly increasing in the type; separating play with jumps is taken up in Remark~\ref{rem:jumps}.
+
+The conventional equilibrium survives D1 under every off-path belief on any interval that contains $0$, and every linear equilibrium on a backfiring root, and every linear equilibrium when $D>1$, fails D1 (Lemmas~\ref{S-lem:BF} and~\ref{S-lem:TD}). So:
+
+\begin{proposition}[Unique D1 linear equilibrium]\label{prop:Lprime}
+For every $C\ge0$ and every interval with $\mathrm{lo}\le0\le\mathrm{hi}$: if $0<D\le1$ the conventional root is the unique linear equilibrium surviving D1; if $D>1$ no linear equilibrium survives D1.
+\end{proposition}
+
+Proposition~\ref{prop:Lprime} says that D1 removes the backfiring root. Whether that root is a PBE in the first place depends on the output weight.
+
+\begin{lemma}[When the backfiring root is a PBE]\label{lem:backPBE}
+Let $C=0$, $0<B<1$ and let the type support be the whole interval $[-M,M]$. The backfiring linear equilibrium $r=c_-z$ is a PBE if and only if
+\[
+a\le\frac{B(3+B)^2}{4},\qquad\text{equivalently}\qquad(1+B)^2\ge(1+a)(1-u_-).
+\]
+At $B=\tfrac12$ the condition is $a\le49/32$. The threshold is below $4$ for every $B<1$.
+\end{lemma}
+
+\noindent The proof is in Supplement~\ref{S-app:mainproofs}. The proofs of the other results of this subsection (Supplement~\ref{S-app:stage}) rest on an exact decomposition of the loss given there.
+
+\paragraph{Intervals that exclude zero.} In periods with an extreme prior, the shifted type interval need not contain $0$. Then the conventional linear strategy is no longer the D1 play. The branch that replaces it is the Riley equilibrium strategy of \hyperlink{cite.wengwuyin2023}{Weng et~al.} (\hyperlink{cite.wengwuyin2023}{2023}) for quadratic signaling games, which for $0<D<1$ is linear if and only if the type interval contains the zero; what Theorem~\ref{thm:R} adds is that D1 selects it among continuous increasing separating profiles, that it is a PBE of our game, and that it never backfires.
+
+\begin{theorem}[Intervals that exclude zero]\label{thm:R}
+Let $C\ge0$, $0<D<1$ and $I=[\mathrm{lo},\mathrm{hi}]$ with $\mathrm{lo}>0$ (the case $\mathrm{hi}<0$ is symmetric). Then:
+\begin{enumerate}[label=(\roman*),itemsep=1pt]
+\item the conventional linear equilibrium fails D1 on $I$;
+\item the Riley branch, which starts at $(\mathrm{lo},\rFI(\mathrm{lo}))$ and solves the local-IC ODE, covers $I$, is a PBE satisfying D1, and never backfires ($r'>B$ on $I$);
+\item it is the unique D1 equilibrium among continuous increasing separating equilibria;
+\item every increasing separating solution of local IC that starts below the full-information rate, $r(\mathrm{lo})<\rFI(\mathrm{lo})$, backfires on all of $I$, and none of these profiles survives D1; whether such a profile is a PBE depends on the output weight (Supplement~\ref{S-app:R}).
+\end{enumerate}
+\end{theorem}
+
+\noindent Theorem~\ref{thm:R} is proved in Supplement~\ref{S-app:R}; the other results of this subsection are proved in Supplement~\ref{S-app:stage}.
+
+\subsection{All PBE when $C>0$: D1 does not select, iterated D1 does}\label{sec:allPBE}
+
+Theorem~\ref{thm:B} covers all PBE when $C=0$. For $C>0$, Proposition~\ref{prop:Lprime} and Theorems~\ref{thm:R} and~\ref{thm:N} select among linear or increasing separating profiles, and for one round of D1 this restriction cannot be dropped. What fails, relative to $C=0$, is the belief in a gap between on-path rates. After a rate in a gap above zero, the type whose weak-gain interval reaches furthest to the right lies below the gap when $C>0$, and at the right end of that interval no other type strictly gains; so D1, and even D2 (\hyperlink{cite.chokreps1987}{Cho and Kreps}, \hyperlink{cite.chokreps1987}{1987}; \hyperlink{cite.bankssobel1987}{Banks and Sobel}, \hyperlink{cite.bankssobel1987}{1987}), allow a belief well below the gap, which deters a deviation into it (Lemma~\ref{S-lem:gapbelief}). As a result, for every $C>0$ there are PBE that satisfy D1 and D2, are not conventional and have a pool around any type $y>0$ that is not too close to the top of the interval; in some of them the jump into the pool raises inflation (Proposition~\ref{S-prop:noselCall}). As $C\to0$ the construction vanishes, as Theorem~\ref{thm:B} requires.
+
+Stronger refinements remove these pools. Iterated D1, iterated D2 and iterated never-weak-best-response (NWBR) delete types round by round, each round using only beliefs on the types that survive the earlier rounds; NWBR deletes every type that D2 deletes, and D2 every type that D1 deletes (Supplement~\ref{S-app:iterselectall} gives the definitions for a continuum of types).
+
+\begin{proposition}[Iterated refinements remove the pools]\label{prop:iterD1}
+In each equilibrium of Proposition~\ref{S-prop:noselCall}, the rates $r$ with $\max\{(2\cFI-c)z_2,\ Cz_2+uy\}<r<cz_2$ form a non-empty interval of off-path rates above $r_p$. At each such rate, iterated D1, iterated D2 and iterated NWBR leave only the top type $z_2$ of the pool, and $z_2$ strictly gains at the belief $z_2$. So none of these equilibria survives iterated D1, iterated D2 or iterated NWBR. Neither such an equilibrium nor the conventional one defeats the other in the sense of \hyperlink{cite.mailath1993}{Mailath et~al.} (\hyperlink{cite.mailath1993}{1993}).
+\end{proposition}
+
+\noindent The proof is in Supplement~\ref{S-app:selC}. The pools of Proposition~\ref{S-prop:noselCall} are not special: for any prior with full support, iterated D1 removes every pool and every jump of a pure PBE with a nondecreasing rate and finitely many pools and jumps, none at the end types (Theorem~\ref{S-thm:iterselect}). With a prior density bounded away from zero and infinity the restrictions on the shape of play can be dropped.
+
+\begin{theorem}[Iterated D1 selects among all pure-strategy PBE]\label{thm:iterselectall}
+Let $C>0$, $0<D<1$, $a>0$, $I=[\mathrm{lo},\mathrm{hi}]$ with $\mathrm{lo}<0<\mathrm{hi}$, and let the prior have a density $f$ with $f_1\le f\le f_2$ on $I$, for constants $0<f_1\le f_2$. Consider PBE of $G(B,C,a)$ in pure strategies, in which each type $z$ plays one rate $r(z)$ and $r$ is any Borel function, that satisfy
+\begin{enumerate}[label=(BC),itemsep=1pt]
+\item after every rate that is played, the belief puts probability one on the closure of the set of types that play it;
+\end{enumerate}
+here a rate that only a set of types of probability zero plays counts as on path. The conventional equilibrium $r=c_+z$, with any beliefs off path, satisfies iterated D1, iterated D2 and iterated NWBR. Every other PBE in this class fails all three, each at every rate of a non-empty open interval of off-path rates.
+\end{theorem}
+
+\noindent The proof is in Supplement~\ref{S-app:iterselectall}. Bayes' rule gives (BC) after every rate that a set of types of positive probability plays, so (BC) restricts only the beliefs after rates that a null set plays. The class puts no restriction on the shape of $r$. The theorem does not cover mixed strategies, priors without such a density, or PBE that violate (BC). The density condition excludes the priors of our dynamic model with two or more uniform components, and of the computed model, whose densities vanish at the end types; for those, selection by iterated D1 is proved only in the class of Theorem~\ref{S-thm:iterselect}.
+
+\begin{remark}[Backfire in pooling D1 equilibria]\label{rem:selCecon}
+Inside a pool a small policy shock leaves the rate and inflation unchanged: it does nothing, in the sense of Section~\ref{sec:model}. The jump into the pool from below can raise inflation: in an example with $a=5$ and types on $[-1,1]$, by $14.6\%$ of the rate move, where conventional play would lower inflation by $0.175$ per unit of the rate; and at the stage-game coefficients of two points on the linear branch of our dynamic model, by $1.8\%$ and $1.7\%$ (Supplement~\ref{S-app:selC}; \hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}, Section~\ref{C-csec:stagecert}). Every one of these equilibria is pure and nondecreasing, with finitely many pools and jumps and none at the end types, so none survives iterated D1 (Theorem~\ref{S-thm:iterselect}).
+\end{remark}
+
+\subsection{Non-linear continuation values}\label{sec:nonlinear}
+
+Away from linear equilibria the continuation values are non-linear in the belief. Fix a prior $p$. The unconstrained stage loss is
+\begin{equation}\label{eq:NLloss}
+L(r,m,z)=(H(m)-r)^2+a(z+G(m)-r)^2,
+\end{equation}
+where $H(m)=\EP[\theta-p\mid m]+G(m)+(\beta/\kappa)\EP[\Pi(\rho\theta)\mid m]$, $G(m)=\EP[X(\rho\theta)\mid m]+\sigma\EP[\Pi(\rho\theta)\mid m]$, and $\Pi(p),X(p)$ are next period's expected inflation and output as functions of the prior. Beliefs are now probability measures $\mu$ on $I$, entering through $(\int H\,d\mu,\int G\,d\mu)$.
+
+Let $P=H-r$ (scaled inflation), $Q=m+G-r$ (the target gap) and $\Delta(m)=m+G(m)-H(m)=Q-P$, the gap between the public's two forecasts. Let $\rgap(m)=m+G(m)$ and $\rFI(m)=(H+a(m+G))/(1+a)$, and let $\Dl=H'-G'$ be the local version of $D$. We assume:
+
+\begin{assumption}\label{ass:NL}
+$H$ and $G$ are continuous on $I$ and $C^1$ on the pieces of a finite partition, and for every one-sided derivative $G'\ge0$ and $0<\Dl<1$.
+\end{assumption}
+
+Then $\Delta'=1-\Dl>0$, so $\Delta$ has at most one zero $m_0$. A path is \emph{through-zero} if $m_0$ is interior to $I$ and \emph{anchored} otherwise.
+
+\begin{theorem}[Non-linear stage game]\label{thm:N}
+Under Assumption~\ref{ass:NL}:
+\begin{enumerate}[label=(\alph*),itemsep=1pt]
+\item \emph{(Band criterion.)} On an increasing separating branch, a policy shock lowers inflation ($r'>H'$) iff $r$ lies strictly between $\rFI(m)$ and $\rgap(m)$. The band where $\Delta>0$ is forward invariant as $z$ increases, and the band where $\Delta<0$ as $z$ decreases.
+\item \emph{(Zero excluded.)} If $\Delta>0$ on $I$, the unique D1 play among continuous increasing separating profiles starts at $(\mathrm{lo},\rFI(\mathrm{lo}))$, stays in the band, covers $I$ and never backfires. The case $\Delta<0$ is symmetric, anchored at $\mathrm{hi}$.
+\item \emph{(Zero inside.)} If $\Delta(m_0)=0$ at an interior $m_0$, every continuous increasing separating profile that does not pass through the singular point $(m_0,H(m_0))$ fails D1 at one end. On each side of $m_0$ exactly two solutions of local IC reach the singular point, tangent to that side's slopes $c_+^\pm$ and $c_-^\pm$. The profile made of the two $c_+$ curves is the unique D1 play among continuous increasing separating profiles, and it never backfires. With jumps uniqueness can fail (Remark~\ref{rem:jumps}).
+\item \emph{(Equilibrium.)} The D1 plays of (b) and (c), with D1 beliefs off path, are PBE.
+\item \emph{(Zero at an end type.)} If $\Delta(\mathrm{lo})=0$, exactly two solutions of local IC start at the singular point $(\mathrm{lo},H(\mathrm{lo}))$, with slopes $c_+$ and $c_-$. The $c_+$ curve covers $I$, stays in the band on $(\mathrm{lo},\mathrm{hi}]$ and never backfires; with D1 beliefs off path it is a PBE; and it is the unique D1 play among continuous increasing separating profiles. It is the uniform limit of the plays of (b) and (c) when the data converge in $C^1$ on the pieces of a common partition. The case $\Delta(\mathrm{hi})=0$ is symmetric.
+\end{enumerate}
+\end{theorem}
+
+\noindent A zero of $\Delta$ exactly at an end type, $\Delta(\mathrm{lo})=0$ or $\Delta(\mathrm{hi})=0$, is covered by (e), which is proved in Supplement~\ref{S-app:stage} after the proof of (a)--(d). Backfiring solutions of local IC are incentive compatible, and some are PBE, but D1 removes all of them (Supplement~\ref{S-app:stage}). In the quadratic case the curves of (b), (c) and (e) are those of \hyperlink{cite.wengwuyin2023}{Weng et~al.} (\hyperlink{cite.wengwuyin2023}{2023}).
+
+\begin{remark}[Separating play with jumps]\label{rem:jumps}
+The uniqueness in Theorems~\ref{thm:R}(iii) and~\ref{thm:N}(b)--(c) is for continuous play. With jumps it can fail when $C$ is large relative to $D$: at $(B,C,a)=(\tfrac45,\tfrac{19}{25},\tfrac14)$ there is an increasing separating PBE with two jumps that satisfies one round of D1, fails iterated D1, and in which every type in $(-\tfrac25,\tfrac25)$ plays the backfiring rate $c_-z$ (Proposition~\ref{S-prop:jumps}); but if $C/D$ is below a threshold $\Omega(D,a)$ in closed form, every D1 PBE in which all types separate, with finitely many jumps and none at the end types, is conventional (Proposition~\ref{S-prop:jumpsJ}), and on the linear branch of the computed model $C/D$ stays below that threshold for output weights between about $0.02$ and $59$ (Supplement~\ref{S-app:jumps}).
+\end{remark}
+
+Iterated D1 extends the selection of Theorem~\ref{thm:N} to play with pools and jumps, under a condition on the shape of the set of responses to beliefs (Theorem~\ref{S-thm:nliterselect}); in the stage games of the computed gap this condition fails only for jumps very close to the zero of $\Delta$ and has not been tested at pool tops (numerical; Supplement~\ref{S-app:nliterselect}).
+
+
+\begin{proposition}[Inflation as a share of the forecast gap]\label{prop:P}
+On any increasing separating profile with local IC, wherever $r'\ne H'$,
+\[
+P=-\lambda\Delta,\qquad Q=(1-\lambda)\Delta,\qquad \lambda=\frac{\omega}{1+\omega},\quad \omega=\frac{a(r'-G')}{r'-H'}.
+\]
+On the no-backfire band, $\lambda\in(a/(1+a),1)$. Under backfire with $r'>G'$, $\lambda\notin[0,1]$.
+\end{proposition}
+
+So in refined play, inflation absorbs the share $\lambda$ of the gap $\Delta$ between the public's two forecasts and the output gap absorbs the rest; backfire is exactly a share outside $[0,1]$.
+
+\section{Dynamics: the canonical model and frozen-rate risk}\label{sec:dyn}
+
+\subsection{The canonical model}
+
+\begin{theorem}[Uniqueness at $q=0$]\label{thm:Aprime}
+Under Assumption~\ref{ass:LRb}, at $q=0$, consider stationary Markov equilibria whose outcome functions $\Pi$ and $X$ are affine in the prior and whose stage play in every period is a linear equilibrium of the shifted stage game that survives D1, with the same root at every prior. Among them the only one is the canonical equilibrium: $\psi=\chi=0$, $B=s$, $C=0$, conventional play.
+\end{theorem}
+
+\noindent The proof is in Supplement~\ref{S-app:mainproofs}.
+
+\begin{remark}[Expectation traps]\label{rem:traps}
+With Gaussian shocks, Theorem~\ref{thm:Aprime} cannot be stated without the refinement: at $q=0$ there are stationary linear Markov equilibria with $\psi\ne0$ and $D>1$, in the sense of \hyperlink{cite.albanesi2003}{Albanesi et~al.} (\hyperlink{cite.albanesi2003}{2003}) and \hyperlink{cite.king2004}{King and Wolman} (\hyperlink{cite.king2004}{2004}), whose stage play backfires and in which every rate is on path, so D1 has no bite (Supplement~\ref{S-app:mainproofs} gives an example). With bounded shocks D1 removes such play; whether a non-linear D1 stage equilibrium with $D>1$ supports another Markov equilibrium at $q=0$ is open.
+\end{remark}
+
+
+Combining Theorems~\ref{thm:A}, \ref{thm:B} and~\ref{thm:Aprime}:
+
+\begin{corollary}[No backfire in the canonical model]\label{cor:B1}
+With $q=0$, in the canonical Markov equilibrium of Theorem~\ref{thm:Aprime}, whose continuation values do not depend on the prior, every D1 equilibrium of the period game has inflation $\pi_t=\kappa(B-c)z$, and so $d\pi_t/d\nu_t=\kappa(B-c)<0$, for almost every type $z$, where $c$ is the conventional slope; on a null set of types, where the belief after $cz$ may have mean $(2c/B-1)z$ (Theorem~\ref{thm:B}), inflation is $\kappa(c-B)z$, and up to such a set the outcome is that of the conventional equilibrium. A contractionary policy shock lowers inflation, the output gap and the public's forecasts of both. In the computed model the canonical equilibrium is also locally unique, for $a=1$ within the Lipschitz ball of radius $10^{-3}$ around zero, and for every $a\in[0.2,100]$ within the ball of radius $10^{-3}/(1+a)$, with the $c_+$ play of Theorem~\ref{thm:N}(c) taken as given (Proposition~\ref{S-prop:locq0} and Remark~\ref{S-rem:locq0a}); we do not rule out an equilibrium outside that ball, or one whose stage play has jumps or pools.
+\end{corollary}
+
+
+\begin{corollary}[Size of the information effect]\label{cor:size}
+Per unit of the scaled rate $r=\sigma i_t-p_t$, the response of scaled inflation $\pi_t/\kappa$ is $k_c-1$ with $k_c=B/c$ (in natural units $d\pi_t/di_t=\sigma\kappa(k_c-1)$), and
+\[
+-(1-s)<k_c-1<0 .
+\]
+$k_c$ increases in $s$ and decreases in $a$; $k_c\to1$ as $s\to1$ or $a\to0$, and $k_c-1\to s-1$ as $a\to\infty$. At $q=0$, by Theorem~\ref{thm:B}, this is the response in every D1 equilibrium of the stage game for almost every type; on a null set of types the belief after the rate may differ, and there the response may have the opposite sign.
+\end{corollary}
+
+\noindent With $f(k)=Bk^2-(2B+a)k+B(1+a)$, the conventional root solves $f(k_c)=0$, and $f(B)=B(1-B)^2>0>a(B-1)=f(1)$ places it in $(B,1)$.
+
+\begin{remark}[Output forecasts]\label{rem:NS}
+At $q=0$ the public's forecast of current output is $\EP x_t=sm-r=\pi_t/\kappa$, so it rises after a hike iff the hike backfires, while actual output always falls ($dx/d\nu=-c<0$); in the backfiring equilibrium, where it is a PBE (Lemma~\ref{lem:backPBE}), it rises, by $1.13$ per unit of the rate at $B=0.6$, $a=0.5$, against a fall of $0.30$ in the conventional one. So at $q=0$ the \hyperlink{cite.nakamura2018}{Nakamura and Steinsson} (\hyperlink{cite.nakamura2018}{2018}) sign, read as a rise in the forecast of current output, comes only from equilibria that D1 removes. With $q>0$ the selected equilibrium raises the forecasts of later inflation and output and of output growth (Propositions~\ref{prop:F} and~\ref{prop:G}), so growth forecasts do not discriminate between the equilibria in our model; the forecast of the current level does.
+\end{remark}
+
+
+\subsection{Frozen-rate risk with linear stage play}
+
+\begin{proposition}[The fixed-point function is affine in $q$]\label{prop:affine}
+On every root branch, $\cG(q,D)=(1-q)\cG(0,D)+q\,\cG(1,D)$ with
+\[
+\cG(0,D)=\psi(1-\beta\rho R),\qquad \cG(1,D)=\psi\big[(1-\rho)(1-\beta\rho)-\sigma\kappa\rho\big]-\kappa,
+\]
+and $\cG(q,s)=-q\kappa$. Every $D$ with $\cG(0,D)\ne\cG(1,D)$ carries exactly one $q$, namely $q(D)=\cG(0,D)/(\cG(0,D)-\cG(1,D))$.
+\end{proposition}
+
+\noindent Expanding $\cG$ gives a $q^2$ coefficient $-\rho[\beta\rho\psi(R-1)-\kappa\chi_u]$, which vanishes identically on every root branch because $R-1=(1-u)/(D-1)$ and $\kappa\chi_u=\beta\rho\psi(1-u)/(D-1)$. So the fixed-point equation is affine in $q$, not quadratic.
+
+\begin{proposition}[The fixed-point function is concave in $D$]\label{prop:concave}
+Let $\rho>0$ and write $K_1=(1-\rho)(1-\beta\rho)-\sigma\kappa\rho$, so that $\cG(1,D)=\psi K_1-\kappa$, and $q_\ell=(1-\beta\rho)/[\rho(1-\beta\rho+\sigma\kappa)]$. Along the root $u_+$:
+\begin{enumerate}[label=(\alph*),itemsep=1pt]
+\item $1-R=\varphi(1-D)$ with $\varphi(y)=2y/(2y+a+\Sigma(y))$ and $\Sigma(y)=\sqrt{a^2+4ay(1-y)}$; so $R$ is smooth on $[s,1]$ and $R(1)=1$.
+\item For every $q\in[0,1)$, $\cG(q,\cdot)$ is strictly concave on $[s,1]$, and $\partial_q\cG=\cG(1,D)-\cG(0,D)\le-\kappa<0$ there.
+\item Let $q\in(0,1)$ and $D_1\in(s,1]$ with $\cG(q,D_1)>0$. Then $\cG(q,\cdot)$ has exactly one zero in $(s,D_1)$, and $\partial_D\cG>0$ at it.
+\item If $0\le q\le q_\ell$ and $q<1$, then $\cG(q,D)<0$ at every $D<s$ at which $u_+$ is real. Moreover $q^*<q_\ell$, with $q^*$ of \eqref{eq:qstar}, and $q_\ell\ge1$ iff $K_1\ge0$.
+\end{enumerate}
+\end{proposition}
+
+\noindent The proof is in Supplement~\ref{S-app:concave}.
+
+\begin{lemma}[$C\ge0$ on the conventional branch]\label{lem:C}
+At any fixed point with $s\le D<1$ on the conventional root, $A\ge1$, so $C=s(A-1)\ge0$. At a $q=0$ fixed point with $D>1$, $C>0$.
+\end{lemma}
+
+\noindent The proof is in Supplement~\ref{S-app:mainproofs}.
+
+\begin{theorem}[Gaussian shocks: the zero-response threshold]\label{thm:A2}
+Assume Gaussian shocks and let
+\begin{equation}\label{eq:qstar}
+q^*=\frac{(1-s)(1-\beta\rho)}{\rho\,[\,s\beta+(1-s)(1-\beta\rho+\sigma\kappa)\,]}.
+\end{equation}
+For every $q\in(0,\min(q^*,1))$ there is a stationary linear MPBE on the conventional root with $s<D<1$, and it is the only zero of $\cG(q,\cdot)$ along $u_+$ with $D\le1$. At $q^*$, $D=1$ is a fixed point (as a limit) and the inflation response to a policy shock is zero ($c=B$). The threshold does not depend on the output weight.
+\end{theorem}
+
+\noindent The proof is in Supplement~\ref{S-app:mainproofs}.
+
+\medskip
+With Gaussian shocks every rate is on path, so D1 holds vacuously: the equilibrium of Theorem~\ref{thm:A2} satisfies D1 at every prior, and so does every linear Markov equilibrium of the Gaussian model with a nonzero slope, the expectation traps of Remark~\ref{rem:traps} included. Selection is therefore a question about bounded shocks (Supplement~\ref{S-app:mainproofs} also shows that the branch $q(D)$ can fold and that $D>1$ is reachable).
+
+\begin{theorem}[Bounded shocks: the refined linear-stage equilibrium]\label{thm:A3}
+Let $\rho>0$. Under Assumption~\ref{ass:LRb}, the shifted type interval contains $0$ for every reachable prior iff $D\le D_M:=1-\rho(1-s)$. Let
+\[
+q_M=\frac{\cG(0,D_M)}{\cG(0,D_M)-\cG(1,D_M)}\quad\text{if }\cG(1,D_M)<0,\qquad q_M=+\infty\text{ otherwise.}
+\]
+For every $q\in[0,\min(q_M,1))$: (i) $\cG(q,\cdot)$ has exactly one zero $D(q)$ in $[s,D_M)$ along $u_+$, with $D(0)=s$ and $D(q)\in(s,D_M)$ for $q>0$; $q\mapsto D(q)$ is $C^1$ and strictly increasing; and at $D(q)$ there is a stationary MPBE whose stage play in every unconstrained period is the conventional linear equilibrium of that period's shifted interval; (ii) that stage play survives D1 in every period; (iii) in every unconstrained period of that MPBE every policy shock lowers inflation, with response $\kappa(D-u_+(D))<0$ per unit of $\nu$; (iv) every linear-stage MPBE with $C\ge0$ that plays a backfiring root fails D1; (v) if also $q<q^*$, $D(q)$ is the only zero of $\cG(q,\cdot)$ along $u_+$ with $D\le1$.
+\end{theorem}
+
+\noindent The proof is in Supplement~\ref{S-app:mainproofs}.
+
+\noindent Uniqueness in part (i) comes from Proposition~\ref{prop:concave}: $\cG(q,\cdot)$ is strictly concave on $[s,1]$, negative at $s$ and positive at $D_M$; it is uniqueness among the stationary linear Markov equilibria of Proposition~\ref{prop:reduction}, whose outcome functions have no constant term. If a constant term is allowed, uniqueness fails exactly where $(1-q)(1-\beta R)=q\sigma\kappa$ holds along the branch, with $R=(u-D)/(1-D)$: there conventional stage play is consistent with a continuum of levels of inflation (Supplement, Proposition~\ref{S-prop:level}). Below $q^*$ this happens at no more than one value of $q$ (Supplement, after Proposition~\ref{S-prop:level}), which we call $q_0$; there need not be one (numerically, at $s=\rho=0.8$, $a=1$ the equation has no solution on the branch with $D<1$; \src{code/level/p06\_affine\_check.out}), and $q_0$ can lie below $q_M$ (at $s=\rho=\tfrac12$ a separate computation gives $q_0=0.3997<q_M=0.4036$ for $a=4$ and $q_0=0.2913<q_M=0.3963$ for $a=10$; at $a=1$, $q_0$ lies above $q_M$). No hike backfires in any of these equilibria. When we speak of the refined equilibrium below $q_M$ we mean the one without a constant term, which is odd. The theorem is sharp for linear stage play on the calibration ranges: above $q_M$ every linear Markov equilibrium with conventional stage play fails D1 at priors reached with positive stationary probability, so a refined equilibrium there needs non-linear stage play at extreme priors (Propositions~\ref{S-prop:sharpqM} and~\ref{S-prop:qmono}; that $q_M$ is the relevant bound on those ranges is computer-assisted). Supplement~\ref{S-app:mainproofs} discusses zeros outside $[s,D_M)$ and the limit of $D(q)$ as $q\uparrow q_M$.
+
+
+\begin{proposition}[Forecast horizons on the linear branch]\label{prop:F}
+Under Assumption~\ref{ass:LRb}, let $q\in(0,\min(q_M,1))$ and take the stationary MPBE of Theorem~\ref{thm:A3}(i), at its zero $D=D(q)\in(s,D_M)$, with conventional root $u=u_+(D)$. In an unconstrained period, per unit of the policy shock $\nu$ (the rate rises by $c=u+C>0$):
+\begin{enumerate}[label=(\alph*),leftmargin=*,itemsep=1pt]
+\item $d\pi_t=\kappa(D-u)<0$ and $dx_t=-u\in(-1,-D)$;
+\item the public's forecast of current output falls: $d\EP_tx_t=s-u<D-u<0$;
+\item for every $h\ge1$, $d\EP_t\pi_{t+h}=s\rho^h\psi>0$ and $d\EP_tx_{t+h}=s\rho^h\chi>0$, with $\chi/\psi=(1-\beta\rho)/\kappa$;
+\item $\psi<\kappa(1-s)(1-\rho)/(s\beta\rho)$, so $d\EP_t\pi_{t+1}<\kappa(1-s)(1-\rho)/\beta$;
+\item the forecast of output growth rises: $d\EP_t(x_{t+1}-x_t)=u-s+s\rho\chi>0$.
+\end{enumerate}
+At $q=0$, $D=s$ and $\psi=\chi=0$: the revisions in (c) are zero and (e) is $u-s>0$.
+\end{proposition}
+
+\noindent The proof is in Supplement~\ref{S-app:mainproofs}.
+
+\medskip\noindent So with frozen-rate risk a hike lowers inflation and the forecast of current output, and raises the forecasts of inflation and output for every later period; the rise in later output forecasts rests on the symmetry of the freeze (Section~\ref{sec:onesided}). The later revisions are small at our calibrations: $d\EP_tx_{t+1}$ is $0.001$ to $0.035$ per unit of $\nu$, against $dx_t$ between $-0.99$ and $-0.79$ (\src{code/forecast/v10\_forecasts.py}).
+
+\paragraph{Bounded shocks and the Gaussian limit.} The selection results need bounded shocks but do not rest on the support: for sums of $N$ scaled copies of a bounded symmetric variable, the selected equilibrium at $q=0$ and on the linear branch is the same for every $N$ and is an equilibrium of the Gaussian model (Proposition~\ref{S-prop:Glimit}).
+
+\medskip\noindent Theorem~\ref{thm:A3} is about the refined \emph{linear-stage} equilibrium; it does not rule out a non-linear D1 stage equilibrium when $C>0$. That is what Section~\ref{sec:gap} addresses.
+
+\begin{corollary}[The gap is empty at low persistence]\label{cor:rhobar}
+If $(1-\rho)^2(1-s)(1-\beta\rho)\ge\rho\,[s\beta+\sigma\kappa(1-s)(1-\rho)]$, then $q_M=+\infty$ and Theorem~\ref{thm:A3} covers every $q\in[0,1)$. When $s\beta\ge\sigma\kappa(1-s)$ the condition is $\rho\le\bar\rho(s)$, where $\bar\rho(s)$ is the unique zero in $(0,1)$ of the left side minus the right side.
+\end{corollary}
+
+\noindent The proof is in Supplement~\ref{S-app:mainproofs}. The order $q_M<q^*$ holds in every row of Table~\ref{tab:thresholds} and in all cases of the computed model used below, but it is not general: because the branch $q(D)$ can fold, it fails when $s$ is small and $\rho$ is high, and there Theorem~\ref{thm:A3} covers $[0,\min(q_M,1))$ and there is no gap (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}, Section~\ref{C-csec:fold}).
+
+
+\paragraph{A one-sided floor.}\label{sec:onesided} A frozen rate moves in neither direction, while a lower bound stops only cuts, and only in low states. Supplement~\ref{S-app:onesided} replaces the freeze by a floor $\sigma i_t\ge-\phi$ in periods drawn with probability $q$, in which the bank sets the larger of the floor and its unconstrained rate (the max rule). Proved there: a floor period enters the continuation values only through its expected rate (Lemma~\ref{S-lem:Irate}); the freeze is exact for periods in which the floor binds in every state; and under the max rule, once the floor binds in some states and not in others, no solution has linear stage play whose rate moves with the prior, so $C$ varies with the prior (Proposition~\ref{S-prop:onesided}). In computed solutions at the calibration of Section~\ref{sec:calib} (numerical, Table~\ref{S-tab:onesided}), a hike still lowers inflation at every type and prior of an unconstrained period and raises later inflation forecasts. But $C<0$ on $3\%$ to $49\%$ of the stationary law of the prior, next period's output forecast falls on $7\%$ to $59\%$, and (S2), and with it Theorem~\ref{thm:N}, fails on $34\%$ to $94\%$. The hike that lifts the rate off the floor raises inflation under the max rule, a rule and not an equilibrium (Proposition~\ref{S-prop:liftoff1s}); with pools of family A it mostly lowers inflation (numerical).
+
+\begin{table}[!htbp]\centering\small
+\caption{Thresholds ($\beta=0.99$, $\kappa=0.1$, $\sigma=1$, $a=1$). The last two columns are the inflation response at $q_M$ relative to its value at $q=0$, per unit of the policy shock and per unit of the rate. Sources: \src{code/closed\_forms.py}, \src{code/ratio\_rate.py}.}\label{tab:thresholds}
+\begin{tabular}{rr rrr rr}
+\toprule
+& & & & & \multicolumn{2}{c}{response at $q_M$ / at $q=0$}\\
+$s$ & $\rho$ & $q^*$ & $D_M$ & $q_M$ & per shock & per rate\\
+\midrule
+0.5 & 0.5 & 0.6332 & 0.7500 & 0.4294 & 0.582 & 0.448\\
+0.8 & 0.5 & 0.2212 & 0.9000 & 0.1270 & 0.538 & 0.496\\
+0.5 & 0.8 & 0.2003 & 0.6000 & 0.0922 & 0.849 & 0.778\\
+0.8 & 0.8 & 0.0609 & 0.8400 & 0.0190 & 0.823 & 0.804\\
+0.95 & 0.5 & 0.0520 & 0.9750 & 0.0270 & 0.511 & 0.503\\
+\bottomrule
+\end{tabular}\\[3pt]
+\parbox{0.8\textwidth}{\footnotesize At $a=10$, $q^*$ and $D_M$ are unchanged, $q_M$ is $0.3963$, $0.1195$, $0.0561$, $0.0137$ and $0.0265$ in the order of the rows, and the responses are $0.501$ to $0.807$ per shock and $0.436$ to $0.792$ per rate. $\bar\rho(s)=0.4159,\ 0.3107,\ 0.1514,\ 0.0460$ for $s=0.3,0.5,0.8,0.95$. At $s=0.5$: $q^*=0.3139$ ($\rho=0.7$), $0.1010$ ($\rho=0.9$).}
+\end{table}
+
+\section{Between $q_M$ and $q^*$: a conditional reduction}\label{sec:gap}
+
+Above $q_M$ the shifted type interval excludes $0$ for extreme priors, the continuation values become non-linear in the prior, and stage play must be the non-linear D1 play of Theorem~\ref{thm:N}. We parametrize $q=q_M+f(q^*-q_M)$, so $f\in[0,1)$ is the gap and $f>1$ lies above $q^*$.
+
+\subsection{Reduction to the equilibrium inflation function}
+
+In the dynamic model, $\Pi(p)$ and $X(p)$ are expected inflation and output in a period with prior $p$, before it is known whether the rate is frozen: $\Pi=q\Pi_c+(1-q)\Pi_u$ and $X=qX_c+(1-q)X_u$. With $\Pib(p)=\E[\Pi(\rho(p+e))]$ and $\Xb$ likewise, the constrained block is $\Pi_c=\beta\Pib+\kappa X_c$, $X_c=\Xb+\sigma\Pib+p$; the unconstrained block is $\Pi_u=\kappa\E[P]$ and $X_u=\E[Q-\nu]$ under the stage play of Theorem~\ref{thm:N}.
+
+\begin{corollary}[Theorem~\ref{thm:N} in each period; conditional on (S1), (S2)]\label{cor:D}
+Under Assumption~\ref{ass:LRb}, take a stationary MPBE in which every unconstrained period plays the D1 increasing-separating stage play. Suppose that for every reachable prior $p$ the functions $H$ and $G$ of that period are continuous and $C^1$ on the pieces of a finite partition, and that for every type $m$ (one-sided derivatives allowed)
+\begin{align*}
+&\text{(S1)}\quad 0<\partial_m\E[\theta\mid m]+(\beta/\kappa)\,\partial_m\E[\Pi(\rho\theta)\mid m]<1,\\
+&\text{(S2)}\quad \partial_m\big(\E[X(\rho\theta)\mid m]+\sigma\E[\Pi(\rho\theta)\mid m]\big)\ge0.
+\end{align*}
+Then every policy shock lowers inflation in every unconstrained period of that equilibrium.
+\end{corollary}
+
+\noindent (S1) and (S2) are Assumption~\ref{ass:NL} ($0<\Dl<1$ and $G'\ge0$) written in terms of the equilibrium objects $\Pi$ and $X$, so the corollary is Theorem~\ref{thm:N} applied period by period. We do not prove that they hold at any equilibrium in the gap: Corollary~\ref{cor:D3} below reduces them to conditions on $\Pi$, which Section~\ref{sec:gapcomp} checks. On the linear branch (S1) is $D<1$. At the switch priors, where the zero of $\Delta$ reaches an end type (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}, Section~\ref{C-app:cap}), the stage play is that of Theorem~\ref{thm:N}(e).
+
+\begin{proposition}[Phillips-curve identity]\label{prop:PC}
+In every stationary MPBE, for any stage selection, $\Pi(p)=\beta\Pib(p)+\kappa X(p)$.
+\end{proposition}
+
+\noindent The proof is in Supplement~\ref{S-app:mainproofs}. With it, $(X+\sigma\Pi)'=((1+\sigma\kappa)\Pi'-\beta\rho\E[\Pi'(\rho(p+e))])/\kappa$, so the output block carries no independent unknown.
+
+\begin{corollary}[Condition D3]\label{cor:D3}
+In a stationary MPBE of the computed model, (S1) and (S2) hold at every prior and type if, for every $p$,
+\[
+\text{(i)}\ \Pi'(p)<\psis,\qquad \text{(ii)}\ \Pi'(p)>-\psis,\qquad \text{(iii)}\ (1+\sigma\kappa)\Pi'(p)\ge\beta\rho\,\E[\Pi'(\rho(p+e))].
+\]
+\end{corollary}
+
+\noindent Lemma~\ref{S-lem:U} with $F(e)=\Pi(\rho(p+e))$ gives $\Dl\in[\tfrac12+\inf\Pi'/(2\psis),\tfrac12+\sup\Pi'/(2\psis)]$; and since uniform densities are log-concave, the law of $e$ given $y$ rises weakly in the likelihood-ratio order (\hyperlink{cite.karlin1968}{Karlin}, \hyperlink{cite.karlin1968}{1968}; \hyperlink{cite.milgrom1981}{Milgrom}, \hyperlink{cite.milgrom1981}{1981}), so (iii), through Proposition~\ref{prop:PC}, gives $G'\ge0$. At $q=0$, $\Pi'\equiv0$ and (iii) holds with equality; for small $q>0$ its margin is $0.093q$ at $\rho=0.5$.
+
+\subsection{What the computations show}\label{sec:gapcomp}
+
+The computations for the gap are in the companion paper (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}). Here we state what they show and with which status.
+
+\emph{Numerical.} We computed the dynamic fixed point $(\Pi,X)$ with the stage play of Theorem~\ref{thm:N}, with two solvers. In all 36 cases, $\rho\in\{0.5,0.7,0.9\}$, $a\in\{0.5,1,4\}$ and $f\in\{0.1,0.4,0.7,0.95\}$, Condition D3 holds and refined play never backfires (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}, Table~\ref{C-tab:gap}). Continuing in $f$ past $1$, the slope test still passes at $q^*$ and first fails at a value $\hat q_D$ above $q^*$.
+
+\emph{Certified for a discretized model.} In the discretized model $M_N$ every operation is algebraic, and its stage play is the implicit-Euler discretization of the continuous D1 play at its own continuation values. At $\rho=\tfrac12$, $a=1$, $f=0.1$ the Krawczyk test in outward-rounded interval arithmetic gives, on each of six grids, exactly one fixed point of $M_N$ in a small box around the computed point, and Condition D3 holds strictly at it (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}, Theorem~\ref{C-thm:E}); on one grid the same holds at all twelve points $\rho\in\{0.5,0.7,0.9\}\times f\in\{0.1,0.4,0.7,0.95\}$ (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}, Corollary~\ref{C-cor:batch}). These are statements about $M_N$, not about an equilibrium of the continuous model, and no error bound from $M_N$ to the continuous model is proved.
+
+\emph{The continuous model.} In the gap of the computed model our results are numerical for the continuous model and certified for $M_N$. At another calibration ($s=\tfrac45$, $\rho=\tfrac12$, $a=1$, $f=0.4$), the companion shows with computer assistance, given lemmas whose derivations are in the notes of its code archive and not in the papers, that the continuous fixed-point map has a unique fixed point near a computed spline, and that its D1 play is an equilibrium with no backfiring hike at every reachable prior, including the two switch priors, where the zero of $\Delta$ sits at an end type and Theorem~\ref{thm:N}(e) applies (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}, Proposition~\ref{C-prop:gapB}); the same holds at $f=0.6$. At that calibration the companion also certifies, in the same sense, a connected branch of such fixed points from $q_M$ across the first \branchEndPct\% of the gap (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}, Proposition~\ref{C-prop:gapBqM}). The branch passes through the point $f=0.4$ and does not reach the point $f=0.6$. We ended the computation at \branchEndPct\% of the gap, where no test had failed; by our estimate the fixed points near linear functions, on which the branch is built, give out a little under $50\%$ of the gap, and fixed points near splines, which the companion obtains at $f=0.52$ and $f=0.6$, would need on the order of a thousand separate certificates (between about $600$ and about $5{,}100$) to be joined. None of this says anything about the computed model.
+
+\paragraph{Several equilibria at low persistence.} The computed model is symmetric under a change of sign of all states, and the equilibria above are odd: $\Pi(-p)=-\Pi(p)$. At low persistence and high frozen-rate risk they are not the only ones. In $M_N$ the odd fixed point loses stability to an even mode, at $\rho=\tfrac12$ near $f=0.55$, at $\rho=0.55$ near $f=0.75$ and at $\rho=0.6$ near $f=0.91$, and past that point $M_N$ has, besides the odd fixed point, a stable mirror pair of fixed points that are not odd: certified at seven values of $f$ at $\rho=\tfrac12$ (and along the whole branch for $f$ from $0.65$ to $0.70$) and at six points with $0.525\le\rho\le0.6$. One member of the pair has an inflation bias and the other a deflation bias, with expected inflation at the neutral prior about $\pm0.28$ at $\rho=\tfrac12$, $f=0.95$. Condition D3 holds on every certified box of the pair, and at the odd fixed point wherever the pair is certified and the odd point is too, so no hike backfires in any of them. D1 does not distinguish them, since all three use the D1 stage play at every prior. Stability of the fixed-point map does: the pair is stable and the odd point is not, so stability selects the biased pair, while symmetry selects the odd one. For $\rho\ge0.65$ the odd fixed point is certified stable at all 30 points we check, and numerically the region ends between $\rho=0.62$ and $\rho=0.625$ (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}, Section~\ref{C-cpar:symbreak}, paragraphs on symmetry breaking and on the region of multiplicity, pp.~\pageref{C-cpar:symbreak}--\pageref{C-cpar:region}). The risk at which the odd fixed point of $M_N$ loses stability is close to the value $q_0$ of the paragraph after Theorem~\ref{thm:A3} at $\rho=\tfrac12$, and within $0.06$ of it in $f$ at $\rho=0.55$ and $0.6$: the closed-form equation gives $f=0.545$, $0.735$ and $0.860$ at $\rho=0.5$, $0.55$ and $0.6$ (numerical), against the brackets $(0.545,0.55)$, $(0.75,0.76)$ and $(0.91,0.92)$, which are certified at their end points. The equation is exact for linear stage play only. Because $q_0$ falls with the output weight in our computations, the statement that multiplicity needs low persistence is for $a=1$.
+
+\begin{proposition}[Forecast horizons in the gap]\label{prop:G}
+Take a stationary MPBE of the computed model ($e,\nu\sim U[-1,1]$ independent) as in Corollary~\ref{cor:D}, and suppose $\Pi$ and $X$ are Lipschitz and nondecreasing on the reachable priors. In an unconstrained period, for every $h\ge1$,
+\[
+\tfrac{\rho^h}{2}\inf\Pi'\le\partial_m\EP_t\pi_{t+h}\le\tfrac{\rho^h}{2}\sup\Pi',\qquad \partial_m\EP_tx_{t+h}\ge\tfrac{\rho^h}{2}\inf X'.
+\]
+For the current period, along the D1 play the public's forecast of current output $\EP_tx_t$ falls strictly with the type, and its forecast of output growth $\EP_t(x_{t+1}-x_t)$ rises strictly.
+\end{proposition}
+
+\noindent The proof is in Supplement~\ref{S-app:mainproofs}.
+
+\medskip\noindent For $M_N$ the hypothesis is certified at all twelve points of the batch (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}, Section~\ref{C-csec:Gcert}), and in all 36 computed cases of the continuous model $\Pi$ and $X$ are increasing. So wherever we have computed the gap equilibrium, a hike raises every later inflation and output forecast, as on the linear branch. We have no proof that $\Pi$ and $X$ are increasing at every gap equilibrium.
+
+\section{Two departures: a hard floor and $D>1$}\label{sec:depart}
+
+The selection results so far assume that the current rate is unrestricted and that $D\le1$. Dropping either assumption brings backfire back in D1 play. We summarize the stage-game results here; the statements and proofs are in Supplements~\ref{S-app:floor} and~\ref{S-app:dgt1}. We solve the dynamic model with this play only in examples: at $\rho=0$ with a hard floor and, for $D>1$ with bounded shocks, for the discretized model $M_N$.
+
+\subsection{A hard floor: hikes can backfire}\label{sec:floor}
+
+Frozen-rate risk in Sections~\ref{sec:dyn} and~\ref{sec:gap} concerns \emph{next} period's rate, and a frozen rate moves in neither direction. Here a floor binds in the current period, $r\ge\underline r$, in the canonical stage game $G(B,0,a)$. If the floor does not bind on the conventional equilibrium, that equilibrium remains a D1 equilibrium, since the floor only removes deviations. If it binds, there are D1 equilibria in which the lowest states pool, at the floor or strictly above it (Proposition~\ref{S-prop:floorpool}). Inside the pool a policy shock does nothing; the hike that lifts the rate off the pool raises inflation unless inflation in the pool is positive and the pool rate is close to the conventional rate of the boundary type (Proposition~\ref{S-prop:liftoff}), and in our examples it raises inflation when the floor is shallow. For uniform types bottom pools exist exactly for floors up to a bound in closed form (Proposition~\ref{S-prop:flooredge}); for shallower floors there are separating D1 equilibria in which a policy shock raises inflation in every state below zero (Proposition~\ref{S-prop:floorsep}), and in the band between the two ranges we compute a family of D1 equilibria, family G, whose bottom stretch backfires. D1 does not select with a floor: the pools above the floor form a continuum, and bottom pools and separating play coexist for some parameters. In a dynamic example at $\rho=0$ (Table~\ref{S-tab:floordyn}), the liftoff hike raises inflation for the shallower floors and lowers it for the deeper ones, but the jumps are small.
+
+\subsection{When $D>1$}\label{sec:dgt1}
+
+The region $D>1$ is reachable, through expectation traps at $q=0$ with Gaussian shocks (Remark~\ref{rem:traps}) and on the frozen-rate branch (Section~\ref{sec:dyn}). There every linear equilibrium backfires (Proposition~\ref{prop:L}(v)) and none survives D1 (Proposition~\ref{prop:Lprime}). When linear roots exist, the stage game has a D1 play made of two branches that start at the full-information rate at the ends of the type interval and meet at zero with the E-stable slope $c_+$, and a policy shock backfires in every state closer to zero than a fraction $\zeta(1)\in(0,1)$ of the end type, where $\zeta(1)$ depends only on $(D,a)$ (Proposition~\ref{S-prop:Dgt1R}). As separating play this profile is the nonlinear Riley equilibrium strategy of \hyperlink{cite.wengwuyin2023}{Weng et~al.} (\hyperlink{cite.wengwuyin2023}{2023}); that it is a PBE of our game, satisfies D1, and backfires for small shocks is shown here. It is the only D1 play among increasing separating profiles when $C=0$, but on the linear branch $D>1$ forces $C>0$ (Lemma~\ref{lem:C}), so this is existence, not selection. In the expectation-trap example and in a frozen-rate example with $D=1.089$ (Supplement~\ref{S-app:mainproofs}) the play backfires for every state closer to zero than $86\%$ and $98.5\%$ of the end type. Supplement~\ref{S-app:dgt1} also treats the case without a linear root and profiles with pools, and reports which profiles survive iterated D1 (numerical). With bounded shocks, just above the threshold $\hat q_D$ of Section~\ref{sec:gapcomp}, we compute dynamic fixed points with this play at $\rho=\tfrac12$ and $\rho=0.7$: at $p=0$ between $92\%$ and $100\%$ of states backfire and the response is at most $0.0032$ per unit policy shock. For $M_N$ at five points interval arithmetic gives a unique fixed point at which, at the central prior, the hike backfires for states near the node (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}, Section~\ref{C-csec:dgt1cert}).
+
+\section{What is proved, what is certified, what is numerical}\label{sec:status}
+
+Table~\ref{tab:statusc} summarizes the status of the results and names the numerical steps inside results that are labelled proved; \hyperlink{cite.atashbar_companion}{Atashbar} (\hyperlink{cite.atashbar_companion}{2026}, Table~\ref{C-tab:status}) gives the status and scope of every numbered result and the script that checks it.
+
+\begin{table}[!htbp]\centering\footnotesize\setstretch{1}
+\caption{Status of the results. Proved: complete proof (many identities also checked in exact symbolic arithmetic). Conditional: proved given hypotheses that are not proved. Certified: computer-assisted proof in outward-rounded interval arithmetic, reported in the companion paper or, for the results of the supplement named in the rows, in the supplement. Computer-assisted: constants enclosed in interval arithmetic; the step from the constants to the statement rests on lemmas, as the row says. Numerical: computed, not certified. The prefix S marks the supplement, C the companion.}\label{tab:statusc}
+\begin{tabular}{@{}p{0.3\textwidth}p{0.25\textwidth}p{0.41\textwidth}@{}}
+\toprule
+Result & Status & Numerical steps inside, and scope\\
+\midrule
+Numbered results of Sections~\ref{sec:model} to~\ref{sec:gap}, except those below & proved & none\\
+Thm.~\ref{thm:B} & proved & none; standard D1, beliefs correct for almost every type (Remark~\ref{S-rem:convention})\\
+Cor.~\ref{cor:B1}, last sentence (Prop.~\ref{S-prop:locq0}, Remark~\ref{S-rem:locq0a}) & proved, constants certified & $a\in[0.2,100]$, Lipschitz ball of radius $10^{-3}/(1+a)$ ($10^{-3}$ at $a=1$), $c_+$ stage play taken as given\\
+Cor.~\ref{cor:D} & conditional on (S1), (S2) & Assumption~\ref{ass:NL} period by period; not shown at any gap equilibrium\\
+Remark~\ref{rem:selCecon} & certified (stage game): two jump examples & the values of the $a=5$ example are numerical\\
+Remark~\ref{rem:jumps} & proved, gap inequalities certified & the range of $a$ on the linear branch is numerical\\
+Condition D3 in the gap; the line $\hat q_D$; hypothesis of Prop.~\ref{prop:G} & numerical (continuous model); D3 and the hypothesis of Prop.~\ref{prop:G} certified for $M_N$ at twelve points & computed model; the line $\hat q_D$ is numerical only\\
+Mirror pair of $M_N$ at low persistence (Section~\ref{sec:gapcomp}) & certified for $M_N$ at the points stated, with D3 and stability & branches between the points (except at $\rho=\tfrac12$, $f\in[0.65,0.70]$) and the edge (between $\rho=0.62$ and $0.625$) are numerical\\
+Exact gap fixed point at $s=\tfrac45$, $\rho=\tfrac12$, $a=1$, $f=0.4$ (Prop.~\ref{C-prop:gapB}) and at $f=0.6$ (Prop.~\ref{C-prop:gapB06}) & computer-assisted, given lemmas of which some are derived only in the derivation notes of the code archive (D1 play and no backfire at every reachable prior; at the two switch priors by Theorem~\ref{thm:N}(e)) & another calibration, not the computed model\\
+Branch of such fixed points from $q_M$ over the first \branchEndPct\% of the gap, same calibration (Prop.~\ref{C-prop:gapBqM}) & computer-assisted, as the row above & another calibration; does not reach $f=0.6$\\
+Section~\ref{sec:depart}: hard floor and $D>1$ & stage-game results proved; dynamic examples certified (hard floor at $\rho=0$, six points; $D>1$, $M_N$ at five points) & family G, the liftoff examples, the shares of states that backfire and the bound $0.0032$ are numerical\\
+One-sided floor (Section~\ref{sec:onesided}): Lemma~\ref{S-lem:Irate}, Prop.~\ref{S-prop:onesided}, \ref{S-prop:liftoff1s} & proved & density hypothesis in Prop.~\ref{S-prop:onesided}(d); the max rule is a policy rule\\
+One-sided floor: signs in unconstrained periods, sign of $C$, liftoff with family A (Table~\ref{S-tab:onesided}) & numerical & stage play of Theorem~\ref{thm:N} at every prior, D1 only where (S1), (S2) hold\\
+Results stated in the supplement & as stated there & each listed in \hyperlink{cite.atashbar_companion}{Atashbar} (\hyperlink{cite.atashbar_companion}{2026}, Table~\ref{C-tab:status}); those moved from the paper (Lemmas~\ref{S-lem:BF}, \ref{S-lem:TD}, \ref{S-lem:G}, \ref{S-lem:U}, Prop.~\ref{S-prop:noselCall}, Thm.~\ref{S-thm:iterselect}) are proved\\
+Remark~\ref{rem:traps}; shape of $q(D)$ beyond Prop.~\ref{prop:concave}; order of $q_M$ and $q^*$; the values of $q_0$ after Thm.~\ref{thm:A3}; the profiles that survive iterated D1 when $D>1$; Tables~\ref{tab:thresholds}, \ref{tab:calib}; calibration numbers & numerical & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Economic implications}\label{sec:econ}
+
+\paragraph{Damping, not reversal.} In the selected equilibrium, with $D\le1$ and an unrestricted current rate, the information effect weakens a hike but does not reverse it: among all PBE of the stage game without frozen-rate risk, below $q_M$ for the refined equilibrium with linear stage play, and in the gap for D1 increasing-separating play under the slope conditions. Pooling D1 equilibria for $C>0$ can backfire at the jump into the pool, but none survives iterated D1. Some predictions hold in every equilibrium, pure or mixed, with any off-path beliefs, also with a hard floor and when $D>1$ (Proposition~\ref{S-prop:allPBEpred}). A contractionary policy shock weakly raises the net rate $r-Cm$ and so weakly lowers output. With $C\ge0$, across on-path rates a higher rate never comes with a lower belief, so at the coefficients of the linear branch with $q>0$ the public's forecasts of later inflation and output never fall where the rate rises; where the net rate is flat they can fall (\src{code/selC/allpbe/ce\_split.py}). And a type indifferent across a jump of the net rate of size $j$, with target gap $Q_0$ before it, sees inflation rise across the jump, when inflation is negative on both sides, iff $j>2Q_0$. What depends on the refinement is the sign of current inflation.
+
+\paragraph{How much the information effect weakens a hike.} Per unit of the rate, the inflation response lies in $(-(1-s),0)$: the more a surprise reveals about fundamentals, the closer the response is to zero. Frozen-rate risk weakens it further. Table~\ref{tab:thresholds} reports the response at $q_M$ relative to its $q=0$ value in both normalizations: $44\%$ to $80\%$ per unit of the rate and $50\%$ to $85\%$ per unit of the policy shock. On the Gaussian linear branch the response reaches zero at $q^*$.
+
+\paragraph{Testable implications.} First, the response of current inflation to rate surprises is negative and shrinks toward zero, without changing sign, as surprises become more informative: relative to its no-information value it has a coefficient in $(0,1-s)$. Second, at each horizon the revisions of inflation and output forecasts after a policy surprise have the same sign, negative for the current period and, with i.i.d.\ frozen-rate risk, positive for every later period (with a one-sided floor, positive for inflation and, for output, only near the floor; Section~\ref{sec:onesided}); the forecast of next period's inflation rises by $s\rho\psi$ per unit of the shock on the linear branch (Proposition~\ref{prop:F}). The discriminating statistic is the revision of the forecast of the current level of the gap, which falls after a hike in the selected equilibrium and rises in the backfiring linear equilibrium at $q=0$ when that is a PBE (Lemma~\ref{lem:backPBE}); its closest counterpart in the data is the revision of current-quarter nowcasts, with an assumption on potential output. Third, frozen-rate risk should show up as smaller policy effects, not reversals, as long as $D\le1$ and the current rate is unrestricted; for output this holds in every equilibrium (Proposition~\ref{S-prop:allPBEpred}), so a hike that raises output is evidence against the model, not against the selection.
+
+\subsection{A calibration}\label{sec:calib}
+
+The calibration has one purpose: to show how large the damping of a hike and the later forecast revisions are at values of $s$ and $q$ that the data suggest, and how they compare with published estimates; it is not an estimate of the model. The exercise is illustrative: the output weight $a$ is not calibrated, and frozen-rate risk is i.i.d.\ except where we say otherwise. We keep $\beta=0.99$, $\kappa=0.1$, $\sigma=1$ and a quarterly period, set $\rho=0.8$ and $a=1$, and use $a=5$ as a check. Model numbers are per unit of the policy shock $\nu$ in an unconstrained quarter: the policy rate rises by $c$, inflation is a quarterly rate and $x$ is the output gap in percent (\src{code/calib/calib\_final.py}).
+
+\paragraph{Mapping.} In the model $s$ is the share of the variance of the rate surprise due to fundamental news: on any linear stage play the $R^2$ of a regression of surprises on the fundamental news released at the end of the quarter is $s$, whatever $c$ and $q$. In the authors' update of the \hyperlink{cite.jarocinski2020}{Jaroci{\'n}ski and Karadi} (\hyperlink{cite.jarocinski2020}{2020}) series (\hyperlink{cite.jkupdate}{Jaroci{\'n}ski and Karadi}, \hyperlink{cite.jkupdate}{2026}; 334 announcements, 1990--2026) the information component accounts for $0.07$ to $0.21$ of the variance of the rate factor, and the working paper reports about a third (\hyperlink{cite.jarocinski2018wp}{Jaroci{\'n}ski and Karadi}, \hyperlink{cite.jarocinski2018wp}{2018}); we take $s\in[0.07,1/3]$, with central value $0.2$. For $q$ we take quarters in which the effective federal funds rate (\hyperlink{cite.fedfunds}{{Board of Governors of the Federal Reserve System (US)}}, \hyperlink{cite.fedfunds}{2026}) averaged at or below 25 basis points as the data counterpart of constrained quarters. This is a proxy, with the caveat of Section~\ref{sec:model}: the rate did not move in those quarters, but a lower bound rules out only cuts. Our $q$ is the probability that the next quarter is constrained, seen from an unconstrained one, whose counterpart is the entry rate: 2 of 99 quarters from 1990Q1 to 2023Q4 ($0.020$). The share of such quarters, 36 of 136 ($0.265$), is an upper bound. At $a=1$, Theorem~\ref{thm:A3} covers both values for $s\le0.2$; at $s=1/3$, $q=0.265$ lies in the gap ($q_M=0.183$), so the row of Table~\ref{tab:calib} marked $^\dagger$ is on the Gaussian linear branch. With bounded shocks we compute there a refined equilibrium with the stage play of Theorem~\ref{thm:N} in which no hike backfires and whose expected inflation differs from that of the linear zero by at most $0.3\%$ of its largest value (numerical; Supplement~\ref{S-app:gapcalib}).
+
+\paragraph{Persistent frozen spells.} The reduction extends to a two-state Markov chain for constrained periods (Proposition~\ref{S-prop:markov}). At $\rho=0.8$ the observed persistence lies outside its bound, and at $\rho=0.7$, where it is inside, the forecast of next period's output falls after a hike; so the statements on later output forecasts, and the numbers below, are for i.i.d.\ frozen-rate risk (Supplement~\ref{S-app:mainproofs}).
+
+\paragraph{Model outputs.} Table~\ref{tab:calib} reports the outputs. The attenuation ratio is the inflation response per unit of the rate relative to its no-information value, $1-B/c$. At $q=0$ it is $0.70$ at $s=0.2$ and $0.56$ to $0.88$ across $s$ ($0.64$ to $0.92$ at $a=5$), inside the bounds of Corollary~\ref{cor:size}: per point of the annualized policy rate, annualized inflation falls by $0.07$ points at the central values, against $0.1$ without information. At $q=0.02$, Proposition~\ref{prop:F} gives the horizon profile at $s=0.2$: inflation $-0.047$, the gap $-0.675$, the gap nowcast $-0.475$, inflation forecasts $+0.0006$ ($h=1$) and $+0.0003$ ($h=4$), gap forecasts $+0.0013$ and $+0.0007$, and the forecast of gap growth from $t$ to $t+1$ $+0.476$. At $q=0.265$ the later revisions are about twenty times larger and the ratio falls to $0.55$.
+
+\begin{table}[!htbp]\centering\small
+\caption{Calibration ($\rho=0.8$, $a=1$). Per unit of $\nu$; $c$ is the rise of the quarterly rate; ratio $=1-B/c$. The rows $q=0.02$ and $q=0.265$ are computed at the unrounded frequencies $q=2/99$ and $q=36/136$. $^\dagger$Gaussian linear branch; with bounded shocks a refined equilibrium with non-linear stage play is computed there (numerical, Supplement~\ref{S-app:gapcalib}). Source: \src{code/calib/calib\_final.py}.}\label{tab:calib}
+\begin{tabular}{rr rr rrr r}
+\toprule
+$s$ & $q$ & $c$ & ratio & $d\EP_tx_t$ & $d\EP_t\pi_{t+1}$ & $d\EP_tx_{t+1}$ & $d\EP_t(x_{t+1}-x_t)$\\
+\midrule
+0.07 & 0 & 0.566 & 0.876 & $-0.496$ & 0 & 0 & 0.496\\
+0.07 & 0.02 & 0.568 & 0.872 & $-0.497$ & 0.0002 & 0.0004 & 0.498\\
+0.2 & 0 & 0.670 & 0.702 & $-0.470$ & 0 & 0 & 0.470\\
+0.2 & 0.02 & 0.677 & 0.692 & $-0.475$ & 0.0006 & 0.0013 & 0.476\\
+0.2 & 0.265 & 0.787 & 0.550 & $-0.551$ & 0.0119 & 0.0248 & 0.575\\
+1/3 & 0 & 0.760 & 0.562 & $-0.427$ & 0 & 0 & 0.427\\
+1/3 & 0.02 & 0.771 & 0.548 & $-0.434$ & 0.0011 & 0.0023 & 0.436\\
+1/3 & 0.265$^\dagger$ & 0.960 & 0.331 & $-0.553$ & 0.0238 & 0.0496 & 0.603\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Comparison with the evidence.} The model gets the sign of later inflation-forecast revisions right once $q>0$ but not the size: commercial forecasters raise four-quarter inflation forecasts by about $0.15$ points per point of the funds rate target (\hyperlink{cite.romer2000}{Romer and Romer}, \hyperlink{cite.romer2000}{2000}, \hyperlink{cite.romer1996wp}{1996}), against $0.0007$ in the model at the central values and $0.011$ at $q=0.265$. The model's share of the real-rate response due to natural-rate news, in the sense of \hyperlink{cite.nakamura2018}{Nakamura and Steinsson} (\hyperlink{cite.nakamura2018}{2018}), is $0.30$ at the central values, below their model-based estimate of $0.68$. Published output-forecast revisions concern growth averaged over about three quarters. The selected equilibrium predicts no fall in such an average, so it cannot match the fall that \hyperlink{cite.bauer2023}{Bauer and Swanson} (\hyperlink{cite.bauer2023}{2023}) find with news controls, which we read as persistence that one-period publication rules out. The discriminating statistic, the current-quarter nowcast of the level, falls by $0.475$ at the central values; the current-quarter estimates of \hyperlink{cite.campbell2012}{Campbell et~al.} (\hyperlink{cite.campbell2012}{2012}) are mixed. Supplement~\ref{S-app:mainproofs} gives the published numbers.
+
+\section{Conclusion and open problems}\label{sec:concl}
+
+The answer to the question in the title is that, in the selected equilibrium, a rate hike does not backfire: the information effect damps the response of inflation, by a factor tied to the fundamental share of the bank's information and further with frozen-rate risk, but does not reverse it. This is proved at $q=0$ among all PBE of the stage game, and below the closed-form threshold $q_M$ for linear stage play. Between $q_M$ and $q^*$ it holds for increasing separating play as long as the equilibrium inflation function is not too steep, which holds in every case we computed and, for the discretized model $M_N$, in interval arithmetic at twelve points, also at the biased equilibria that $M_N$ has at low persistence. When $C>0$, D1 equilibria with a pool can backfire at a jump, but iterated D1 removes them. The Fed information effect, in the sense of a hike that raises inflation, can be an equilibrium; in refined play we find it in two departures: at liftoff from a shallow hard floor on the current rate, and when frozen-rate risk pushes $D$ above one.
+
+The main open problems are these. At $q=0$: uniqueness of the canonical equilibrium of the computed model beyond the small Lipschitz balls of Proposition~\ref{S-prop:locq0} and Remark~\ref{S-rem:locq0a}, for $a<0.2$ and $a>100$, and with stage play that has jumps or pools. For $D>1$: a fixed point of the continuous dynamic model with the node play of Theorem~\ref{S-thm:Nprime} (the companion certifies one for $M_N$ at five points, and at the same five points one for the map with exact stage play), the Gaussian case, and a classification beyond increasing separating play. With a hard floor: a classification of D1 equilibria, a proof that family G exists, and selection among the bottom pools and family G. With a one-sided floor: the play that D1 selects in floor periods, and a proof of the signs of Table~\ref{S-tab:onesided}. In the gap of the computed model: an equilibrium of the continuous model, for instance through an interval enclosure of the variations of the $\lambda$ paths, or an error bound from $M_N$ to the continuous model. For $C>0$: backfire among D1 equilibria, and selection by iterated D1, in mixed strategies, after off-path beliefs that violate the condition (BC) of Theorem~\ref{thm:iterselectall}, and, for priors without a density bounded away from zero and infinity, outside the class of Theorem~\ref{S-thm:iterselect} (rates that are not nondecreasing, jumps at the end types and discontinuities that accumulate as (G3) excludes); the sharp threshold in $C/D$ for backfire along a separating stretch (Remark~\ref{rem:jumps}); and how large backfire with pools can be. With non-linear continuation values: iterated D1 at jumps within about $3\times10^{-4}$ of $m_0$ whose gap is narrower than the bulge of the response hull, at pool tops, at priors other than $p=0$, for profiles whose rate is not nondecreasing, in mixed strategies, for discontinuities that accumulate and at the switch priors (Remark~\ref{S-rem:nlopen}). Beyond the model: bounded shocks whose components are not log-concave (Corollary~\ref{cor:D3} and its extension in Supplement~\ref{S-app:Glimitlc} need log-concave components, and the step fails without them: for a symmetric four-bump density the conditional mean of an increasing function of the fundamental falls with the type on an interval, so an increasing continuation value no longer gives $G'\ge0$; this is a counterexample to the step, not to the conclusion), the Gaussian limit of the refined play between $q_M$ and $q^*$ (Proposition~\ref{S-prop:Glimit}), and persistent, unpublished or cost-push information, where the type becomes two-dimensional (\hyperlink{cite.frankel2019}{Frankel and Kartik}, \hyperlink{cite.frankel2019}{2019}) and linear strategies no longer give linear posteriors on compact supports, which blocks the D1 analysis.
+
+
+
+\section{How this work was carried out}\label{sec:how}
+
+{\sloppy The modeling work in this paper was carried out by the author with the use of two AI systems, Claude Fable~5.2 (Anthropic) and Astra~6.2 (OpenAI), inside his own AI modeling tool, Economic Modeling Studio (``The Studio''), \url{https://github.com/tatashbar/Economic-Modeling-Studio}, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI systems were used to derive and check the proofs, to write the programs, to run the computations and to draft the text. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
+
+\textbf{Status of the claims:} Table~\ref{tab:statusc} gives the status result by result. In groups:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \emph{Proved.} Every numbered theorem, proposition, corollary and lemma of Sections~\ref{sec:model} to~\ref{sec:gap} is proved in full, here or in the supplement, apart from the items named in the other groups: the reduction and the linear equilibria (Theorem~\ref{thm:A}, Propositions~\ref{prop:reduction}, \ref{prop:L} and~\ref{prop:E}); selection in the stage game (Theorems~\ref{thm:B}, \ref{thm:R}, \ref{thm:iterselectall} and~\ref{thm:N}, Lemmas~\ref{lem:SC} and~\ref{lem:backPBE}, Propositions~\ref{prop:Lprime}, \ref{prop:iterD1} and~\ref{prop:P}); the dynamic results on the linear branch (Theorems~\ref{thm:Aprime}, \ref{thm:A2} and~\ref{thm:A3}, Corollaries~\ref{cor:B1}, \ref{cor:size} and~\ref{cor:rhobar}, Propositions~\ref{prop:affine}, \ref{prop:concave} and~\ref{prop:F}, Lemma~\ref{lem:C}); and Propositions~\ref{prop:PC} and~\ref{prop:G} and Corollary~\ref{cor:D3}. The stage-game results of Section~\ref{sec:depart} that are stated in the supplement, among them Theorem~\ref{S-thm:Nprime} and Proposition~\ref{S-prop:Dgt1R}, are proved there, and so are the results on the one-sided floor (Lemma~\ref{S-lem:Irate}, Propositions~\ref{S-prop:onesided} and~\ref{S-prop:liftoff1s}). Each of these holds under the hypotheses in its own statement and no further. Scope: Theorem~\ref{thm:iterselectall} is for pure strategies, for beliefs that satisfy its condition (BC), and for a prior density bounded away from zero and infinity; where the density condition fails, selection is proved only in the class of Theorem~\ref{S-thm:iterselect}. The uniqueness in Theorem~\ref{thm:A3} is among outcome functions without a constant term.
+\item \emph{Proved given a stated hypothesis.} Corollary~\ref{cor:D} assumes (S1) and (S2) at every reachable prior; we do not prove them at any equilibrium in the gap of the computed model. Proposition~\ref{prop:G} assumes that $\Pi$ and $X$ are Lipschitz and nondecreasing; this is not proved at any gap equilibrium of the computed model.
+\item \emph{Certified (computer-assisted, interval arithmetic with outward rounding; reported in the companion or, for the results of the supplement named here, in the supplement).} For the discretized model $M_N$ at $a=1$: one fixed point in a small box, with Condition D3 strict, at $\rho=\tfrac12$, $f=0.1$ on six grids, and on one grid at the twelve points $\rho\in\{0.5,0.7,0.9\}$, $f\in\{0.1,0.4,0.7,0.95\}$ (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}, Theorem~\ref{C-thm:E}, Corollary~\ref{C-cor:batch}); the mirror pair at low persistence at the points stated in Section~\ref{sec:gapcomp}; fixed points with $D>1$ at five points; and at the same five points the existence, without uniqueness, of a fixed point of the map with exact stage play (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}, Proposition~\ref{C-prop:Ttilde}), where on two short intervals of priors the stage play is covered only given a theorem and a lemma proved in a derivation note of the code archive, and the enclosure code has not been checked by a second program. For the dynamic model with a hard floor: the examples at $\rho=0$, at six points. For the stage game: the two jump examples of Remark~\ref{rem:selCecon} and the gap inequalities of Remark~\ref{rem:jumps}. The constants in the last sentence of Corollary~\ref{cor:B1} are certified for $a\in[0.2,100]$ (Proposition~\ref{S-prop:locq0} and Remark~\ref{S-rem:locq0a}).
+\item \emph{Computer-assisted, given lemmas that are not proved in the papers.} At the calibration $s=\tfrac45$, $\rho=\tfrac12$, $a=1$, which is not the computed model: a fixed point of the continuous map at $f=0.4$ and at $f=0.6$, and a connected branch of fixed points from $q_M$ over the first \branchEndPct\% of the gap, each with D1 play and no backfiring hike at every reachable prior (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}, Propositions~\ref{C-prop:gapB}, \ref{C-prop:gapB06} and~\ref{C-prop:gapBqM}). The constants are enclosed in interval arithmetic; some of the lemmas that turn them into the statement are proved in the companion's appendix and the others only in the derivation notes of its code archive.
+\item \emph{Computed in floating point, not proved.} Everything about the gap of the continuous computed model: Condition D3 and the absence of backfire in the 36 cases, the line $\hat q_D$, and the monotonicity of $\Pi$ and $X$. Also the branches of the mirror pair between the certified points and the edge of its region; Remark~\ref{rem:traps}; the shape of $q(D)$ beyond Proposition~\ref{prop:concave}; the order of $q_M$ and $q^*$; the values of $q_0$ after Theorem~\ref{thm:A3}; Tables~\ref{tab:thresholds} and~\ref{tab:calib} and the calibration numbers; family~G, the liftoff examples and the shares of states that backfire in Section~\ref{sec:depart}; the profiles that survive iterated D1 when $D>1$; the bound $0.0032$ and the shares $86\%$ and $98.5\%$ of Section~\ref{sec:dgt1}; the range of output weights in Remark~\ref{rem:jumps} and the values of the $a=5$ example of Remark~\ref{rem:selCecon}; the check of the condition of Theorem~\ref{S-thm:nliterselect} in the computed gap; the refined equilibria at the calibration points that Theorem~\ref{thm:A3} does not cover; and the signs for the one-sided floor (Table~\ref{S-tab:onesided}).
+\item \emph{Open.} The problems listed in Section~\ref{sec:concl}; they are stated one by one in the open-problems note.
+\end{itemize}
+
+\textbf{Limits:} The paper does not show that the refined equilibrium is conventional at every frozen-rate risk. Below $q_M$ the result is proved for linear stage play and for outcome functions without a constant term. Between $q_M$ and $q^*$ the result for the continuous model is conditional: Corollary~\ref{cor:D} needs (S1) and (S2), equivalently the slope conditions of Corollary~\ref{cor:D3} on the equilibrium inflation function, and for the computed model we have no proof that an equilibrium exists there, nor that these conditions hold at one. What we have in the gap of the computed model is a floating-point solution in 36 cases and certificates for the discretized model $M_N$; no error bound from $M_N$ to the continuous model is proved, so the certificates say nothing rigorous about the continuous model. The computer-assisted fixed points of the continuous map are at another calibration, with five uniform components and not two, at one persistence and one output weight; the branch there covers the first \branchEndPct\% of the gap and not the rest, and the points $f=0.52$ and $f=0.6$ beyond it are separate and not joined to it. Uniqueness, where a certificate gives it, is local: one fixed point in a small ball or box, not in the whole space; for the map with exact stage play at the five points with $D>1$ only existence is certified; and at low persistence $M_N$ has further fixed points that are not odd. Selection by D1 among all equilibria is proved in the stage game for $C=0$ and $0<B<1$; with output expectations that respond ($C>0$) one round of D1 leaves equilibria with a pool that backfire at a jump, and iterated D1 removes them only among pure-strategy equilibria. At $q=0$ the uniqueness of the canonical equilibrium of the dynamic model is among Markov equilibria with affine outcome functions and linear D1 stage play (Theorem~\ref{thm:Aprime}), and beyond them only in a small Lipschitz ball with conventional stage play taken as given. With Gaussian shocks every rate is on path, D1 does not select, and there are linear Markov equilibria that backfire (Remark~\ref{rem:traps}); the selection results need bounded shocks. In the gap, also when (S1) and (S2) hold, the play of Theorem~\ref{thm:N} is the D1 play among continuous increasing separating profiles only; with pools and jumps, iterated D1 selects it under a condition that we check numerically and not at pool tops (Remark~\ref{S-rem:nlopen}). Frozen-rate risk is i.i.d., symmetric and independent of the state: with a one-sided floor the signs are numerical and later output forecasts can fall, and with persistent constrained spells the reduction holds only inside a bound that the observed persistence violates at $\rho=0.8$. With a hard floor on the current rate, and for $D>1$, D1 play can backfire and D1 does not select; the dynamic examples there are for $\rho=0$ and for $M_N$. The calibration numbers are illustrations and not estimates, and the output weight $a$ is not calibrated. The information structure is one unobserved fundamental and one policy shock with linear conditional expectations (Gaussian shocks, or bounded shocks that are sums of i.i.d.\ symmetric components; the results for the gap need uniform or, more generally, log-concave components); nothing is shown for persistent or cost-push private information or for components that are not log-concave.
+
+{\sloppy\textbf{Programs and saved outputs:} The paper, its supplement, the companion paper of certified computations (\hyperlink{cite.atashbar_companion}{Atashbar}, \hyperlink{cite.atashbar_companion}{2026}), the note on the open problems and the code archive are at \url{https://github.com/tatashbar/rate-hike-signaling-equilibrium-selection}. In the archive, \src{code/README.md} maps each result and table to the script that produces it, and \hyperlink{cite.atashbar_companion}{Atashbar} (\hyperlink{cite.atashbar_companion}{2026}, Section~\ref{C-csec:codemap}) gives the same map by claim.\par}
+
+{\footnotesize\setstretch{1}\setlength{\bibsep}{1pt plus 0.5pt}
+\begin{thebibliography}{99}
+\providecommand{\doi}[1]{doi: \href{https://doi.org/#1}{\nolinkurl{#1}}}
+
+\bibitem{adam2007}
+Klaus Adam and Roberto~M. Billi.
+\newblock Discretionary monetary policy and the zero lower bound on nominal
+  interest rates.
+\newblock \emph{Journal of Monetary Economics}, 54\penalty0 (3):\penalty0
+  728--752, 2007.
+
+\bibitem{aihu2025}
+Hengjie Ai and Xinxin Hu.
+\newblock A model of {Fed} information effect.
+\newblock Working paper, University of Wisconsin--Madison, November 2025.
+
+\bibitem{albanesi2003}
+Stefania Albanesi, V.~V. Chari, and Lawrence~J. Christiano.
+\newblock Expectation traps and monetary policy.
+\newblock \emph{Review of Economic Studies}, 70\penalty0 (4):\penalty0
+  715--741, 2003.
+
+\bibitem{armenter2018}
+Roc Armenter.
+\newblock The perils of nominal targets.
+\newblock \emph{Review of Economic Studies}, 85\penalty0 (1):\penalty0 50--86,
+  2018.
+
+\bibitem{atashbar_companion}
+Tohid Atashbar.
+\newblock Certified computations for ``{When Does a Rate Hike Backfire?
+  Equilibrium Selection in a Sticky-Price Signaling Game with Frozen-Rate Risk}''.
+\newblock Available at \url{https://github.com/tatashbar/rate-hike-signaling-equilibrium-selection}, 2026.
+
+\bibitem{baeriswyl2010}
+Romain Baeriswyl and Camille Cornand.
+\newblock The signaling role of policy actions.
+\newblock \emph{Journal of Monetary Economics}, 57\penalty0 (6):\penalty0
+  682--695, 2010.
+
+\bibitem{bankssobel1987}
+Jeffrey~S. Banks and Joel Sobel.
+\newblock Equilibrium selection in signaling games.
+\newblock \emph{Econometrica}, 55\penalty0 (3):\penalty0 647--661, 1987.
+
+\bibitem{bauer2023}
+Michael~D. Bauer and Eric~T. Swanson.
+\newblock An alternative explanation for the ``{Fed} information effect''.
+\newblock \emph{American Economic Review}, 113\penalty0 (3):\penalty0 664--700,
+  2023.
+
+\bibitem{berkelmans2011}
+Leon Berkelmans.
+\newblock Imperfect information, multiple shocks, and policy's signaling role.
+\newblock \emph{Journal of Monetary Economics}, 58\penalty0 (4):\penalty0 373--386, 2011.
+
+\bibitem{fedfunds}
+{Board of Governors of the Federal Reserve System (US)}.
+\newblock Federal funds effective rate [{FEDFUNDS}].
+\newblock Retrieved from FRED, Federal Reserve Bank of St. Louis,
+  \url{https://fred.stlouisfed.org/series/FEDFUNDS}, 2026.
+\newblock H.15 Selected Interest Rates; monthly, percent, not seasonally
+  adjusted; accessed December 9, 2026.
+
+\bibitem{campbell2012}
+Jeffrey~R. Campbell, Charles~L. Evans, Jonas D.~M. Fisher, and Alejandro
+  Justiniano.
+\newblock Macroeconomic effects of {Federal Reserve} forward guidance.
+\newblock \emph{Brookings Papers on Economic Activity}, \penalty0
+  (Spring):\penalty0 1--54, 2012.
+
+\bibitem{chen2022}
+Chia-Hui Chen, Junichiro Ishida, and Wing Suen.
+\newblock Signaling under double-crossing preferences.
+\newblock \emph{Econometrica}, 90\penalty0 (3):\penalty0 1225--1260, 2022.
+
+\bibitem{chokreps1987}
+In-Koo Cho and David~M. Kreps.
+\newblock Signaling games and stable equilibria.
+\newblock \emph{Quarterly Journal of Economics}, 102\penalty0 (2):\penalty0
+  179--221, 1987.
+
+\bibitem{clarida1999}
+Richard Clarida, Jordi Gal{\'i}, and Mark Gertler.
+\newblock The science of monetary policy: A new {Keynesian} perspective.
+\newblock \emph{Journal of Economic Literature}, 37\penalty0 (4):\penalty0
+  1661--1707, 1999.
+
+\bibitem{cukierman1986}
+Alex Cukierman and Allan~H. Meltzer.
+\newblock A theory of ambiguity, credibility, and inflation under discretion
+  and asymmetric information.
+\newblock \emph{Econometrica}, 54\penalty0 (5):\penalty0 1099--1128, 1986.
+
+\bibitem{eggertsson2003}
+Gauti~B. Eggertsson and Michael Woodford.
+\newblock The zero bound on interest rates and optimal monetary policy.
+\newblock \emph{Brookings Papers on Economic Activity}, 2003\penalty0
+  (1):\penalty0 139--211, 2003.
+
+\bibitem{ellingsen2001}
+Tore Ellingsen and Ulf S{\"o}derstr{\"o}m.
+\newblock Monetary policy and market interest rates.
+\newblock \emph{American Economic Review}, 91\penalty0 (5):\penalty0
+  1594--1607, 2001.
+
+\bibitem{evans2001}
+George~W. Evans and Seppo Honkapohja.
+\newblock \emph{Learning and Expectations in Macroeconomics}.
+\newblock Princeton University Press, Princeton, 2001.
+
+\bibitem{frankel2019}
+Alex Frankel and Navin Kartik.
+\newblock Muddled information.
+\newblock \emph{Journal of Political Economy}, 127\penalty0 (4):\penalty0
+  1739--1776, 2019.
+
+\bibitem{gali2015}
+Jordi Gal{\'i}.
+\newblock \emph{Monetary Policy, Inflation, and the Business Cycle}.
+\newblock Princeton University Press, Princeton, second edition, 2015.
+
+\bibitem{garcia2019}
+Mariana Garc{\'\i}a-Schmidt and Michael Woodford.
+\newblock Are low interest rates deflationary? {A} paradox of perfect-foresight
+  analysis.
+\newblock \emph{American Economic Review}, 109\penalty0 (1):\penalty0 86--120,
+  2019.
+
+\bibitem{hanjia2025}
+Zhao Han and Chengcheng Jia.
+\newblock Asymmetric information, two-way learning, and the {Fed} information
+  effect.
+\newblock Working Paper 23-32R, Federal Reserve Bank of Cleveland, 2025.
+
+\bibitem{jarocinski2018wp}
+Marek Jaroci{\'n}ski and Peter Karadi.
+\newblock Deconstructing monetary policy surprises: The role of information
+  shocks.
+\newblock ECB Working Paper 2133, European Central Bank, February 2018.
+\newblock URL \url{https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2133.en.pdf}.
+\newblock Revised June 2018. Published in American Economic Journal:
+  Macroeconomics 12(2), 2020.
+
+\bibitem{jarocinski2020}
+Marek Jaroci{\'n}ski and Peter Karadi.
+\newblock Deconstructing monetary policy surprises: The role of information
+  shocks.
+\newblock \emph{American Economic Journal: Macroeconomics}, 12\penalty0
+  (2):\penalty0 1--43, 2020.
+
+\bibitem{jkupdate}
+Marek Jaroci{\'n}ski and Peter Karadi.
+\newblock jkshocks\_update\_fed: Updating monetary policy and central bank
+  information shocks.
+\newblock GitHub repository
+  \url{https://github.com/marekjarocinski/jkshocks_update_fed}, file
+  \texttt{shocks\_fed\_jk\_t.csv}, 2026.
+\newblock Update of the shocks of Jaroci{\'n}ski and Karadi (2020); accessed
+  December 9, 2026.
+
+\bibitem{jia2022}
+Chengcheng Jia.
+\newblock The informational effect of monetary policy and the case for policy
+  commitment.
+\newblock \emph{European Economic Review}, 156:\penalty0 104468, 2023.
+
+\bibitem{karlin1968}
+Samuel Karlin.
+\newblock \emph{Total Positivity}.
+\newblock Stanford University Press, Stanford, 1968.
+
+\bibitem{kartik2009}
+Navin Kartik.
+\newblock Strategic communication with lying costs.
+\newblock \emph{Review of Economic Studies}, 76\penalty0 (4):\penalty0
+  1359--1395, 2009.
+
+\bibitem{kimchoi2023}
+Jeong-Yoo Kim and Hyung~Sun Choi.
+\newblock Monetary policy, fiscal policy and cross signal jamming.
+\newblock \emph{Journal of Macroeconomics}, 75:\penalty0 103500, 2023.
+
+\bibitem{king2004}
+Robert~G. King and Alexander~L. Wolman.
+\newblock Monetary discretion, pricing complementarity, and dynamic multiple
+  equilibria.
+\newblock \emph{Quarterly Journal of Economics}, 119\penalty0 (4):\penalty0
+  1513--1553, 2004.
+
+\bibitem{kohlberg1986}
+Elon Kohlberg and Jean-Fran{\c{c}}ois Mertens.
+\newblock On the strategic stability of equilibria.
+\newblock \emph{Econometrica}, 54\penalty0 (5):\penalty0 1003--1037, 1986.
+
+\bibitem{kokonas2025}
+Nikolaos Kokonas, Michalis Rousakis, and Efthymios Smyrniotis.
+\newblock Controlling inflation with central bank news.
+\newblock \emph{European Economic Review}, 180:\penalty0 105176, 2025.
+
+\bibitem{mailath1987}
+George~J. Mailath.
+\newblock Incentive compatibility in signaling games with a continuum of types.
+\newblock \emph{Econometrica}, 55\penalty0 (6):\penalty0 1349--1365, 1987.
+
+\bibitem{mailath1993}
+George~J. Mailath, Masahiro Okuno-Fujiwara, and Andrew Postlewaite.
+\newblock Belief-based refinements in signalling games.
+\newblock \emph{Journal of Economic Theory}, 60\penalty0 (2):\penalty0
+  241--276, 1993.
+
+\bibitem{melosi2017}
+Leonardo Melosi.
+\newblock Signalling effects of monetary policy.
+\newblock \emph{Review of Economic Studies}, 84\penalty0 (2):\penalty0
+  853--884, 2017.
+
+\bibitem{mertens2016}
+Elmar Mertens.
+\newblock Managing beliefs about monetary policy under discretion.
+\newblock \emph{Journal of Money, Credit and Banking}, 48\penalty0 (4):\penalty0
+  661--698, 2016.
+
+\bibitem{milgrom1982}
+Paul Milgrom and John Roberts.
+\newblock Limit pricing and entry under incomplete information: An equilibrium
+  analysis.
+\newblock \emph{Econometrica}, 50\penalty0 (2):\penalty0 443--459, 1982.
+
+\bibitem{milgrom1981}
+Paul~R. Milgrom.
+\newblock Good news and bad news: Representation theorems and applications.
+\newblock \emph{Bell Journal of Economics}, 12\penalty0 (2):\penalty0 380--391,
+  1981.
+
+\bibitem{miranda2021}
+Silvia Miranda-Agrippino and Giovanni Ricco.
+\newblock The transmission of monetary policy shocks.
+\newblock \emph{American Economic Journal: Macroeconomics}, 13\penalty0
+  (3):\penalty0 74--107, 2021.
+
+\bibitem{nakamura2018}
+Emi Nakamura and J{\'o}n Steinsson.
+\newblock High-frequency identification of monetary non-neutrality: The
+  information effect.
+\newblock \emph{Quarterly Journal of Economics}, 133\penalty0 (3):\penalty0
+  1283--1330, 2018.
+
+\bibitem{ramey1996}
+Garey Ramey.
+\newblock {D1} signaling equilibria with multiple signals and a continuum of
+  types.
+\newblock \emph{Journal of Economic Theory}, 69\penalty0 (2):\penalty0
+  508--531, 1996.
+
+\bibitem{romer1996wp}
+Christina~D. Romer and David~H. Romer.
+\newblock {Federal Reserve} private information and the behavior of interest
+  rates.
+\newblock NBER Working Paper 5692, National Bureau of Economic Research, July
+  1996.
+\newblock Published in American Economic Review 90(3), 2000.
+
+\bibitem{romer2000}
+Christina~D. Romer and David~H. Romer.
+\newblock {Federal Reserve} information and the behavior of interest rates.
+\newblock \emph{American Economic Review}, 90\penalty0 (3):\penalty0 429--457,
+  2000.
+
+\bibitem{spence1973}
+Michael Spence.
+\newblock Job market signaling.
+\newblock \emph{Quarterly Journal of Economics}, 87\penalty0 (3):\penalty0
+  355--374, 1973.
+
+\bibitem{tang2015}
+Jenny Tang.
+\newblock Uncertainty and the signaling channel of monetary policy.
+\newblock Working Paper 15-8, Federal Reserve Bank of Boston, 2015.
+
+\bibitem{uribe2022}
+Mart{\'\i}n Uribe.
+\newblock The neo-{Fisher} effect: Econometric evidence from empirical and
+  optimizing models.
+\newblock \emph{American Economic Journal: Macroeconomics}, 14\penalty0
+  (3):\penalty0 133--162, 2022.
+
+\bibitem{vickers1986}
+John Vickers.
+\newblock Signalling in a model of monetary policy with incomplete information.
+\newblock \emph{Oxford Economic Papers}, 38\penalty0 (3):\penalty0 443--455,
+  1986.
+
+\bibitem{wengwuyin2023}
+Xi Weng, Fan Wu, and Xundong Yin.
+\newblock Linear {Riley} equilibria in quadratic signaling games.
+\newblock \emph{Journal of Economic Theory}, 213:\penalty0 105733, 2023.
+
+\bibitem{woodford2003}
+Michael Woodford.
+\newblock \emph{Interest and Prices: Foundations of a Theory of Monetary
+  Policy}.
+\newblock Princeton University Press, Princeton, 2003.
+
+\end{thebibliography}}
+
+\end{document}

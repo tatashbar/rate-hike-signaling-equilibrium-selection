@@ -1,0 +1,9 @@
+LR check: max |E[e|z]-s z| = 0.0008333333333337967
+linear zero D=0.4743 D_M=0.4667 psi=0.0908 chi=0.1111
+it 0 err 1.45e-04 kinds {'anchored-hi': 6, 'anchored-lo': 6, 'through-zero': 149}
+it 5 err 1.38e-05 kinds {'anchored-hi': 6, 'anchored-lo': 6, 'through-zero': 149}
+it 10 err 1.56e-07 kinds {'anchored-hi': 6, 'anchored-lo': 6, 'through-zero': 149}
+it 15 err 1.96e-08 kinds {'anchored-hi': 6, 'anchored-lo': 6, 'through-zero': 149}
+it 17 err 5.63e-09 kinds {'anchored-hi': 6, 'anchored-lo': 6, 'through-zero': 149}
+{'params': {'n1': 1, 'n2': 2, 's': 0.3333333333333333, 'rho': 0.8, 'kappa': 0.17, 'sigma': 0.3, 'a': 0.21799307958, 'q': 0.265}, 'err': np.float64(5.628992771899988e-09), 'iters': 17, 'linear_zero_D': np.float64(0.4743409606646999), 'DM': 0.46666666666666656, 'Gp_min': np.float64(0.02762108036622527), 'Dl_min': np.float64(0.4390532530697305), 'Dl_max': np.float64(0.47505596011602336), 'backfire_mass_max': np.float64(0.0), 'slope_Pi_center': 0.0908177499704497, 'psi_linear': np.float64(0.09080036608459212), 'max_dev_from_linear_fit': 9.256281860992033e-06}
+kinds by p: {'anchored-hi': 6, 'anchored-lo': 6, 'through-zero': 149} | anchored priors: [np.float64(-4.0), np.float64(-3.95), np.float64(-3.9), np.float64(-3.85), np.float64(-3.8), np.float64(-3.75)] ...

@@ -1,0 +1,10 @@
+B=0.50 C=0.300 a=1.00 C/D=1.50 y=0.2582 eps=1.81e-02 | in_pool True icv 0.0e+00 witness -1.35e-02 D1 True D2 True
+B=0.50 C=0.100 a=1.00 C/D=0.25 y=0.2444 eps=1.22e-02 | in_pool True icv 1.4e-17 witness -3.99e-03 D1 True D2 True
+B=0.50 C=0.001 a=1.00 C/D=0.00 y=0.2484 eps=1.03e-04 | in_pool True icv 0.0e+00 witness -3.62e-05 D1 True D2 True
+B=0.50 C=0.450 a=1.00 C/D=9.00 y=0.2864 eps=6.51e-03 | in_pool True icv 0.0e+00 witness -1.16e-02 D1 True D2 True
+B=0.90 C=0.200 a=0.10 C/D=0.29 y=0.4759 eps=7.80e-03 | in_pool True icv 0.0e+00 witness -3.65e-03 D1 True D2 True
+B=0.30 C=0.050 a=5.00 C/D=0.20 y=0.1225 eps=2.22e-03 | in_pool True icv 0.0e+00 witness -1.15e-03 D1 True D2 True
+B=0.70 C=0.600 a=20.00 C/D=6.00 y=0.2508 eps=5.62e-04 | in_pool True icv 0.0e+00 witness -2.47e-02 D1 True D2 True
+B=0.20 C=0.190 a=0.05 C/D=19.00 y=0.4594 eps=3.89e-02 | in_pool True icv 0.0e+00 witness -3.52e-03 D1 True D2 True
+B=0.80 C=0.760 a=0.25 C/D=19.00 y=0.4602 eps=3.11e-02 | in_pool True icv 0.0e+00 witness -6.41e-02 D1 True D2 True
+B=0.95 C=0.050 a=2.00 C/D=0.06 y=0.5000 eps=1.26e-03 | in_pool True icv 0.0e+00 witness -4.73e-04 D1 True D2 True

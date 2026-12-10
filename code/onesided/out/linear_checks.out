@@ -1,0 +1,15 @@
+1. frozen block minus unconstrained block equals kappa (resp. 1) times the unconstrained rate loading:
+   psi_c - psi_u - kappa k_u = 0
+   chi_c - chi_u - k_u       = 0
+   fixed point psi = q psi_c + (1-q) psi_u  <=>  psi - psi_u = q kappa k_u : 0
+2. C at a fixed point = s rho psi (1 - beta rho + sigma kappa)/kappa: 0
+3. Y' - ((1+sigma kappa)Pi' - beta rho A Pi')/kappa = 0
+   linear Pi (A Pi' = Pi' = psi): Y' = (-D + s)*(beta*rho - kappa*sigma - 1)/(beta*rho*s) (>0 iff psi>0)
+4. slope equations (coefficients on p) do not contain phi0, pi0, x0, i0: True
+5. S'(p) = -k*Integral(f(z), (z, -oo, -(k*p + phi)/c))
+   S''(p) = k**2*f((-k*p - phi)/c)/c
+6. expected-rate identity along computed solutions (max |residual| over priors):
+   sol_1_4_0.8_0.265_freeze_0.json                X: 7.22e-09   Pi (Prop PC): 1.76e-09
+   sol_1_4_0.8_0.265_max_0.json                   X: 2.36e-06   Pi (Prop PC): 4.56e-07
+   sol_1_4_0.8_0.265_max_1.json                   X: 2.28e-06   Pi (Prop PC): 4.29e-07
+   sol_1_4_0.8_0.265_max_2.json                   X: 2.25e-06   Pi (Prop PC): 3.95e-07

@@ -1,0 +1,4 @@
+IC profiles: 5039 Counter({'pool[none,none]': 2995, 'pool[none,riley]': 695, 'double-Riley': 525, 'Riley-top': 395, 'pool[riley,none]': 344, 'pool[riley,riley]': 85})
+band violations: 0
+jumps facing 0: 46 with dP<=0: 0 in band: 35
+outside-band jumps facing away: 474 lowering P: 26

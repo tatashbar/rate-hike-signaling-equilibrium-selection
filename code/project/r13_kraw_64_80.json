@@ -1,0 +1,19 @@
+{
+ "Np": 64,
+ "K": 80,
+ "r": 1e-10,
+ "ok": true,
+ "ratio": 0.7511145644326828,
+ "normB": 0.4837954222710341,
+ "residual": 1.1102230246251565e-16,
+ "slope_lo": 0.10852083336367974,
+ "slope_hi": 0.1085385913718886,
+ "psis": 0.202020202020202,
+ "S_over_psi": 0.5372660272908493,
+ "L_over_psi": 0.537178125150214,
+ "Ups_over_psi": 0.0001866928482967512,
+ "D3iii_margin": 0.06479416931972835,
+ "kinds": "llllltttttttttttttttttttttttttttttttttttttttttttttttttttttthhhhh",
+ "z_min": 0.6564690597897742,
+ "PC_dev": 1.6414636205830393e-07
+}

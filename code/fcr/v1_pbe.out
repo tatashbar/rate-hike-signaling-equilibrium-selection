@@ -1,0 +1,33 @@
+B: backfiring linear root on [-1,1]: brute-force worst deterrence margin vs closed-form condition
+  B=0.50 a=1.00  brute margin +0.27145 -> PBE True ; closed form True
+  B=0.50 a=1.40  brute margin +0.07787 -> PBE True ; closed form True
+  B=0.50 a=1.50  brute margin +0.01905 -> PBE True ; closed form True
+  B=0.50 a=1.56  brute margin -0.01779 -> PBE False ; closed form False
+  B=0.50 a=2.00  brute margin -0.31649 -> PBE False ; closed form False
+  B=0.50 a=4.00  brute margin -1.98885 -> PBE False ; closed form False
+  B=0.60 a=0.50  brute margin +0.67648 -> PBE True ; closed form True
+  B=0.60 a=1.90  brute margin +0.02913 -> PBE True ; closed form True
+  B=0.60 a=2.00  brute margin -0.03769 -> PBE False ; closed form False
+  B=0.30 a=0.80  brute margin +0.00769 -> PBE True ; closed form True
+  B=0.30 a=0.85  brute margin -0.01575 -> PBE False ; closed form False
+  B=0.80 a=2.80  brute margin +0.06502 -> PBE True ; closed form True
+  B=0.80 a=3.00  brute margin -0.08420 -> PBE False ; closed form False
+  threshold a*(B=0.3) = 0.8168
+  threshold a*(B=0.5) = 1.5312
+  threshold a*(B=0.6) = 1.9440
+  threshold a*(B=0.8) = 2.8880
+  B=1/2,a=4: c_-=0.05279, U(1)=3.7889, max over m of L(0.7,m,1)=1.8000
+  Remark NS B=0.6,a=0.5: u_-=0.2819, (a-B)/(1+a)=-0.0667 <= u_- : True; output-forecast response per unit rate k-1 = B/c-1 = 1.1287; conventional -0.2953
+A: increasing separating local-IC profiles with lo>0, starting below r_FI(lo)
+  B=0.50 a=0.20 I=[0.20,1.00]: 111 increasing profiles backfiring on all of I; 20 PBE; best margin +0.00000 e.g. r(lo)=0.0656 r(hi)=0.2990
+     hypothesis C=0,B<=1/2,(1+a)(1-B)^2>=1 holds: False
+  B=0.50 a=4.00 I=[1.00,2.00]: 86 increasing profiles backfiring on all of I; 0 PBE; best margin -7.12578 
+     hypothesis C=0,B<=1/2,(1+a)(1-B)^2>=1 holds: True
+  B=0.50 a=3.00 I=[0.05,1.00]: 88 increasing profiles backfiring on all of I; 0 PBE; best margin -1.97854 
+     hypothesis C=0,B<=1/2,(1+a)(1-B)^2>=1 holds: True
+  B=0.50 a=1.00 I=[0.20,1.00]: 96 increasing profiles backfiring on all of I; 0 PBE; best margin -0.33748 
+     hypothesis C=0,B<=1/2,(1+a)(1-B)^2>=1 holds: False
+  B=0.80 a=0.50 I=[0.20,1.00]: 114 increasing profiles backfiring on all of I; 9 PBE; best margin +0.00000 e.g. r(lo)=0.1410 r(hi)=0.4808
+     hypothesis C=0,B<=1/2,(1+a)(1-B)^2>=1 holds: False
+
+[exited with code 0]

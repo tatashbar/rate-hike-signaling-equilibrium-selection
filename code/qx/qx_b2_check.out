@@ -1,0 +1,3 @@
+D = 1149339/1250000, d0top = 0.5: rows and B* bitwise identical: True ; qm_b2 33.7s, qx_b2 13.7s
+D = 117/125, d0top = 1.14: rows and B* bitwise identical: True ; qm_b2 32.3s, qx_b2 14.1s
+[verdict] qx_b2 == qm_b2 bitwise: True

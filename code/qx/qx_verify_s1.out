@@ -1,0 +1,4 @@
+engine #0 [1148919/1250000, 1151409/1250000]: recomputed, identical to stored: True [145s]
+ball 1 (D = 574707/625000): recomputed ok True, theta 0.805376, lhs 4.884383e-05 <= r 13/250000; identical to stored: True  [161s]
+ball 2 (D = 183931929/200000000): recomputed ok True, theta 0.805679, lhs 4.982400e-05 <= r 13/250000; identical to stored: True  [176s]
+[verdict] s1 balls [1, 2] re-certified and identical: True

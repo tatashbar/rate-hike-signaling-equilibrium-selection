@@ -1,0 +1,35 @@
+pool, conv below, Up above (noselCall-like): b=0.3500  m_L=0.3000  P_R=-0.1803  P_R+aQ_R=-0.0807  IC viol=1.1e-16
+  f=0.01: (I1) g_b(b)=9.53e-05  (I2) g_b(lo)=-7.81e-01  m-=0.3480 < l=0.3492 < m+=0.5464: True  max_{t!=b} g_t(l)=-3.68e-08  J3 deletes all t>b: True
+     iterated D1: hull [0.350000,0.350000] after 3 rounds, min over hull of max gain 9.53e-05 -> FAILS
+     iterated D2: hull [0.350000,0.350000] after 3 rounds, min over hull of max gain 9.53e-05 -> FAILS
+  f=0.001: (I1) g_b(b)=9.59e-06  (I2) g_b(lo)=-7.82e-01  m-=0.3498 < l=0.3499 < m+=0.5482: True  max_{t!=b} g_t(l)=-4.68e-09  J3 deletes all t>b: True
+     iterated D1: hull [0.350000,0.350000] after 3 rounds, min over hull of max gain 9.59e-06 -> FAILS
+     iterated D2: hull [0.350000,0.350000] after 3 rounds, min over hull of max gain 9.59e-06 -> FAILS
+pool straddling 0, Low branch below: b=0.1200  m_L=0.0400  P_R=-0.1105  P_R+aQ_R=-0.2355  IC viol=1.5e-16
+  f=0.01: (I1) g_b(b)=7.57e-04  (I2) g_b(lo)=-1.34e+00  m-=0.1135 < l=0.1170 < m+=0.7634: True  max_{t!=b} g_t(l)=-1.74e-07  J3 deletes all t>b: True
+     iterated D1: hull [0.120000,0.120000] after 2 rounds, min over hull of max gain 7.57e-04 -> FAILS
+     iterated D2: hull [0.120000,0.120000] after 2 rounds, min over hull of max gain 7.57e-04 -> FAILS
+  f=0.001: (I1) g_b(b)=7.64e-05  (I2) g_b(lo)=-1.34e+00  m-=0.1194 < l=0.1197 < m+=0.7693: True  max_{t!=b} g_t(l)=-1.86e-08  J3 deletes all t>b: True
+     iterated D1: hull [0.120000,0.120000] after 2 rounds, min over hull of max gain 7.64e-05 -> FAILS
+     iterated D2: hull [0.120000,0.120000] after 2 rounds, min over hull of max gain 7.64e-05 -> FAILS
+jump at b=0, odd: b=0.0000  m_L=0.0000  P_R=-0.1500  P_R+aQ_R=-0.3000  IC viol=2.5e-16
+  f=0.01: (I1) g_b(b)=1.78e-03  (I2) g_b(lo)=-9.72e-01  m-=-0.0075 < l=-0.0055 < m+=0.7425: True  max_{t!=b} g_t(l)=-8.24e-08  J3 deletes all t>b: True
+     iterated D1: hull [0.000000,0.000000] after 2 rounds, min over hull of max gain 1.78e-03 -> FAILS
+     iterated D2: hull [0.000000,0.000000] after 2 rounds, min over hull of max gain 1.78e-03 -> FAILS
+  f=0.001: (I1) g_b(b)=1.80e-04  (I2) g_b(lo)=-9.79e-01  m-=-0.0007 < l=-0.0005 < m+=0.7492: True  max_{t!=b} g_t(l)=-8.56e-09  J3 deletes all t>b: True
+     iterated D1: hull [0.000000,0.000000] after 2 rounds, min over hull of max gain 1.80e-04 -> FAILS
+     iterated D2: hull [0.000000,0.000000] after 2 rounds, min over hull of max gain 1.80e-04 -> FAILS
+pool, large C/D: b=0.3600  m_L=0.3300  P_R=-0.1293  P_R+aQ_R=-0.0320  IC viol=8.3e-17
+  f=0.01: (I1) g_b(b)=1.20e-05  (I2) g_b(lo)=-9.02e-01  m-=0.3598 < l=0.3598 < m+=0.3833: True  max_{t!=b} g_t(l)=-1.71e-09  J3 deletes all t>b: True
+     iterated D1: hull [0.360000,0.360000] after 3 rounds, min over hull of max gain 1.20e-05 -> FAILS
+     iterated D2: hull [0.360000,0.360000] after 3 rounds, min over hull of max gain 1.20e-05 -> FAILS
+  f=0.001: (I1) g_b(b)=1.20e-06  (I2) g_b(lo)=-9.02e-01  m-=0.3600 < l=0.3600 < m+=0.3835: True  max_{t!=b} g_t(l)=-2.84e-10  J3 deletes all t>b: True
+     iterated D1: hull [0.360000,0.360000] after 3 rounds, min over hull of max gain 1.20e-06 -> FAILS
+     iterated D2: hull [0.360000,0.360000] after 3 rounds, min over hull of max gain 1.20e-06 -> FAILS
+pool, small C/D: b=0.4600  m_L=0.4300  P_R=-0.1390  P_R+aQ_R=-0.1421  IC viol=3.8e-17
+  f=0.01: (I1) g_b(b)=1.42e-04  (I2) g_b(lo)=-1.40e+00  m-=0.4348 < l=0.4593 < m+=2.9555: True  max_{t!=b} g_t(l)=-1.52e-07  J3 deletes all t>b: True
+     iterated D1: hull [0.460000,0.460000] after 2 rounds, min over hull of max gain 1.42e-04 -> FAILS
+     iterated D2: hull [0.460000,0.460000] after 2 rounds, min over hull of max gain 1.42e-04 -> FAILS
+  f=0.001: (I1) g_b(b)=1.43e-05  (I2) g_b(lo)=-1.40e+00  m-=0.4575 < l=0.4599 < m+=2.9782: True  max_{t!=b} g_t(l)=-1.98e-08  J3 deletes all t>b: True
+     iterated D1: hull [0.460000,0.460000] after 2 rounds, min over hull of max gain 1.43e-05 -> FAILS
+     iterated D2: hull [0.460000,0.460000] after 2 rounds, min over hull of max gain 1.43e-05 -> FAILS

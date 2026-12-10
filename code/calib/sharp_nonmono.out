@@ -1,0 +1,12 @@
+s=0.115 rho=0.680 k=0.8710 sg=4.446 a=0.756 | qM=0.1736 max q=0.1741 at D=0.3546 (DM 0.3987) | first decrease at D=0.3546 q=0.174, min d=-1.48e-05, g1 sign change False
+s=0.022 rho=0.500 k=0.3220 sg=3.579 a=3.74 | qM=0.6181 max q=0.6185 at D=0.4434 (DM 0.5108) | first decrease at D=0.4434 q=0.618, min d=-1.35e-05, g1 sign change False
+s=0.079 rho=0.417 k=0.9929 sg=2.391 a=0.187 | qM=0.5335 max q=0.5352 at D=0.5104 (DM 0.6154) | first decrease at D=0.5104 q=0.535, min d=-4.43e-05, g1 sign change False
+s=0.039 rho=0.513 k=0.9033 sg=1.577 a=3.05 | qM=0.511 max q=0.5112 at D=0.4649 (DM 0.5071) | first decrease at D=0.4649 q=0.511, min d=-1.10e-05, g1 sign change False
+s=0.028 rho=0.642 k=0.4011 sg=4.886 a=0.278 | qM=0.3857 max q=0.3913 at D=0.2275 (DM 0.3757) | first decrease at D=0.2275 q=0.391, min d=-5.45e-05, g1 sign change False
+s=0.042 rho=0.489 k=0.9151 sg=3.395 a=0.0313 | qM=0.4128 max q=0.4145 at D=0.3883 (DM 0.5319) | first decrease at D=0.3883 q=0.415, min d=-2.84e-05, g1 sign change False
+s=0.021 rho=0.511 k=0.7205 sg=2.856 a=0.053 | qM=0.5158 max q=0.5199 at D=0.2966 (DM 0.4993) | first decrease at D=0.2966 q=0.52, min d=-4.30e-05, g1 sign change False
+s=0.066 rho=0.648 k=0.6905 sg=4.590 a=1.42 | qM=0.2052 max q=0.2074 at D=0.2918 (DM 0.3947) | first decrease at D=0.2918 q=0.207, min d=-3.01e-05, g1 sign change False
+s=0.067 rho=0.514 k=0.8787 sg=2.064 a=0.248 | qM=0.4996 max q=0.5008 at D=0.4451 (DM 0.5201) | first decrease at D=0.4451 q=0.501, min d=-3.40e-05, g1 sign change False
+s=0.036 rho=0.527 k=0.7753 sg=2.608 a=0.0524 | qM=0.5009 max q=0.5023 at D=0.3832 (DM 0.4917) | first decrease at D=0.3832 q=0.502, min d=-2.81e-05, g1 sign change False
+s=0.025 rho=0.545 k=0.4751 sg=4.388 a=0.266 | qM=0.4434 max q=0.4529 at D=0.2372 (DM 0.4687) | first decrease at D=0.2372 q=0.453, min d=-7.43e-05, g1 sign change False
+11

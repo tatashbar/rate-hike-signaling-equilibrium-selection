@@ -1,0 +1,8 @@
+{
+ "f": "0.7",
+ "psi": "1397531/33255408",
+ "objective": 0.20785883401936636,
+ "r_guess": 1e-05,
+ "Nh": 81,
+ "note": "psi_hat designed on the Nh=41 spline; Nh=81 refined spline is the ball centre"
+}

@@ -1,0 +1,5 @@
+q=0.4498  Pi slopes [0.108513,0.108538]  X slopes [0.547879,0.548126]
+certain part: C2_Pi <= 5.849e-06, C2_X <= 3.055e-05; interpolation terms h_s^2 C2/8: Pi 2.14e-10, X 1.12e-09
+uninformed C2=1.0e-02: ||delta||_w <= max(2.2477e-06, 0.25*1.9187e-05) = 4.7967e-06
+uninformed C2=1.0e-03: ||delta||_w <= max(1.9188e-06, 0.25*1.8858e-05) = 4.7144e-06
+uninformed C2=1.2e-04: ||delta||_w <= max(1.8866e-06, 0.25*1.8826e-05) = 4.7064e-06

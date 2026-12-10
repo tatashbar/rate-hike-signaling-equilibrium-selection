@@ -1,0 +1,14 @@
+{
+ "T": "0.0639",
+ "X": "2.0",
+ "x1lo": "0.54",
+ "below_x1lo_no_pool": true,
+ "tail_beyond_X": true,
+ "tail_bad": "None",
+ "boxes": 1067491,
+ "closed": 533746,
+ "complete": true,
+ "stuck": "None",
+ "secs": 390.3,
+ "certified": true
+}

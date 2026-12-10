@@ -1,0 +1,5 @@
+rho=0.688562 c_FI=1.350000 zR(1)=3.558543 z2=0.281014
+gain of z2 at belief z2 as r->0: -0.2187 ; closed form z2^2(a-B^2-a(1+C)^2)=-0.2187
+ r=0.5 of r(z2): gain -9.065e-02
+ r=0.9 of r(z2): gain -1.514e-02
+ r=0.999999 of r(z2): gain -1.439e-07

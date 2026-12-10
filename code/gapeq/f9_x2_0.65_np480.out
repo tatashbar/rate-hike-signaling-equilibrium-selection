@@ -1,0 +1,24 @@
+f9_x2 f=0.65: q=162391193/862512475 psi_hat=36905602/906709107 (window-centred, f9_psi) D_L=0.961183099179 ; r=3/250000, M=1/100 (scaled units)
+  BOUND2 (Pi_L): int|k|+c0 <= 0.9638861093, N2 <= 0.03617698, N3 <= 0.00238, N_c <= 0.9599377, inf int min(A_c,B_c) >= 0.16628115
+  BOUND1: eta = ||delta'|| <= 2.2184e-6 ; Pihat slopes in [0.0406719472512, 0.0407035939916] ; NL cap r < 0.00980146, G'>0 cap r < 0.0154175 ; C_W <= 6.927361298
+  ||Pihat''||_inf = 0.00020491847 (scaled; exact rational spline)
+  LOC: E0 global = 3.08556e-5 (=: eps0 at this psi_hat); dG = E0 + r = 4.28556e-5 ; through-zero delta_tz = 1.27912e-5
+[TZ' constants] delta_tz = 1.27912e-5: Dl in [0.9611324462, 0.9612337522]; lambda in [0.9638415907, 0.9639295112]; x in [0.9276831815, 0.9278590225]
+  B_lo = 1.1552661; g = 29.723148; g' = 28.723148; Phi_D <= 1.002818701; b <= 0.03897711; Lambda1 = sup lambda*' <= Phi_D/B_lo = 0.86804134
+  L_D = 0.171452 ; ell1 = 0.144415 ; T_tz = b + Phi_D + ell1/(x^2 (g'+1)) = 1.0474415
+[theta_B] through-zero priors: qN_c = 0.180734 + (1-q)[beta rho T_tz = 0.420865, rho|c|V12(a,b;1,0) = 0.0906587, rho V12(a,b;g~) = 0.0126071] -> 0.70486506
+  anchored priors: 64 cells (sliver + geometric); worst cell [0.000e+00, 1.000e-12] (delta = 1.2791e-05): qN_c + (1-q)[beta rho T_an = 0.3909, rho kappa |c| e1 = 0.241248, rho kappa TV1 eps_g = 0.00360811] -> 0.81649069
+      cell [0.000e+00, 1.000e-12] delta 1.2791e-05 : T_an 0.972866, theta_an 0.816491
+      cell [1.000e-12, 1.500e-12] delta 1.2791e-05 : T_an 0.972866, theta_an 0.816491
+      cell [4.379e-10, 6.568e-10] delta 1.2791e-05 : T_an 0.972866, theta_an 0.816491
+      cell [2.876e-07, 4.314e-07] delta 1.2791e-05 : T_an 0.972866, theta_an 0.816491
+      cell [1.889e-04, 2.834e-04] delta 1.2791e-05 : T_an 0.972866, theta_an 0.816485
+      cell [8.273e-02, 1.227e-01] delta 4.2856e-05 : T_an 0.978858, theta_an 0.786348
+  q N_c = 0.18073411 ; theta_B = sup_{P in B} ||D(P)||_X <= 0.81649069
+[contraction] r_min = eta/(1-theta_B) = 1.208876e-5 <= r = 1.2e-5 : False   (caps NL True, G' True)
+[invariance] Nc2 <= 0.50123442 ; sup ||S(P)''|| <= max(through-zero 0.00446796, anchored 0.00810803) vs M = 0.01 ; ||Pihat''|| = 0.000204918 <= M : True
+  largest anchored constant term (1-q) rho^2 kappa c^2 e1(1,0) = 0.00460184
+  smallest M with S(B_M) in K_M (same engine envelopes): M_min <= 0.00708847
+[X2] theta2 = q Nc2 + (1-q) beta rho^2 max(T_an, T_tz) <= 0.3048034
+[verdict] theta_B < 1: True ; contraction radius: False ; K_M invariance: True  ->  FAIL
+total 10.5s

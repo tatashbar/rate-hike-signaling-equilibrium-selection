@@ -1,0 +1,7 @@
+(1) pool - conv - a u ((z-y)^2-eps^2) = 0
+    conv loss = K z^2: 0
+(2) d^2/dz^2 of pooled gain = 0
+(3) argmax_z conventional gain = 0 (0 means y' - (C/u)x)
+    d^2/dz^2 conventional gain = -2*a*u  (= -2au)
+(A) L(r,z,z)-L(cz,z,z) factorization: -(C*z - r + u*z)*(-C*a*z - C*z - 2*D*z + a*r + a*u*z - 2*a*z + r + u*z)
+    (1+a)(c - cFI) - b = 0

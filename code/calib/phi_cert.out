@@ -1,0 +1,5 @@
+boxes 400000 stack 9 max certified ub 1.0000 10s
+boxes 600000 stack 9 max certified ub 1.0000 14s
+boxes 800000 stack 9 max certified ub 1.0000 18s
+boxes 1200000 stack 7 max certified ub 1.0000 26s
+sigma*kappa max 0.17 | boxes 1228429 | result: CERTIFIED Phi<1 everywhere | largest certified upper bound 0.99999 | 26s

@@ -1,0 +1,7 @@
+r=0.2736  D2 survivors [-0.3  0.3] deter [(np.float64(-0.29999999999999993), np.float64(-0.14705959772223842))]   iterD1 survivors [0.3] deter []
+r=0.3271  D2 survivors [-0.3  0.3] deter [(np.float64(-0.29999999999999993), np.float64(-0.08397980642356728))]   iterD1 survivors [0.3] deter []
+r=0.3805  D2 survivors [-0.3  0.3] deter [(np.float64(-0.29999999999999993), np.float64(-0.02061797808083554))]   iterD1 survivors [0.3] deter []
+r=0.4340  D2 survivors [-0.3  0.3] deter [(np.float64(-0.29999999999999993), np.float64(0.043012358610731216))]   iterD1 survivors [0.3] deter []
+r=0.4875  D2 survivors [-0.3  0.3] deter [(np.float64(-0.29999999999999993), np.float64(0.10689928396271331))]   iterD1 survivors [0.3] deter []
+r=0.5409  D2 survivors [-0.3  0.3] deter [(np.float64(-0.29999999999999993), np.float64(0.17103225782744041))]   iterD1 survivors [0.3] deter []
+r=0.5944  D2 survivors [-0.3  0.3] deter [(np.float64(-0.29999999999999993), np.float64(0.23540193266201453))]   iterD1 survivors [0.3] deter []

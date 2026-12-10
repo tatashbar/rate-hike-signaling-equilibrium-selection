@@ -1,0 +1,10 @@
+const    eps=1e-03  S=7.000346e-04  linear=7.000356e-04  ratio=1.00000
+const    eps=2e-03  S=1.400071e-03  linear=1.400071e-03  ratio=1.00000
+sin3e    eps=1e-03  S=-0.000000e+00  linear=7.926737e-21  ratio=-0.00000
+sin3e    eps=2e-03  S=-0.000000e+00  linear=1.585347e-20  ratio=-0.00000
+e^2-1/3  eps=1e-03  S=-3.392340e-05  linear=-3.392297e-05  ratio=1.00001
+e^2-1/3  eps=2e-03  S=-6.784936e-05  linear=-6.784594e-05  ratio=1.00005
+exp(e)   eps=1e-03  S=8.072440e-04  linear=8.044665e-04  ratio=1.00345
+exp(e)   eps=2e-03  S=1.620061e-03  linear=1.608933e-03  ratio=1.00692
+cos2e    eps=1e-03  S=3.686446e-04  linear=3.686446e-04  ratio=1.00000
+cos2e    eps=2e-03  S=7.372895e-04  linear=7.372892e-04  ratio=1.00000

@@ -1,0 +1,6 @@
+D=0.04 a=0.25: T(closed form)=5.196  T_exact-core=6.165
+D=0.18 a=2: T(closed form)=2.250  T_exact-core=2.692
+D=0.50 a=1: T(closed form)=12.325  T_exact-core=inf
+D=0.75 a=4: T(closed form)=1.802  T_exact-core=5.358
+D=0.30 a=0.5: T(closed form)=25.208  T_exact-core=inf
+D=0.90 a=10: T(closed form)=0.699  T_exact-core=1.534

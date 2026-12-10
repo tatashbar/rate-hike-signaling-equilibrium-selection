@@ -1,0 +1,20 @@
+F11 reduction pi/kappa: True
+F11 reduction x+nu: True
+F11 R-1=(1-u)/(D-1): True
+F11 Lemma C psi_u identity: True
+F11 D_M: [rho*s - rho + 1]
+F11 shift: True
+F11 Lemma U total weight: 1/2
+F11 Phi_lambda: True
+F11 Phi_D: True
+F17 a=1 Phi_lambda: D - D/(2*lambda - 1)**2 - 1
+F18 L(z)-L(lo) = 2a int (w+Cm-r): True
+F18 => (L-U)_z-(L-U)_lo = 2a int [C(m-w)+r(w)-r] dw  (U'=2a((1+C)w-r(w))); the paper writes the same quantity as L-U, the loss difference
+F20 a=1/2 limit at D->1-: -C - 1
+F20 a=1 limit at D->1-: -C - 1
+F20 a=4 limit at D->1-: -C - 1
+F19 K_B=20.17786 theta=0.378202 ratio 2.9e-3/4.9e-4=5.9184
+F13 R=(D-u)/(D-1)=(u-D)/(1-D): True
+largest eps eta,alpha,Z2=('0.01', '1.2', '20'): 0.0163 -> Lip needed on 64 nodes (h/2=1/63): 1.026, on 128 nodes (h/2=1/127): 2.068
+largest eps eta,alpha,Z2=('0.007', '1.124', '10'): 0.0238 -> Lip needed on 64 nodes (h/2=1/63): 1.500, on 128 nodes (h/2=1/127): 3.023
+largest eps eta,alpha,Z2=('0.01', '1.2', '10'): 0.0200 -> Lip needed on 64 nodes (h/2=1/63): 1.260, on 128 nodes (h/2=1/127): 2.540

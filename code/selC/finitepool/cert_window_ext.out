@@ -1,0 +1,112 @@
+C = [0.1273148148148148148148148148148148148148148148148134166, 0.1273148148148148148148148148148148148148148148148160893] 
+u+ = [0.9810475442154689148973875133234293515057409839464582092, 0.9810475442154689148973875133234293515057409839464608819] 
+threshold 2(1-u)/(2-u) = [0.03719988244189244930706552760945357071771088749656616034, 0.0371998824418924493070655276094535707177108874965715894]
+  0 < D < 1                                ok
+  C > 0                                    ok
+  b > 0                                    ok
+  u_+ solves the root equation (0 in enclosure) ok
+grid y=0.05 eps/y = [0.04130037555044503053840784928057685403141121126177086557, 0.04130037555044503053840784928057685403141121126177211843]
+   lo <= 0 < y                             ok
+   (1+xi) y < hi                           ok
+   eps < (1-theta)/(1+theta) y             ok
+   eps < D Lambda/(a u)                    ok
+   eps < Lambda/sqrt(a u)                  ok
+   eps < hi/(1+xi) - y                     ok
+   eps/y > 2(1-u)/(2-u)  (backfire)        ok
+   m_p [0.05088668948269496395461927392370675979394396175565560876, 0.05088668948269496395461927392370675979394396175565661105]  r_p [0.0555310066588017397668695147073841337527567665504732933, 0.05553100665880173976686951470738413375275676655047396149] 
+   inflation rise at z1 [0.00006491175054015967835298023456052061080850775430317202949, 0.00006491175054015967835298023456052061080850775430452929282]  rate rise [0.002401677790983948629137342834820387956045062979646457543, 0.002401677790983948629137342834820387956045062979647877449]
+   inflation rise > 0                      ok
+grid y=0.1 eps/y = [0.04130037555044503053840784928057685403141121126177086557, 0.04130037555044503053840784928057685403141121126177211843]
+   lo <= 0 < y                             ok
+   (1+xi) y < hi                           ok
+   eps < (1-theta)/(1+theta) y             ok
+   eps < D Lambda/(a u)                    ok
+   eps < Lambda/sqrt(a u)                  ok
+   eps < hi/(1+xi) - y                     ok
+   eps/y > 2(1-u)/(2-u)  (backfire)        ok
+   m_p [0.1017733789653899279092385478474135195878879235113112175, 0.1017733789653899279092385478474135195878879235113132221]  r_p [0.1110620133176034795337390294147682675055135331009465866, 0.111062013317603479533739029414768267505513533100947923] 
+   inflation rise at z1 [0.000129823501080319356705960469121041221617015508606344059, 0.0001298235010803193567059604691210412216170155086090585856]  rate rise [0.004803355581967897258274685669640775912090125959292915086, 0.004803355581967897258274685669640775912090125959295754898]
+   inflation rise > 0                      ok
+grid y=0.2 eps/y = [0.04130037555044503053840784928057685403141121126177086557, 0.04130037555044503053840784928057685403141121126177211843]
+   lo <= 0 < y                             ok
+   (1+xi) y < hi                           ok
+   eps < (1-theta)/(1+theta) y             ok
+   eps < D Lambda/(a u)                    ok
+   eps < Lambda/sqrt(a u)                  ok
+   eps < hi/(1+xi) - y                     ok
+   eps/y > 2(1-u)/(2-u)  (backfire)        ok
+   m_p [0.203546757930779855818477095694827039175775847022622435, 0.2035467579307798558184770956948270391757758470226264442]  r_p [0.2221240266352069590674780588295365350110270662018931732, 0.222124026635206959067478058829536535011027066201895846] 
+   inflation rise at z1 [0.000259647002160638713411920938242082443234031017212688118, 0.0002596470021606387134119209382420824432340310172181171713]  rate rise [0.009606711163935794516549371339281551824180251918585830172, 0.009606711163935794516549371339281551824180251918591509797]
+   inflation rise > 0                      ok
+instance eps/y = [0.03999999999999999999999999999999999999999999999999985968, 0.04000000000000000000000000000000000000000000000000011025]
+   lo <= 0 < y                             ok
+   (1+xi) y < hi                           ok
+   eps < (1-theta)/(1+theta) y             ok
+   eps < D Lambda/(a u)                    ok
+   eps < Lambda/sqrt(a u)                  ok
+   eps < hi/(1+xi) - y                     ok
+   eps/y > 2(1-u)/(2-u)  (backfire)        ok
+   m_p [0.203321965736853250683838562916140515664910082123296159, 0.2033219657368532506838385629161405156649100821232998341]  r_p [0.2220954072586653773952439863692870933603381378003586745, 0.2220954072586653773952439863692870933603381378003610132] 
+   inflation rise at z1 [0.0001713453765473012485398819590120971172653802990951016802, 0.0001713453765473012485398819590120971172653802991005307335]  rate rise [0.009289834324850901290501139366744213426791424438192544545, 0.009289834324850901290501139366744213426791424438197555979]
+   inflation rise > 0                      ok
+PASS (original hypotheses of Prop noselCall)
+
+=== (a) on-path IC ===
+  a u > 0 (leading coefficient of H; conv-vs-conv gap a u (z'-z)^2) ok
+  (u-D)^2 - a u (1-u) contains 0 (root eq.) ok
+  (D-u)^2 + a u^2 - a u contains 0  [L(cz',z',z)-Kz^2 = au(z'-z)^2] ok
+  (D-u)^2 + a(1-u)^2 - K contains 0  [conventional loss is K z^2] ok
+  u > 0 (w = u z increasing off the pool)  ok
+grid y=0.05
+   w_p = r_p - C m_p equals u y (contains 0) ok
+   H = a u (z-z1)(z-z2): constant-term identity ok
+   U continuous: H(z1), H(z2) contain 0    ok
+   w nondecreasing: u z1 < w_p < u z2      ok
+   direct IC spot check on 160800 pairs (min gain of staying 8.14e-05) ok
+grid y=0.1
+   w_p = r_p - C m_p equals u y (contains 0) ok
+   H = a u (z-z1)(z-z2): constant-term identity ok
+   U continuous: H(z1), H(z2) contain 0    ok
+   w nondecreasing: u z1 < w_p < u z2      ok
+   direct IC spot check on 160800 pairs (min gain of staying 3.12e-05) ok
+grid y=0.2
+   w_p = r_p - C m_p equals u y (contains 0) ok
+   H = a u (z-z1)(z-z2): constant-term identity ok
+   U continuous: H(z1), H(z2) contain 0    ok
+   w nondecreasing: u z1 < w_p < u z2      ok
+   direct IC spot check on 159996 pairs (min gain of staying 9.81e-05) ok
+instance
+   w_p = r_p - C m_p equals u y (contains 0) ok
+   H = a u (z-z1)(z-z2): constant-term identity ok
+   U continuous: H(z1), H(z2) contain 0    ok
+   w nondecreasing: u z1 < w_p < u z2      ok
+   direct IC spot check on 159996 pairs (min gain of staying 9.81e-05) ok
+
+=== (b) gap rates: R < hi and deterrence by the witness belief, with the actual U ===
+   grid y=0.05 lower gap (c z1, r_p): R_up < hi and witness deters on 160 rate boxes ok
+   grid y=0.05 lower gap (c z1, r_p): closed form (1+xi) r/c <= R_up (consistency) ok
+     max R_up = 0.083320 (margin hi - R_up = 0.9167); z_R in [0.040949, 0.048348]; min certified loss at the witness belief = 6.335e-08; max split depth 0; t=5s
+   grid y=0.05 upper gap (r_p, c z2): R_up < hi and witness deters on 160 rate boxes ok
+   grid y=0.05 upper gap (r_p, c z2): closed form (1+xi) r/c <= R_up (consistency) ok
+     max R_up = 0.085927 (margin hi - R_up = 0.9141); z_R in [0.040949, 0.048348]; min certified loss at the witness belief = 2.213e-05; max split depth 0; t=10s
+   grid y=0.1 lower gap (c z1, r_p): R_up < hi and witness deters on 160 rate boxes ok
+   grid y=0.1 lower gap (c z1, r_p): closed form (1+xi) r/c <= R_up (consistency) ok
+     max R_up = 0.165393 (margin hi - R_up = 0.8346); z_R in [0.081258, 0.096696]; min certified loss at the witness belief = 9.639e-07; max split depth 0; t=5s
+   grid y=0.1 upper gap (r_p, c z2): R_up < hi and witness deters on 160 rate boxes ok
+   grid y=0.1 upper gap (r_p, c z2): closed form (1+xi) r/c <= R_up (consistency) ok
+     max R_up = 0.171776 (margin hi - R_up = 0.8282); z_R in [0.084911, 0.096696]; min certified loss at the witness belief = 1.085e-04; max split depth 0; t=10s
+   grid y=0.2 lower gap (c z1, r_p): R_up < hi and witness deters on 160 rate boxes ok
+   grid y=0.2 lower gap (c z1, r_p): closed form (1+xi) r/c <= R_up (consistency) ok
+     max R_up = 0.328564 (margin hi - R_up = 0.6714); z_R in [0.163933, 0.192566]; min certified loss at the witness belief = 1.654e-06; max split depth 0; t=5s
+   grid y=0.2 upper gap (r_p, c z2): R_up < hi and witness deters on 160 rate boxes ok
+   grid y=0.2 upper gap (r_p, c z2): closed form (1+xi) r/c <= R_up (consistency) ok
+     max R_up = 0.341327 (margin hi - R_up = 0.6587); z_R in [0.171878, 0.193392]; min certified loss at the witness belief = 5.128e-04; max split depth 0; t=10s
+   instance lower gap (c z1, r_p): R_up < hi and witness deters on 160 rate boxes ok
+   instance lower gap (c z1, r_p): closed form (1+xi) r/c <= R_up (consistency) ok
+     max R_up = 0.328525 (margin hi - R_up = 0.6715); z_R in [0.164187, 0.192800]; min certified loss at the witness belief = 3.723e-07; max split depth 0; t=5s
+   instance upper gap (r_p, c z2): R_up < hi and witness deters on 160 rate boxes ok
+   instance upper gap (r_p, c z2): closed form (1+xi) r/c <= R_up (consistency) ok
+     max R_up = 0.340874 (margin hi - R_up = 0.6591); z_R in [0.172133, 0.193600]; min certified loss at the witness belief = 4.984e-04; max split depth 0; t=9s
+runtime 72s
+PASS
+exit 0

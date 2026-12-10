@@ -1,0 +1,5 @@
+max |Gv - r2_qcurve.G| on 2000 random points: 0.0
+draws 20000 q values 120000
+violations {'concave': 0, 'uniq_sDM': 0, 'uniq_all': 0, 'below_s': 0, 'qstar_lt_qlow': 0}
+examples of zeros with D<s (all have q>q_low): [(0.068, 0.717, 0.633, 0.232, 9.604, 2.097, np.float64(0.913), 0.275), (0.068, 0.717, 0.633, 0.232, 9.604, 2.097, np.float64(0.472), 0.275), (0.068, 0.717, 0.633, 0.232, 9.604, 2.097, np.float64(0.66), 0.275)]
+baseline grid: (rho,s,a,q) cases 312130 without exactly one zero in (s,D_M): 0

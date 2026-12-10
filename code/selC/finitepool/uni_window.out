@@ -1,0 +1,5 @@
+s_u (lower-jump backfire) = 0.050795; s_b (branch backfires at the pool) = 0.048877; r'(z2+) at s=0.0505: 0.82295 vs B=0.83565
+s_D1 (largest passing s, y=0.35, n=8001) in [0.051427, 0.051427]
+  s=0.049515: fine D1 (16001 types, 800 rates/gap) pass=True, IC 1.9e-14, D1 fails 0; branch r'(z2+)=0.83063, lower-jump backfire False
+  s=0.050152: fine D1 (16001 types, 800 rates/gap) pass=True, IC 1.9e-14, D1 fails 0; branch r'(z2+)=0.82565, lower-jump backfire False
+  s=0.050789: fine D1 (16001 types, 800 rates/gap) pass=True, IC 1.9e-14, D1 fails 0; branch r'(z2+)=0.82071, lower-jump backfire False

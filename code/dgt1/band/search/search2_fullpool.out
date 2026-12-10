@@ -1,0 +1,6 @@
+0 Counter() Counter()
+100 Counter({('2pool[none,hi,none]', 'D1-fail'): 7, ('2pool[none,lo,none]', 'D1-fail'): 3, ('2pool[riley,hi,none]', 'D1-fail'): 1}) Counter({'D1-fail': 11})
+200 Counter({('2pool[none,hi,none]', 'D1-fail'): 8, ('2pool[none,lo,none]', 'D1-fail'): 7, ('2pool[riley,hi,none]', 'D1-fail'): 1}) Counter({'D1-fail': 16})
+300 Counter({('2pool[none,hi,none]', 'D1-fail'): 14, ('2pool[none,lo,none]', 'D1-fail'): 8, ('2pool[riley,hi,none]', 'D1-fail'): 1}) Counter({'D1-fail': 23, 'IC-fail': 1})
+DONE Counter({('2pool[none,hi,none]', 'D1-fail'): 18, ('2pool[none,lo,none]', 'D1-fail'): 13, ('2pool[none,hi,none]', 'IC-fail'): 2, ('2pool[riley,hi,none]', 'D1-fail'): 1})
+survivors with a hike lowering P inside the band: 0

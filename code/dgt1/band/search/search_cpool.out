@@ -1,0 +1,74 @@
+0 Counter() Counter({'D1-fail': 1})
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: overflow encountered in exp
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: invalid value encountered in multiply
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:49: RuntimeWarning: invalid value encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:30: RuntimeWarning: overflow encountered in add
+  ok = (dm*sgn >= -1e-12) & (dr*sgn > -1e-12) & (np.abs(r[1:]) + np.abs(m[1:]) < 1e3)
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: overflow encountered in multiply
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/usr/local/lib/python3.13/dist-packages/numpy/lib/_function_base_impl.py:1540: RuntimeWarning: invalid value encountered in subtract
+  a = op(a[slice1], a[slice2])
+50 Counter({('pool[none,none]', 'survives'): 5, ('pool[riley,riley]', 'survives'): 3, ('Riley-top', 'survives'): 2, ('pool[none,riley]', 'survives'): 2}) Counter({'D1-fail': 32, 'survives': 12, 'IC-fail': 2})
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: overflow encountered in exp
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: overflow encountered in multiply
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: invalid value encountered in multiply
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:49: RuntimeWarning: overflow encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:49: RuntimeWarning: invalid value encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+100 Counter({('pool[riley,riley]', 'survives'): 8, ('Riley-top', 'survives'): 7, ('pool[none,none]', 'survives'): 5, ('pool[none,riley]', 'survives'): 4}) Counter({'D1-fail': 55, 'survives': 24, 'IC-fail': 3})
+150 Counter({('Riley-top', 'survives'): 13, ('pool[none,none]', 'survives'): 11, ('pool[riley,riley]', 'survives'): 9, ('pool[none,riley]', 'survives'): 4, ('pool[riley,none]', 'survives'): 2}) Counter({'D1-fail': 74, 'survives': 39, 'IC-fail': 4})
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: overflow encountered in exp
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: overflow encountered in multiply
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: invalid value encountered in multiply
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:49: RuntimeWarning: invalid value encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+/usr/local/lib/python3.13/dist-packages/numpy/lib/_function_base_impl.py:1540: RuntimeWarning: invalid value encountered in subtract
+  a = op(a[slice1], a[slice2])
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:30: RuntimeWarning: overflow encountered in add
+  ok = (dm*sgn >= -1e-12) & (dr*sgn > -1e-12) & (np.abs(r[1:]) + np.abs(m[1:]) < 1e3)
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:49: RuntimeWarning: overflow encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+200 Counter({('pool[riley,riley]', 'survives'): 17, ('Riley-top', 'survives'): 15, ('pool[none,none]', 'survives'): 12, ('pool[none,riley]', 'survives'): 4, ('pool[riley,none]', 'survives'): 4}) Counter({'D1-fail': 101, 'survives': 52, 'IC-fail': 5})
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: overflow encountered in exp
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: overflow encountered in multiply
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: invalid value encountered in multiply
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:49: RuntimeWarning: invalid value encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:49: RuntimeWarning: overflow encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+250 Counter({('pool[riley,riley]', 'survives'): 24, ('Riley-top', 'survives'): 17, ('pool[none,none]', 'survives'): 12, ('pool[none,riley]', 'survives'): 6, ('pool[riley,none]', 'survives'): 5}) Counter({'D1-fail': 121, 'survives': 64, 'IC-fail': 7})
+300 Counter({('pool[riley,riley]', 'survives'): 33, ('Riley-top', 'survives'): 19, ('pool[none,none]', 'survives'): 17, ('pool[none,riley]', 'survives'): 7, ('pool[riley,none]', 'survives'): 6}) Counter({'D1-fail': 143, 'survives': 82, 'IC-fail': 8})
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:30: RuntimeWarning: overflow encountered in add
+  ok = (dm*sgn >= -1e-12) & (dr*sgn > -1e-12) & (np.abs(r[1:]) + np.abs(m[1:]) < 1e3)
+350 Counter({('pool[riley,riley]', 'survives'): 40, ('Riley-top', 'survives'): 21, ('pool[none,none]', 'survives'): 19, ('pool[none,riley]', 'survives'): 7, ('pool[riley,none]', 'survives'): 6}) Counter({'D1-fail': 173, 'survives': 93, 'IC-fail': 13})
+400 Counter({('pool[riley,riley]', 'survives'): 48, ('Riley-top', 'survives'): 28, ('pool[none,none]', 'survives'): 22, ('pool[none,riley]', 'survives'): 8, ('pool[riley,none]', 'survives'): 6}) Counter({'D1-fail': 203, 'survives': 112, 'IC-fail': 16})
+450 Counter({('pool[riley,riley]', 'survives'): 50, ('Riley-top', 'survives'): 31, ('pool[none,none]', 'survives'): 23, ('pool[none,riley]', 'survives'): 8, ('pool[riley,none]', 'survives'): 6}) Counter({'D1-fail': 230, 'survives': 118, 'IC-fail': 18})
+500 Counter({('pool[riley,riley]', 'survives'): 53, ('Riley-top', 'survives'): 33, ('pool[none,none]', 'survives'): 25, ('pool[none,riley]', 'survives'): 8, ('pool[riley,none]', 'survives'): 6}) Counter({'D1-fail': 255, 'survives': 125, 'IC-fail': 20})
+550 Counter({('pool[riley,riley]', 'survives'): 58, ('Riley-top', 'survives'): 37, ('pool[none,none]', 'survives'): 27, ('pool[none,riley]', 'survives'): 8, ('pool[riley,none]', 'survives'): 6}) Counter({'D1-fail': 287, 'survives': 136, 'IC-fail': 22})
+600 Counter({('pool[riley,riley]', 'survives'): 61, ('Riley-top', 'survives'): 41, ('pool[none,none]', 'survives'): 27, ('pool[none,riley]', 'survives'): 9, ('pool[riley,none]', 'survives'): 8}) Counter({'D1-fail': 310, 'survives': 146, 'IC-fail': 27})
+650 Counter({('pool[riley,riley]', 'survives'): 64, ('Riley-top', 'survives'): 44, ('pool[none,none]', 'survives'): 29, ('pool[none,riley]', 'survives'): 9, ('pool[riley,none]', 'survives'): 9}) Counter({'D1-fail': 337, 'survives': 155, 'IC-fail': 31})
+700 Counter({('pool[riley,riley]', 'survives'): 69, ('Riley-top', 'survives'): 47, ('pool[none,none]', 'survives'): 29, ('pool[none,riley]', 'survives'): 10, ('pool[riley,none]', 'survives'): 9}) Counter({'D1-fail': 364, 'survives': 164, 'IC-fail': 31})
+750 Counter({('pool[riley,riley]', 'survives'): 71, ('Riley-top', 'survives'): 49, ('pool[none,none]', 'survives'): 31, ('pool[none,riley]', 'survives'): 11, ('pool[riley,none]', 'survives'): 9}) Counter({'D1-fail': 396, 'survives': 171, 'IC-fail': 33})
+800 Counter({('pool[riley,riley]', 'survives'): 79, ('Riley-top', 'survives'): 53, ('pool[none,none]', 'survives'): 32, ('pool[none,riley]', 'survives'): 13, ('pool[riley,none]', 'survives'): 9}) Counter({'D1-fail': 425, 'survives': 186, 'IC-fail': 35})
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:49: RuntimeWarning: overflow encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+850 Counter({('pool[riley,riley]', 'survives'): 82, ('Riley-top', 'survives'): 57, ('pool[none,none]', 'survives'): 33, ('pool[none,riley]', 'survives'): 15, ('pool[riley,none]', 'survives'): 12}) Counter({'D1-fail': 450, 'survives': 199, 'IC-fail': 36})
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:30: RuntimeWarning: overflow encountered in add
+  ok = (dm*sgn >= -1e-12) & (dr*sgn > -1e-12) & (np.abs(r[1:]) + np.abs(m[1:]) < 1e3)
+900 Counter({('pool[riley,riley]', 'survives'): 87, ('Riley-top', 'survives'): 61, ('pool[none,none]', 'survives'): 34, ('pool[none,riley]', 'survives'): 15, ('pool[riley,none]', 'survives'): 12}) Counter({'D1-fail': 484, 'survives': 209, 'IC-fail': 40})
+950 Counter({('pool[riley,riley]', 'survives'): 94, ('Riley-top', 'survives'): 63, ('pool[none,none]', 'survives'): 36, ('pool[none,riley]', 'survives'): 17, ('pool[riley,none]', 'survives'): 12}) Counter({'D1-fail': 512, 'survives': 222, 'IC-fail': 41})
+DONE Counter({('pool[riley,riley]', 'survives'): 105, ('pool[none,none]', 'D1-fail'): 82, ('pool[hi,none]', 'D1-fail'): 71, ('Riley-top', 'survives'): 65, ('pool[none,lo]', 'D1-fail'): 62, ('pool[lo,none]', 'D1-fail'): 55, ('pool[lo,hi]', 'D1-fail'): 47, ('pool[lo,lo]', 'D1-fail'): 39, ('pool[none,hi]', 'D1-fail'): 38, ('pool[hi,lo]', 'D1-fail'): 37, ('pool[none,none]', 'survives'): 37, ('pool[hi,hi]', 'D1-fail'): 31, ('pool[hi,riley]', 'D1-fail'): 24, ('pool[none,riley]', 'D1-fail'): 19, ('pool[lo,riley]', 'D1-fail'): 18, ('pool[none,riley]', 'survives'): 17, ('pool[riley,none]', 'survives'): 12, ('pool[riley,lo]', 'D1-fail'): 10, ('pool[hi,none]', 'IC-fail'): 9, ('pool[hi,lo]', 'IC-fail'): 6, ('pool[hi,hi]', 'IC-fail'): 6, ('pool[lo,none]', 'IC-fail'): 4, ('pool[riley,hi]', 'D1-fail'): 4, ('pool[lo,lo]', 'IC-fail'): 3, ('pool[none,hi]', 'IC-fail'): 3, ('pool[riley,none]', 'D1-fail'): 3, ('pool[hi,riley]', 'IC-fail'): 2, ('pool[none,lo]', 'IC-fail'): 2, ('Riley-top', 'IC-fail'): 2, ('pool[none,riley]', 'IC-fail'): 1, ('pool[riley,hi]', 'IC-fail'): 1, ('pool[riley,lo]', 'IC-fail'): 1, ('pool[riley,none]', 'IC-fail'): 1, ('pool[lo,riley]', 'IC-fail'): 1, ('pool[lo,hi]', 'IC-fail'): 1})
+survivors with a hike lowering P inside the band: 0

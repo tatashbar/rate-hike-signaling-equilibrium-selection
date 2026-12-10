@@ -1,0 +1,29 @@
+Phi is affine in D (d2Phi/dD2 = 0)                                     OK
+Phi_lambda = -D/(2lam-1)^2-(1-D)                                       OK
+d/dD Phi_lambda = 1-1/(2lam-1)^2                                       OK
+d/dlam Phi_lambda = 4D/(2lam-1)^3                                      OK
+Phi(lambda*(D),D) = 0                                                  OK
+n(u_+) = 0                                                             OK
+(u_+-D)/(1-D) = lambda*(D)                                             OK
+numerator of a u/((1+a)u-D)-(u-D)/(1-D) is -n(u) (up to sign)          OK
+lambda*(0), lambda*(1/2) = 1/2 sqrt(2)/2
+lambda*(1/2) = 1/sqrt2                                                 OK
+gamma0 = 1/2 + (1 + sqrt(2))**3*(-4 + (1 - sqrt(2))**2 + 3*sqrt(2))/2  Phi_D(lambda0) = sqrt(2)
+gamma0 = 2+sqrt2                                                       OK
+Phi_D(lambda0) = sqrt2                                                 OK
+k = 1 + (1 + sqrt(2))**3*(-4 + (1 - sqrt(2))**2 + 3*sqrt(2))
+k = 4+2sqrt2                                                           OK
+min of lambda*'(D) on grid D=0..0.99: 0.392310971395796
+calE closed form                                                       OK
+calE solves calE' = (k-1)calE/t - f                                    OK
+calE(2) = 0                                                            OK
+v0(t) = -2*t/(4*k - 12) + 4*t**(k - 1)/(2**k*k**2*t - 5*2**k*k*t + 6*2**k*t) + 2/(2*k - 4)
+v0(0+) = 1/(k-2)                                                       OK
+v0' = (2^{2-k} t^{k-3} - 1/2)/(k-3)                                    OK
+int_0^2 v0 = 1/(k-1)                                                   OK
+  int_0^2 v0 = 0.17157287525380990240  1/(k-1) = 0.17157287525380990240
+v0'(2) = 0                                                             OK
+E = Delta v  =>  E' = (gamma - Delta') v - f                           OK
+N = Delta^2 v  =>  N' = -Delta f + (gamma/Delta) N                     OK
+canonical v0 solves (t/2) v0' = (gamma0 - 1) v0 - f                    OK
+int_0^U (y/U)^q dy = U/(q+1)                                           OK

@@ -1,0 +1,1 @@
+{'a': 344750, 'b': 342812, 'a_viol': np.int64(0), 'b_viol': np.int64(0), 'neither': 233946, 'neither_down': np.int64(223686), 'only_e_fail_a': 23816, 'only_e_fail_a_down': np.int64(19904)}

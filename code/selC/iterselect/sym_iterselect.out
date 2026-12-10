@@ -1,0 +1,26 @@
+netrate L=F_z(r-Cm,m)                              0
+eq:affine                                          0
+window left                                        0
+window right                                       0
+net rate at m-                                     0
+I3 step                                            0
+loss at m- minus U(b)                              0
+I2 identity: L(wR+Cb,b-e,b)=F_b(wR+Ce,b-e)         0
+I2 identity                                        0
+I2 factor                                          0
+I2 bound                                           0
+argmin F_b(.,m)                                    0
+min F_b(.,m)                                       0
+min F_b(.,b)=a(1-D)^2b^2/(1+a), at u0 b            0
+b - D mL - (1-D) b = D(b-mL)                       0
+jump roots sum                                     0
+pool top wR=wp                                     0
+P_R at wp=D(mL+b)/2                                0
+P+aQ                                               0
+top pool case B                                    0
+u0 - D                                             0
+J3                                                 0
+reflection                                         0
+F_hi(w_h)-F_hi(u0 hi)                              0
+factor of F_b(wp,mL)-F_b(wp,b): -(B - C)*(b - m_L)*(B*b + B*m_L - C*b - C*m_L - 2*w_p)
+all residuals zero: True

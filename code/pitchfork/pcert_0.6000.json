@@ -1,0 +1,52 @@
+{
+ "f": 0.6,
+ "rho": 0.5,
+ "grid": "32/40",
+ "frozen_at": "centre",
+ "float_res": 8.881784197001252e-16,
+ "full_krawczyk": [
+  [
+   1e-10,
+   false,
+   1.2105844701540234
+  ],
+  [
+   1e-09,
+   false,
+   4.623213765154077
+  ]
+ ],
+ "odd_kraw_normB": 0.0016329725913465988,
+ "r": 6e-12,
+ "odd_krawczyk_ok": true,
+ "kraw_lhs_max": 3.227035611470256e-12,
+ "centre_odd_dev": 5e-324,
+ "counts_not_canonical": [],
+ "kinds": "llllllllllltttttttttthhhhhhhhhhh",
+ "sym_kinds": true,
+ "sym_nodes": true,
+ "sym_Wbar": true,
+ "sym_counts": true,
+ "n_frozen_counts": 10,
+ "impl_equiv_test_max": 2.220446049250313e-16,
+ "max_width_DT": 0.0003289580909476293,
+ "odd_float": 0.6040680179404636,
+ "odd_bound": 0.6047528684363209,
+ "odd_k": 1024,
+ "even_float": [
+  1.0127955451714805,
+  0.0
+ ],
+ "even_eig_certified": true,
+ "even_eig_lower": 1.0124349838639488,
+ "even_detail": {
+  "la": 1.0124349838639488,
+  "lb": 1.5124349838758655,
+  "sign_a": -1,
+  "sign_b": 1,
+  "cw_a": 0.9999999976355568,
+  "cw_b": 0.000643942470994648,
+  "ok": true
+ },
+ "secs": 63.91508603096008
+}

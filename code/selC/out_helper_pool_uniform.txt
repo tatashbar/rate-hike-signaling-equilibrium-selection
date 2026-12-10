@@ -1,0 +1,10 @@
+## pool_uniform 0.5 0.3 1 0.25 0.35
+rp 0.280814 rb 0.355327  cp*z1 0.242539 cp*z2 0.339555 FI(z2) 0.315000
+upper r' min 0.7475 (C=0.300); r(hi) 0.9702 vs FI 0.9000
+on-path IC viol 2.78e-17
+D1 survives: True D2 survives: True | killing D1 rates: []
+## pool_uniform 0.5 0.1 1 0.295 0.305
+rp 0.269846 rb 0.274525  cp*z1 0.265500 cp*z2 0.274500 FI(z2) 0.244000
+upper r' min 0.8995 (C=0.100); r(hi) 0.9000 vs FI 0.8000
+on-path IC viol 2.78e-17
+D1 survives: True D2 survives: True | killing D1 rates: []

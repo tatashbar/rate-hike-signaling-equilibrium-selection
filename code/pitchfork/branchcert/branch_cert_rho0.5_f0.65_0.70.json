@@ -1,0 +1,85 @@
+{
+ "chains": {
+  "s1": {
+   "boxes": 304,
+   "f": [
+    0.65,
+    0.6625
+   ]
+  },
+  "s2": {
+   "boxes": 278,
+   "f": [
+    0.6625,
+    0.675
+   ]
+  },
+  "s3": {
+   "boxes": 256,
+   "f": [
+    0.675,
+    0.6875
+   ]
+  },
+  "s4": {
+   "boxes": 239,
+   "f": [
+    0.6875,
+    0.7
+   ]
+  }
+ },
+ "n_boxes": 1077,
+ "r_max": 2.8683047718253285e-05,
+ "r_min": 9.320688987452947e-06,
+ "Z_max": 0.38205601814311174,
+ "contiguous_q": true,
+ "f_cover": [
+  0.65,
+  0.7
+ ],
+ "q_ends_match_model": [
+  true,
+  true
+ ],
+ "misses_FixR": true,
+ "min_asym_over_r": 9453.566212012785,
+ "cross_chain_glue": [
+  {
+   "at_f": 0.6625,
+   "Kend_in_next": true,
+   "Kstart_in_prev": null
+  },
+  {
+   "at_f": 0.675,
+   "Kend_in_next": true,
+   "Kstart_in_prev": null
+  },
+  {
+   "at_f": 0.6875,
+   "Kend_in_next": true,
+   "Kstart_in_prev": null
+  }
+ ],
+ "certified_point_in_start": {
+  "f": 0.65,
+  "member": [
+   "x_a"
+  ],
+  "inside": true,
+  "Pi0_member": 0.10866371244929152
+ },
+ "certified_point_in_end": {
+  "f": 0.7,
+  "member": [
+   "Rx_a"
+  ],
+  "inside": true,
+  "Pi0_member": -0.13626558730037897
+ },
+ "Pi0_range": [
+  0.10866371244929152,
+  0.13625104671766447
+ ],
+ "all_ok": true
+}

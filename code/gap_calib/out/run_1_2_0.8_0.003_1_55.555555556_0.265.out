@@ -1,0 +1,11 @@
+LR check: max |E[e|z]-s z| = 0.0008333333333337967
+linear zero D=0.7553 D_M=0.4667 psi=0.0048 chi=0.3324
+it 0 err 4.59e-05 kinds {'anchored-lo': 69, 'through-zero': 23, 'anchored-hi': 69}
+it 5 err 4.22e-07 kinds {'anchored-lo': 69, 'through-zero': 23, 'anchored-hi': 69}
+it 10 err 4.66e-08 kinds {'anchored-lo': 69, 'through-zero': 23, 'anchored-hi': 69}
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+it 15 err 1.83e-08 kinds {'anchored-lo': 69, 'through-zero': 23, 'anchored-hi': 69}
+it 19 err 9.04e-09 kinds {'anchored-lo': 69, 'through-zero': 23, 'anchored-hi': 69}
+{'params': {'n1': 1, 'n2': 2, 's': 0.3333333333333333, 'rho': 0.8, 'kappa': 0.003, 'sigma': 1.0, 'a': 55.555555556, 'q': 0.265}, 'err': np.float64(9.035537429369356e-09), 'iters': 19, 'linear_zero_D': np.float64(0.7552541636248479), 'DM': 0.46666666666666656, 'Gp_min': np.float64(0.0674462981755456), 'Dl_min': np.float64(0.6497874480065807), 'Dl_max': np.float64(0.7573296355882064), 'backfire_mass_max': np.float64(0.0), 'slope_Pi_center': 0.00479476423243986, 'psi_linear': np.float64(0.004794554889676302), 'max_dev_from_linear_fit': 1.8048215560950709e-09}
+kinds by p: {'anchored-lo': 69, 'through-zero': 23, 'anchored-hi': 69} | anchored priors: [np.float64(-4.0), np.float64(-3.95), np.float64(-3.9), np.float64(-3.85), np.float64(-3.8), np.float64(-3.75)] ...

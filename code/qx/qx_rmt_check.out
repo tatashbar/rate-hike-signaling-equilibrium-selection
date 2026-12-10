@@ -1,0 +1,4 @@
+D = 1149339/1250000, d0max = 0.483584: qm_b2 RmT = 8.8373076010544337e-06, rmt_only = 8.8373076010544337e-06, identical: True
+D = 117/125, d0max = 1.125000: qm_b2 RmT = 0.00017607885933820918, rmt_only = 0.00017607885933820918, identical: True
+D = 47/50, d0max = 1.333333: qm_b2 RmT = 0.00028832933590915014, rmt_only = 0.00028832933590915014, identical: True
+[verdict] rmt_only == qm_b2 RmT bitwise: True

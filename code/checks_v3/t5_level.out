@@ -1,0 +1,21 @@
+== q0 against qM (s = 1/2, beta = 0.99, kappa = 0.1, sigma = 1) ==
+rho=0.50 a=   1  q0=0.540425  qM=0.429421  det(I-L) at (qM, DM) = +0.062817
+rho=0.50 a=   4  q0=0.399651  qM=0.403607  det(I-L) at (qM, DM) = -0.001073
+rho=0.50 a=  10  q0=0.291338  qM=0.396256  det(I-L) at (qM, DM) = -0.019267
+rho=0.70 a=   1  q0=none  qM=0.168731  det(I-L) at (qM, DM) = +0.178352
+rho=0.70 a=   4  q0=0.270579  qM=0.135997  det(I-L) at (qM, DM) = +0.060609
+rho=0.70 a=  10  q0=0.222955  qM=0.126036  det(I-L) at (qM, DM) = +0.024779
+== from the primitive equations ==
+[inside (d)] rho=0.50 a=10: q0=0.291338 qM=0.396256 D(q0)=0.668514 DM=0.7500  G=-1.0e-17  pibar=0.03292  pi0=0.02963 x0=0.002963
+   priors 9; largest shift/M 0.950; fixed-point defect 6.38e-16; best gain from mimicking 0.00e+00; best gain off path under any point belief 0.00e+00
+[inside (d)] rho=0.50 a=10: q0=0.291338 qM=0.396256 D(q0)=0.668514 DM=0.7500  G=-1.0e-17  pibar=0.03292  pi0=-0.01646 x0=-0.001646
+   priors 9; largest shift/M 0.754; fixed-point defect 4.44e-16; best gain from mimicking 0.00e+00; best gain off path under any point belief 0.00e+00
+[edge] rho=0.50 a=10: q0=0.291338 qM=0.396256 D(q0)=0.668514 DM=0.7500  G=-1.0e-17  pibar=0.03292  pi0=0.03292 x0=0.003292
+   priors 9; largest shift/M 0.999; fixed-point defect 6.94e-16; best gain from mimicking 0.00e+00; best gain off path under any point belief 0.00e+00
+[outside: pi0 > pibar] rho=0.50 a=10: q0=0.291338 qM=0.396256 D(q0)=0.668514 DM=0.7500  G=-1.0e-17  pibar=0.03292  pi0=0.04280 x0=0.004280
+   priors 9; largest shift/M 1.147; fixed-point defect 9.99e-16; best gain from mimicking 0.00e+00; best gain off path under any point belief 0.00e+00
+[inside (d)] rho=0.50 a=4: q0=0.399651 qM=0.403607 D(q0)=0.746614 DM=0.7500  G=-1.7e-17  pibar=0.00137  pi0=0.00123 x0=0.000123
+   priors 9; largest shift/M 0.996; fixed-point defect 1.11e-16; best gain from mimicking 0.00e+00; best gain off path under any point belief 0.00e+00
+== control: affine with level at q != q0 ==
+q = q0 -0.02: level map sends (pi0, x0) = (0.01000, 0.001000) to (0.00996, 0.000626)
+q = q0 +0.02: level map sends (pi0, x0) = (0.01000, 0.001000) to (0.01004, 0.001372)

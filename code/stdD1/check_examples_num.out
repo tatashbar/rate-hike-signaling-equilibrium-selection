@@ -1,0 +1,27 @@
+X2 (gap filled by a mixing type): B=0.5, a=1.0, I=[-1.0,1.0]
+   min over types of (best on-path deviation - own loss) = 0.000e+00  (should be >= -1e-10)
+   max gain beyond the top with belief hi = -5.950e-06, below the bottom with belief lo = -4.261e-10  (should be <= 1e-10)
+   belief range on path: [-1.0000, 1.0000]
+   c_- = 0.146447, c_+ = 0.853553, r_a = 0.043934, r_b = 0.406066, r(hi) = 0.856516 vs FI(hi) = 0.750000
+   inside (-z_b,z_b) inflation = (B-c_-) z = 0.3536 z: a hike backfires
+X2 (gap filled by a mixing type): B=0.9, a=0.3, I=[-0.7,1.3]
+   min over types of (best on-path deviation - own loss) = 0.000e+00  (should be >= -1e-10)
+   max gain beyond the top with belief hi = -2.088e-06, below the bottom with belief lo = -1.041e-10  (should be <= 1e-10)
+   belief range on path: [-0.7000, 1.3000]
+   c_- = 0.636549, c_+ = 0.978835, r_a = 0.127310, r_b = 0.241921, r(hi) = 1.272529 vs FI(hi) = 1.200000
+   inside (-z_b,z_b) inflation = (B-c_-) z = 0.2635 z: a hike backfires
+X2 (gap filled by a mixing type): B=0.2, a=4.0, I=[-1.0,2.0]
+   min over types of (best on-path deviation - own loss) = -1.041e-17  (should be >= -1e-10)
+   max gain beyond the top with belief hi = -5.573e-05, below the bottom with belief lo = -3.081e-10  (should be <= 1e-10)
+   belief range on path: [-1.0000, 2.0000]
+   c_- = 0.009187, c_+ = 0.870813, r_a = 0.000735, r_b = 0.133665, r(hi) = 1.741626 vs FI(hi) = 1.680000
+   inside (-z_b,z_b) inflation = (B-c_-) z = 0.1908 z: a hike backfires
+X1 (beliefs unrestricted after single-type rates): B=0.5, a=1.0, I=[-1.0,1.0]
+   min over types of (best on-path deviation - own loss) = 0.000e+00  (should be >= -1e-10)
+   max gain beyond the top with belief hi = -1.921e-06, below the bottom with belief lo = -4.142e-10  (should be <= 1e-10)
+   belief range on path: [-1.0000, 1.0000]
+X1 (beliefs unrestricted after single-type rates): B=0.9, a=0.3, I=[-0.7,1.3]
+   min over types of (best on-path deviation - own loss) = 0.000e+00  (should be >= -1e-10)
+   max gain beyond the top with belief hi = -6.609e-07, below the bottom with belief lo = -1.015e-10  (should be <= 1e-10)
+   belief range on path: [-0.7000, 1.3000]
+ALL NUMERICAL CHECKS PASSED

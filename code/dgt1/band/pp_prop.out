@@ -1,0 +1,2 @@
+# command: python -I pp_prop.py gs_run1.json gs_run2.json
+{'profiles with a pool-pool boundary': 24369, 'certified to fail D1': 16570, 'certified but passed the coarse D1 scan': 339, 'passed coarse D1': 1074}

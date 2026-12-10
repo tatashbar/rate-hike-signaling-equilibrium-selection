@@ -1,0 +1,42 @@
+1. Lemma backPBE: two-part condition vs a <= B(3+B)^2/4
+   disagreements in 200000 draws: 0
+   at a=B(3+B)^2/4, (1+B)^2-(1+a)(1-u_-) simplifies to -B*(B + 3)**2/8 - B*(B + 3)*sqrt(-16*B + (B + 3)**2 + 16)/8 + B + (B + 1)**2 - 1
+   B=1/2 threshold 49/32
+   first alternative a<=4B/(3-B) below second: min over B of B(3+B)^2/4-4B/(3-B) on grid = 0.0009177223240246749
+2c. existence bound abar for the profile from r(lo)=B lo (fine edge grid)
+   B=0.5 C=0.0 I=[0.2,1] abar=0.02703 a=0.02703: increasing True, backfires True, maxU=1.511e-02 <= B^2(hi-lo)^2/4=4.000e-02; IC +0.0e+00; off-path margin +9.76e-02
+   B=0.5 C=0.0 I=[0.2,1] abar=0.02703 a=0.01351: increasing True, backfires True, maxU=7.295e-03 <= B^2(hi-lo)^2/4=4.000e-02; IC +0.0e+00; off-path margin +1.15e-01
+   B=0.5 C=0.0 I=[1.0,2] abar=0.01136 a=0.01136: increasing True, backfires True, maxU=2.107e-02 <= B^2(hi-lo)^2/4=6.250e-02; IC +0.0e+00; off-path margin +1.63e-01
+   B=0.5 C=0.0 I=[1.0,2] abar=0.01136 a=0.00568: increasing True, backfires True, maxU=1.037e-02 <= B^2(hi-lo)^2/4=6.250e-02; IC +0.0e+00; off-path margin +1.87e-01
+   B=0.8 C=0.0 I=[0.1,1] abar=0.07232 a=0.07232: increasing True, backfires True, maxU=2.286e-02 <= B^2(hi-lo)^2/4=1.296e-01; IC +0.0e+00; off-path margin +3.40e-01
+   B=0.8 C=0.0 I=[0.1,1] abar=0.07232 a=0.03616: increasing True, backfires True, maxU=1.011e-02 <= B^2(hi-lo)^2/4=1.296e-01; IC +0.0e+00; off-path margin +3.96e-01
+   B=0.9 C=0.3 I=[0.1,1] abar=0.06662 a=0.06662: increasing True, backfires True, maxU=3.454e-02 <= B^2(hi-lo)^2/4=1.640e-01; IC +0.0e+00; off-path margin +4.37e-01
+   B=0.9 C=0.3 I=[0.1,1] abar=0.06662 a=0.03331: increasing True, backfires True, maxU=1.612e-02 <= B^2(hi-lo)^2/4=1.640e-01; IC +0.0e+00; off-path margin +5.04e-01
+   B=0.7 C=0.2 I=[0.5,2] abar=0.03441 a=0.03441: increasing True, backfires True, maxU=7.656e-02 <= B^2(hi-lo)^2/4=2.756e-01; IC +0.0e+00; off-path margin +7.22e-01
+   B=0.7 C=0.2 I=[0.5,2] abar=0.03441 a=0.01721: increasing True, backfires True, maxU=3.693e-02 <= B^2(hi-lo)^2/4=2.756e-01; IC +0.0e+00; off-path margin +8.33e-01
+2c/2d. Theorem R(iv) example B=1/2,C=0,a=0.2,I=[0.2,1] with fine edge grid
+   102 backfiring increasing profiles, 16 PBE, best margin +0.0000
+   profile from r(lo)=B lo: margin (np.float64(0.0), np.float64(0.009318995892175802))
+2d. B=0.9,C=0.3,a=0.3,I=[0.1,1], r(lo)=-0.0628: r(hi)=0.555486, (IC, off-path margin)= (np.float64(0.0), np.float64(-0.0004717684888212448))
+2a. second family (at or above the gap line) at B=1/2,C=0,a=4,I=[1,2]: start r(lo)=(1+C)lo+t
+   t=0 increasing True backfires False margin -0.050
+   t=0.1 increasing True backfires False margin -0.200
+   t=0.5 increasing True backfires False margin -1.800
+   t=1 increasing True backfires True margin -6.050
+   t=2 increasing True backfires True margin -22.050
+3. q_M vs q* at s=1/2 (baseline beta=0.99,kappa=0.1,sigma=1); 40 digits
+   rho=0.3 a=1: q_M=+inf q*=1.3069344
+   rho=0.85 a=0.00001: q_M=0.1495031 q*=0.1493557
+   rho=0.82 a=0.00001: q_M=0.17946246 q*=0.17955891
+   rho=0.85 a=0.01: q_M=0.13749432 q*=0.1493557
+   rho=0.5 a=1: q_M=0.42942082 q*=0.63322884
+   criterion vs closed forms, 3000 draws: 0 disagreements (2073 finite)
+4. expectation-trap example with U[-1,1] shocks: a=1,s=1/2,rho=0.8, D=1.1579,u_+=0.9585,psi=0.166,B=1.363,C=0.205
+   reachable priors |p|<4.0
+   p=0.00: shifted interval [-2.00,2.00], off-path margin +25.894
+   p=0.05: shifted interval [-1.58,2.42], off-path margin +24.961
+   p=0.20: shifted interval [-0.33,3.67], off-path margin +22.161
+   p=1.00: shifted interval [6.33,10.33], off-path margin +7.230
+   p=2.00: shifted interval [14.65,18.65], off-path margin -6.468
+   p=3.00: shifted interval [22.98,26.98], off-path margin -19.676
+   p=3.90: shifted interval [30.47,34.47], off-path margin -34.073

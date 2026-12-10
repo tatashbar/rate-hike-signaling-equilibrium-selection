@@ -1,0 +1,18 @@
+====================================================================================================
+f = 0.4:  theta_L <= 0.59649022, K_L <= 2.478255, eps0 <= 1.2808e-6, eta <= 4.0719e-7 ; certified L_anch <= 5425.0 on B_rb(Pi_L), rb = 2e-05
+  NK passes iff L < L_max = 63652.02 ; transfer iff L < 315045.1
+  (a) ||(I - D(Pihat))^{-1}||_X <= Khat = K_L / (1 - K_L L eps0) = 2.521677   [Certified given (TZ), S1-S5]
+  (b) NK1 at L = L_anch: Y = 1.009121e-6, Z1 = 0.01721976, Z2 = 13444.53 ; p(r) < 0 for r in (r-, r+) = (1.041645e-6, 7.205724e-5)
+      NK2 (A = (I - D(Pihat))^{-1}): (r-, r+) = (1.041645e-6, 7.205724e-5)
+      admissible r: r- < r < min(r+, rb - eps0, caps) = min(7.205724e-5, 1.87192e-5, 0.0130509) = 1.87192e-05  ->  OK
+      => unique fixed point Pi* of S in B_r(Pihat) for every such r; ||Pi* - Pihat||_X <= r- = 1.041645e-6 = 2.062457e-5 psi_s ; ||Pi* - Pi_L||_X <= 2.322445e-6
+      NL on the ball: 0 < Pi' < psi_s and G' > 0 hold on B_rhi(Pihat) (caps 0.0130509)
+      (C) S is a contraction on B_r(Pihat) for r in (1.041645e-6, 7.205724e-5) with factor theta_L + L(eps0 + r) < 1
+  hypothesis (TZ) needed: the through-zero/switch-layer part L_tz of the Lipschitz constant on B_rb(Pi_L) satisfies L_tz < 63652.02 (numerical estimate of the whole L: about 11, b3_num)
+====================================================================================================
+f = 0.95:  theta_L <= 0.70431818, K_L <= 3.382014, eps0 <= 1.0883e-4, eta <= 1.4656e-5 ; certified L_anch <= 885236.0 on B_rb(Pi_L), rb = 0.00016
+  NK passes iff L < L_max = 767.6502 ; transfer iff L < 2716.915
+  transfer bound FAILS at L = L_anch (K_L L eps0 >= 1)
+  (b) NK1 radii polynomial has no positive root interval at L = L_anch: TEST FAILS (needs L < 767.6502, i.e. a factor 1153.176 smaller)
+  hypothesis (TZ) needed: the through-zero/switch-layer part L_tz of the Lipschitz constant on B_rb(Pi_L) satisfies L_tz < 767.6502 (numerical estimate of the whole L: about 7, b3_num)
+====================================================================================================

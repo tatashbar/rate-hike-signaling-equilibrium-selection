@@ -1,0 +1,23 @@
+b1_selftest f=0.95
+  [ok] 1 exact spline = float spline max diff 1.4e-17
+  [ok] 2 W0 contains quadrature (60 points, 30 edge) max |mid-ref| 1.3e-17, max width 6.3e-15, |h| <= 1.1e-04
+  [ok] 3 A h, A h' at p=0.00 (float GL reference, rel. tol 1e-12) A h: ref-mid 2.2e-21, width 2.2e-19;  A h': ref-mid -5.4e-20, width 1.3e-18
+  [ok] 3 A h, A h' at p=0.37 (float GL reference, rel. tol 1e-12) A h: ref-mid -6.8e-21, width 3.3e-19;  A h': ref-mid -1.1e-19, width 1.8e-18
+  [ok] 3 A h, A h' at p=1.55 (float GL reference, rel. tol 1e-12) A h: ref-mid 1.6e-19, width 5.0e-18;  A h': ref-mid 6.8e-19, width 1.6e-17
+  [ok] 3 A^2 h at p=0.37 (nested float quadrature, A h inner exact) 1.002729e-05 vs [1.002729e-05,1.002729e-05]
+  [ok] 3 A^2 h at p=1.55 (nested float quadrature, A h inner exact) 4.170753e-05 vs [4.170753e-05,4.170753e-05]
+  [ok] 4 D box (Lemma 2(c)) contains FD values max width 1.5e-05
+  [ok] 4 A_p box (centred) contains FD values max width 1.2e-05
+  [ok] 4 D_p box contains FD values (tol 1e-6) max |D_p| 8.3e-04
+  [ok] 4 D_m box contains FD values (tol 1e-6) max |D_m| 4.2e-03
+  [ok] 5 tz band contains float path at p=0.00 band width <= 5.5e-05
+  [ok] 5 Lemma P anchored contains float path at p=0.28 max excess -3.7e-09 (float path error ~1e-7); width in bulk |m|<1: 3.9e-06
+  [ok] 5 Lemma P anchored contains float path at p=0.72 max excess -1.6e-08 (float path error ~1e-7); width in bulk |m|<1: 9.9e-05
+  [ok] 5 Lemma P anchored contains float path at p=1.00 max excess -1.3e-08 (float path error ~1e-7); width in bulk |m|<1: 3.4e-04
+  [ok] 5 Lemma P anchored contains float path at p=1.60 max excess -4.2e-07 (float path error ~1e-7); width in bulk |m|<1: 9.3e-04
+  [ok] 6 Pi_u' cell [1.0000,1.0400] an contains float FD FD [0.024075244 0.024071586 0.024067745] in [2.40583200e-02, 2.40814996e-02]
+  [ok] 6 Pi_u' cell [1.5600,1.6000] an contains float FD FD [0.023871116 0.023861518 0.023851747] in [2.38256728e-02, 2.38916646e-02]
+  [ok] 6 Pi_u' cell [0.0400,0.0487] tz contains float FD FD [0.024122185 0.024122186] in [2.41176294e-02, 2.41252602e-02]
+  [ok] 6 Pi_u' cell [0.0487,0.0800] an contains float FD FD [0.024122182 0.024122178] in [2.41220594e-02, 2.41223032e-02]
+
+0 failure(s)

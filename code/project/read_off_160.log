@@ -1,0 +1,14 @@
+float residual |F(x)|_inf = 1.11e-16
+Np=64 K=160 r=1.0e-10: Krawczyk PASS  max(lhs/r)=7.650e-01  ||I-AJ||_inf=4.918e-01  residual 1.1e-16  (109s)
+{
+ "z_min": 0.6565238373903856,
+ "PC_dev": 2.261625603461326e-08,
+ "slope_lo": 0.10852601030836205,
+ "slope_hi": 0.10853861413519919,
+ "psis": 0.202020202020202,
+ "S_over_psi": 0.5372661399692368,
+ "L_over_psi": 0.5372037510263915,
+ "Ups_over_psi": 0.00012960565547808013,
+ "D3iii_margin": 0.0647996243139679
+}
+Np=64 K=160 r=3.3e-11: Krawczyk FAIL  max(lhs/r)=1.008e+00  ||I-AJ||_inf=1.575e-01  residual 1.1e-16  (119s)

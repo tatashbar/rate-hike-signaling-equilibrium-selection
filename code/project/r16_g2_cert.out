@@ -1,0 +1,24 @@
+s=0.5  rho=0.5  a=1     q_M in [0.429421,0.429421]  dG/dD(q_M,D_M) in [1.564890e-01,1.564890e-01]  certified>0: True
+s=0.5  rho=0.5  a=10    q_M in [0.396256,0.396256]  dG/dD(q_M,D_M) in [1.557119e-01,1.557119e-01]  certified>0: True
+s=0.8  rho=0.5  a=1     q_M in [0.127044,0.127044]  dG/dD(q_M,D_M) in [1.191349e-01,1.191349e-01]  certified>0: True
+s=0.8  rho=0.5  a=10    q_M in [0.119479,0.119479]  dG/dD(q_M,D_M) in [1.184173e-01,1.184173e-01]  certified>0: True
+s=0.5  rho=0.8  a=1     q_M in [0.092181,0.092181]  dG/dD(q_M,D_M) in [8.407502e-02,8.407502e-02]  certified>0: True
+s=0.5  rho=0.8  a=10    q_M in [0.056133,0.056133]  dG/dD(q_M,D_M) in [5.443737e-02,5.443737e-02]  certified>0: True
+s=0.8  rho=0.8  a=1     q_M in [0.018968,0.018968]  dG/dD(q_M,D_M) in [4.432883e-02,4.432883e-02]  certified>0: True
+s=0.8  rho=0.8  a=10    q_M in [0.013685,0.013685]  dG/dD(q_M,D_M) in [3.374588e-02,3.374588e-02]  certified>0: True
+s=0.95 rho=0.5  a=1     q_M in [0.027023,0.027023]  dG/dD(q_M,D_M) in [1.057623e-01,1.057623e-01]  certified>0: True
+s=0.95 rho=0.5  a=10    q_M in [0.026485,0.026485]  dG/dD(q_M,D_M) in [1.056872e-01,1.056872e-01]  certified>0: True
+s=0.5  rho=0.5  a=0.5   q_M in [0.449579,0.449579]  dG/dD(q_M,D_M) in [1.603901e-01,1.603901e-01]  certified>0: True
+s=0.5  rho=0.5  a=1     q_M in [0.429421,0.429421]  dG/dD(q_M,D_M) in [1.564890e-01,1.564890e-01]  certified>0: True
+s=0.5  rho=0.5  a=4     q_M in [0.403607,0.403607]  dG/dD(q_M,D_M) in [1.552650e-01,1.552650e-01]  certified>0: True
+s=0.5  rho=0.7  a=0.5   q_M in [0.192336,0.192336]  dG/dD(q_M,D_M) in [1.140754e-01,1.140754e-01]  certified>0: True
+s=0.5  rho=0.7  a=1     q_M in [0.168731,0.168731]  dG/dD(q_M,D_M) in [1.007775e-01,1.007775e-01]  certified>0: True
+s=0.5  rho=0.7  a=4     q_M in [0.135997,0.135997]  dG/dD(q_M,D_M) in [8.554060e-02,8.554060e-02]  certified>0: True
+s=0.5  rho=0.9  a=0.5   q_M in [0.049017,0.049017]  dG/dD(q_M,D_M) in [9.316601e-02,9.316601e-02]  certified>0: True
+s=0.5  rho=0.9  a=1     q_M in [0.037602,0.037602]  dG/dD(q_M,D_M) in [7.108305e-02,7.108305e-02]  certified>0: True
+s=0.5  rho=0.9  a=4     q_M in [0.021190,0.021190]  dG/dD(q_M,D_M) in [4.050906e-02,4.050906e-02]  certified>0: True
+s=0.1  rho=0.9  a=0.1   q_M in [0.438600,0.438600]  dG/dD(q_M,D_M) in [4.683270e-01,4.683270e-01]  certified>0: True
+s=0.5  rho=0.8  a=5     q_M in [0.061998,0.061998]  dG/dD(q_M,D_M) in [5.894521e-02,5.894521e-02]  certified>0: True
+s=0.2  rho=0.8  a=1     q_M in [0.320252,0.320252]  dG/dD(q_M,D_M) in [1.787574e-01,1.787574e-01]  certified>0: True
+all certified: True
+baseline float grid: cases with q_M<inf 161975 with dG/dD(q_M,D_M)<=0: 0 None

@@ -1,0 +1,16 @@
+# command: python -I p10_search2.py boxb 3000 201 NPROC (NPROC at most 4; not recorded)
+mode=boxb draws=3000 seed=201 time=268s
+  first failure window        : 2888
+  first failure outside       : 105
+  first failure window-dense  : 0
+  first failure outside-dense : 2
+  first failure SURVIVES      : 5
+  regime a > D(D-2): 0 draws, 0 survive
+  regime a < D(D-2): 3000 draws, 5 survive
+  SURVIVES D=5.6714 a=11.4809 C=1.9472 b=-0.00030 delta=4.101e-05 a/(D(D-2))=0.551
+  outside-dense D=5.4532 a=10.7213 C=1.9157 b=-0.00281 delta=3.614e-06 a/(D(D-2))=0.569
+  SURVIVES D=5.6528 a=11.0232 C=1.9939 b=+0.00026 delta=5.344e-06 a/(D(D-2))=0.534
+  SURVIVES D=5.5048 a=10.6173 C=1.9846 b=-0.00083 delta=7.292e-05 a/(D(D-2))=0.550
+  SURVIVES D=5.5670 a=11.2526 C=1.9796 b=-0.00089 delta=3.080e-06 a/(D(D-2))=0.567
+  outside-dense D=5.6072 a=11.2090 C=1.9982 b=-0.00827 delta=1.028e-04 a/(D(D-2))=0.554
+  SURVIVES D=5.7256 a=11.5100 C=1.9861 b=+0.00683 delta=2.871e-05 a/(D(D-2))=0.540

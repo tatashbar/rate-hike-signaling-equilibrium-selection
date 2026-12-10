@@ -1,0 +1,3 @@
+D=1.4 a=0.5 support [-1.0,0.15]: K=0.116745, z at u=D: 0.1757, r(lo)-FI(lo)=4.6e-09, u(hi)=1.5800 (>= D=1.4), increasing True
+  on-path gain 1.4e-17, off-path gain -1.5e-12, D1 survivor is the end type: True; share of types with r'<B (backfire): 0.741
+regime (ii) grid, 3600 points: max z(u=D)/|lo| = 0.9889 (a separating D1 play of this form needs hi <= this)

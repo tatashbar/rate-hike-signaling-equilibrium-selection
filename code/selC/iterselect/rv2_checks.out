@@ -1,0 +1,6 @@
+allG: tested 174675 with gain 141928 no gain: 32747 (E1) 12662 (E2) 20085 neither 0
+alldel: cases 79614 violations 0
+log ineq min 0.0
+ratio ineq min 1.8706902615850396e-07
+jump identity residual 0
+alltop identity residual 0

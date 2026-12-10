@@ -1,0 +1,334 @@
+== /mnt/project-files/research/signaling-hikes/status-table/nonlinear_r9/nl_1_2_0.7_0.024_1_5.288_0.265.json
+LR check: max |E[e|z]-s z| = 0.0008333333333337967
+linear zero D=0.5488 D_M=0.5333 psi=0.0224 chi=0.2864
+{
+ "margin_min": 0.39768638807211865,
+ "margin_min_inner": 0.4159013697701077,
+ "band_viol": 8.629913515268835e-17,
+ "offpath_gain": 0.0,
+ "Gp_all": 0.05404483409385934,
+ "Dl_all_min": 0.49497826370199444,
+ "Dl_all_max": 0.5499110931854809,
+ "anchor_err": 0.0,
+ "Delta_end_min_abs": 0.0043997259887658124,
+ "rp_over_c_dev_through": 0.0017449996596476947,
+ "rp_over_c_dev_anch": 0.06498214701064176,
+ "max_abs_Piprime_over_psi_minus1": 0.00022820150287450325,
+ "linear_c": 1.0379778031184395,
+ "params": {
+  "n1": 1,
+  "n2": 2,
+  "s": 0.3333333333333333,
+  "rho": 0.7,
+  "kappa": 0.024,
+  "sigma": 1.0,
+  "a": 5.2876480541,
+  "q": 0.265
+ },
+ "err": 7.915233246613695e-09,
+ "iters": 22
+}
+== /mnt/project-files/research/signaling-hikes/status-table/nonlinear_r9/nl_1_2_0.8_0.003_1_55.56_0.265.json
+LR check: max |E[e|z]-s z| = 0.0008333333333337967
+linear zero D=0.7553 D_M=0.4667 psi=0.0048 chi=0.3324
+{
+ "margin_min": 0.22419899784894426,
+ "margin_min_inner": 0.24137784633158854,
+ "band_viol": 6.518748657374157e-16,
+ "offpath_gain": 0.0,
+ "Gp_all": 0.06744629877451092,
+ "Dl_all_min": 0.6497875318103002,
+ "Dl_all_max": 0.7573297478986722,
+ "anchor_err": 0.0,
+ "Delta_end_min_abs": 0.02530839275536545,
+ "rp_over_c_dev_through": 0.0009034345737608529,
+ "rp_over_c_dev_anch": 0.4275278131788087,
+ "max_abs_Piprime_over_psi_minus1": 4.366308677150599e-05,
+ "linear_c": 1.0888545929123246,
+ "params": {
+  "n1": 1,
+  "n2": 2,
+  "s": 0.3333333333333333,
+  "rho": 0.8,
+  "kappa": 0.003,
+  "sigma": 1.0,
+  "a": 55.555555556,
+  "q": 0.265
+ },
+ "err": 9.035537429369356e-09,
+ "iters": 19
+}
+== /mnt/project-files/research/signaling-hikes/status-table/nonlinear_r9/nl_1_2_0.8_0.024_0.5_5.288_0.265.json
+LR check: max |E[e|z]-s z| = 0.0008333333333337967
+linear zero D=0.6983 D_M=0.4667 psi=0.0332 chi=0.2876
+{
+ "margin_min": 0.26737741765158773,
+ "margin_min_inner": 0.2840243426136553,
+ "band_viol": 4.900482740994238e-16,
+ "offpath_gain": 0.0,
+ "Gp_all": 0.06047598706331443,
+ "Dl_all_min": 0.6065617631562454,
+ "Dl_all_max": 0.7002254375687893,
+ "anchor_err": 0.0,
+ "Delta_end_min_abs": 0.02634684782791563,
+ "rp_over_c_dev_through": 0.0021599098994393717,
+ "rp_over_c_dev_anch": 1.7486231732250386,
+ "max_abs_Piprime_over_psi_minus1": 0.0018637702755590624,
+ "linear_c": 1.0653949349685323,
+ "params": {
+  "n1": 1,
+  "n2": 2,
+  "s": 0.3333333333333333,
+  "rho": 0.8,
+  "kappa": 0.024,
+  "sigma": 0.5,
+  "a": 5.2876480541,
+  "q": 0.265
+ },
+ "err": 8.946603347048665e-09,
+ "iters": 40
+}
+== /mnt/project-files/research/signaling-hikes/status-table/nonlinear_r9/nl_1_2_0.8_0.17_0.3_0.218_0.265.json
+LR check: max |E[e|z]-s z| = 0.0008333333333337967
+linear zero D=0.4743 D_M=0.4667 psi=0.0908 chi=0.1111
+{
+ "margin_min": 0.20786710441243628,
+ "margin_min_inner": 0.21558337932319205,
+ "band_viol": 7.583501005140615e-17,
+ "offpath_gain": 0.0,
+ "Gp_all": 0.027621083077112342,
+ "Dl_all_min": 0.4390532553615749,
+ "Dl_all_max": 0.475055960100935,
+ "anchor_err": 0.0,
+ "Delta_end_min_abs": 0.009684043952188137,
+ "rp_over_c_dev_through": 0.001589515799788943,
+ "rp_over_c_dev_anch": 0.2541434462103995,
+ "max_abs_Piprime_over_psi_minus1": 0.0003385015021841742,
+ "linear_c": 0.727122940532249,
+ "params": {
+  "n1": 1,
+  "n2": 2,
+  "s": 0.3333333333333333,
+  "rho": 0.8,
+  "kappa": 0.17,
+  "sigma": 0.3,
+  "a": 0.21799307958,
+  "q": 0.265
+ },
+ "err": 5.628992771899988e-09,
+ "iters": 17
+}
+== /mnt/project-files/research/signaling-hikes/status-table/nonlinear_r9/nl_1_2_0.8_0.1_1_1.111_0.265.json
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+LR check: max |E[e|z]-s z| = 0.0008333333333337967
+linear zero D=0.5801 D_M=0.4667 psi=0.0935 chi=0.1945
+{
+ "margin_min": 0.30155303953209156,
+ "margin_min_inner": 0.31731196813368,
+ "band_viol": 2.4078251893729947e-16,
+ "offpath_gain": 0.0,
+ "Gp_all": 0.055320794557080014,
+ "Dl_all_min": 0.5154526392792901,
+ "Dl_all_max": 0.5814738069034497,
+ "anchor_err": 0.0,
+ "Delta_end_min_abs": 1.5413581075929272e-05,
+ "rp_over_c_dev_through": 0.0022149145794114755,
+ "rp_over_c_dev_anch": 1.6995234946010696,
+ "max_abs_Piprime_over_psi_minus1": 0.016153384858629716,
+ "linear_c": 0.975274003364652,
+ "params": {
+  "n1": 1,
+  "n2": 2,
+  "s": 0.3333333333333333,
+  "rho": 0.8,
+  "kappa": 0.1,
+  "sigma": 1.0,
+  "a": 1.1111111111,
+  "q": 0.265
+ },
+ "err": 8.872501067180849e-09,
+ "iters": 35
+}
+== /mnt/project-files/research/signaling-hikes/status-table/nonlinear_r9/nl_1_2_0.8_0.1_1_1.111_0.265_grid241.json
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+LR check: max |E[e|z]-s z| = 0.0005555555555560865
+linear zero D=0.5801 D_M=0.4667 psi=0.0935 chi=0.1945
+{
+ "margin_min": 0.3015118630194813,
+ "margin_min_inner": 0.317613025104734,
+ "band_viol": 3.2064307493049116e-16,
+ "offpath_gain": 0.0,
+ "Gp_all": 0.05530685692710145,
+ "Dl_all_min": 0.5154208224316016,
+ "Dl_all_max": 0.581039327987475,
+ "anchor_err": 0.0,
+ "Delta_end_min_abs": 0.0003127082075753407,
+ "rp_over_c_dev_through": 0.0017426162920641808,
+ "rp_over_c_dev_anch": 2.1738759793065205,
+ "max_abs_Piprime_over_psi_minus1": 0.016325266129652793,
+ "linear_c": 0.975274003364652,
+ "params": {
+  "n1": 1,
+  "n2": 2,
+  "s": 0.3333333333333333,
+  "rho": 0.8,
+  "kappa": 0.1,
+  "sigma": 1.0,
+  "a": 1.1111111111,
+  "q": 0.265
+ },
+ "err": 8.427676778666182e-09,
+ "iters": 33
+}
+== /mnt/project-files/research/signaling-hikes/status-table/nonlinear_r9/nl_1_2_0.8_0.1_1_18_0.265.json
+LR check: max |E[e|z]-s z| = 0.0008333333333337967
+linear zero D=0.8030 D_M=0.4667 psi=0.1779 chi=0.3700
+{
+ "margin_min": 0.17224946989212242,
+ "margin_min_inner": 0.19226894863564326,
+ "band_viol": 1.2007016182519265e-15,
+ "offpath_gain": 0.0,
+ "Gp_all": 0.10958348204641821,
+ "Dl_all_min": 0.685615593930692,
+ "Dl_all_max": 0.8053882113190562,
+ "anchor_err": 0.0,
+ "Delta_end_min_abs": 0.026989983817838237,
+ "rp_over_c_dev_through": 0.0017116127734191355,
+ "rp_over_c_dev_anch": 1.1634348819827531,
+ "max_abs_Piprime_over_psi_minus1": 0.00023044307709207956,
+ "linear_c": 1.1440006171676713,
+ "params": {
+  "n1": 1,
+  "n2": 2,
+  "s": 0.3333333333333333,
+  "rho": 0.8,
+  "kappa": 0.1,
+  "sigma": 1.0,
+  "a": 18.0,
+  "q": 0.265
+ },
+ "err": 8.763846537362951e-09,
+ "iters": 56
+}
+== /mnt/project-files/research/signaling-hikes/status-table/nonlinear_r9/nl_1_2_0.8_0.1_1_1_0.265.json
+LR check: max |E[e|z]-s z| = 0.0008333333333337967
+linear zero D=0.5696 D_M=0.4667 psi=0.0895 chi=0.1862
+{
+ "margin_min": 0.3006768813365639,
+ "margin_min_inner": 0.31603692936896266,
+ "band_viol": 2.267168052301218e-16,
+ "offpath_gain": 0.0,
+ "Gp_all": 0.0530524844194036,
+ "Dl_all_min": 0.507886271108615,
+ "Dl_all_max": 0.5709371642601124,
+ "anchor_err": 0.0,
+ "Delta_end_min_abs": 0.01398437800665775,
+ "rp_over_c_dev_through": 0.0021907664992018017,
+ "rp_over_c_dev_anch": 1.6217614799798676,
+ "max_abs_Piprime_over_psi_minus1": 0.015127689981022319,
+ "linear_c": 0.9601763470611339,
+ "params": {
+  "n1": 1,
+  "n2": 2,
+  "s": 0.3333333333333333,
+  "rho": 0.8,
+  "kappa": 0.1,
+  "sigma": 1.0,
+  "a": 1.0,
+  "q": 0.265
+ },
+ "err": 3.99987842847338e-09,
+ "iters": 39
+}
+== /mnt/project-files/research/signaling-hikes/status-table/nonlinear_r9/nl_1_4_0.8_0.003_0.3_3444_0.265.json
+LR check: max |E[e|z]-s z| = 0.0009991696075054568
+linear zero D=0.4563 D_M=0.3600 psi=0.0049 chi=0.3365
+{
+ "margin_min": 0.5430686277291841,
+ "margin_min_inner": 0.5430686277291841,
+ "band_viol": 2.6613718632283177e-16,
+ "offpath_gain": 0.0,
+ "Gp_all": 0.039358780025982296,
+ "Dl_all_min": 0.38652522822538354,
+ "Dl_all_max": 0.45684561880212016,
+ "anchor_err": 0.0,
+ "Delta_end_min_abs": 0.02804050877088038,
+ "rp_over_c_dev_through": 0.0002796713770395476,
+ "rp_over_c_dev_anch": 0.00030218850586583024,
+ "max_abs_Piprime_over_psi_minus1": 8.896762809129655e-06,
+ "linear_c": 1.0539861904853656,
+ "params": {
+  "n1": 1,
+  "n2": 4,
+  "s": 0.2,
+  "rho": 0.8,
+  "kappa": 0.003,
+  "sigma": 0.3,
+  "a": 3444.4444444,
+  "q": 0.265
+ },
+ "err": 9.103652200137535e-09,
+ "iters": 9
+}
+== /mnt/project-files/research/signaling-hikes/status-table/nonlinear_r9/nl_1_4_0.8_0.024_1_6.944_0.265.json
+LR check: max |E[e|z]-s z| = 0.0009991696075054568
+linear zero D=0.4065 D_M=0.3600 psi=0.0313 chi=0.2711
+{
+ "margin_min": 0.5110156696860457,
+ "margin_min_inner": 0.5468049459601474,
+ "band_viol": 1.614119972879836e-16,
+ "offpath_gain": 0.0,
+ "Gp_all": 0.03522937155864094,
+ "Dl_all_min": 0.3503325449992016,
+ "Dl_all_max": 0.4070086045160999,
+ "anchor_err": 0.0,
+ "Delta_end_min_abs": 0.024242154426496576,
+ "rp_over_c_dev_through": 0.00219280205616168,
+ "rp_over_c_dev_anch": 0.2711373542657396,
+ "max_abs_Piprime_over_psi_minus1": 0.00020409938771126512,
+ "linear_c": 1.003062697772531,
+ "params": {
+  "n1": 1,
+  "n2": 4,
+  "s": 0.2,
+  "rho": 0.8,
+  "kappa": 0.024,
+  "sigma": 1.0,
+  "a": 6.9444444444,
+  "q": 0.265
+ },
+ "err": 8.332053047510612e-09,
+ "iters": 34
+}
+== /mnt/project-files/research/signaling-hikes/status-table/nonlinear_r9/nl_1_4_0.8_0.1_1_18_0.265.json
+LR check: max |E[e|z]-s z| = 0.0009991696075054568
+linear zero D=0.4634 D_M=0.3600 psi=0.1663 chi=0.3459
+{
+ "margin_min": 0.4841173586298453,
+ "margin_min_inner": 0.5198665350939109,
+ "band_viol": 2.9878668195381763e-16,
+ "offpath_gain": 0.0,
+ "Gp_all": 0.05966480570455049,
+ "Dl_all_min": 0.3917797912759352,
+ "Dl_all_max": 0.4640812635642969,
+ "anchor_err": 0.0,
+ "Delta_end_min_abs": 0.017985483321968587,
+ "rp_over_c_dev_through": 0.0022629510651722695,
+ "rp_over_c_dev_anch": 0.28085841527210986,
+ "max_abs_Piprime_over_psi_minus1": 0.00023141876808829842,
+ "linear_c": 1.0666209522993755,
+ "params": {
+  "n1": 1,
+  "n2": 4,
+  "s": 0.2,
+  "rho": 0.8,
+  "kappa": 0.1,
+  "sigma": 1.0,
+  "a": 18.0,
+  "q": 0.265
+ },
+ "err": 9.325415217809052e-09,
+ "iters": 49
+}

@@ -1,0 +1,22 @@
+# command: python -I p10_edge.py 5.6 9 1.9 0 1e-06
+D=5.6 a=9 C=1.9 b=0 delta=1e-06 : wA=-0.000000500 wB=0.000000500 rA=-0.950000500 rB=0.950000500 types=967
+  rB - eps*gap: not deterred at 32 of 97 rates; eps from 7.5e-11 to 5.62e-07; margins from 8.25 to 15.9; example hull [-0.0000, 0.3729] after 3 rounds
+  rB + eps*gap: deterred at all 97 rates
+  rA + eps*gap: not deterred at 32 of 97 rates; eps from 7.5e-11 to 5.62e-07; margins from 8.25 to 15.9; example hull [-0.3729, 0.0000] after 3 rounds
+  rA - eps*gap: deterred at all 97 rates
+  interior of the gap, 2001 rates: not deterred at 0 ; 
+  beyond the pools, 2400 rates: not deterred at 0 ; 
+D=5.6 a=9 C=1.9 b=0 delta=0.0001 : wA=-0.000050000 wB=0.000050000 rA=-0.950050000 rB=0.950050000 types=967
+  rB - eps*gap: not deterred at 48 of 97 rates; eps from 7.5e-11 to 5.62e-05; margins from 8.25 to 15.9; example hull [0.0000, 0.3729] after 3 rounds
+  rB + eps*gap: deterred at all 97 rates
+  rA + eps*gap: not deterred at 48 of 97 rates; eps from 7.5e-11 to 5.62e-05; margins from 8.25 to 15.9; example hull [-0.3729, 0.0000] after 3 rounds
+  rA - eps*gap: deterred at all 97 rates
+  interior of the gap, 2001 rates: not deterred at 0 ; 
+  beyond the pools, 2400 rates: not deterred at 0 ; 
+D=5.6 a=9 C=1.9 b=0.1 delta=1e-06 : wA=0.279999789 wB=0.280000789 rA=-0.575000211 rB=1.325000789 types=968
+  rB - eps*gap: deterred at all 97 rates
+  rB + eps*gap: deterred at all 97 rates
+  rA + eps*gap: not deterred at 33 of 97 rates; eps from 7.5e-11 to 7.5e-07; margins from 11.2 to 20.3; example hull [-0.2937, 0.1000] after 3 rounds
+  rA - eps*gap: deterred at all 97 rates
+  interior of the gap, 2001 rates: not deterred at 0 ; 
+  beyond the pools, 2400 rates: not deterred at 128 ; positions (r-rA)/gap from -1.77798 to -1.15304, largest margin 3.54

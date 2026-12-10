@@ -1,0 +1,11 @@
+s=0.1 rho=0.9 a=0.1: q_M=0.4386 q*=0.3797
+s=0.05 rho=0.9 a=1: q_M=0.4753 q*=0.4638
+s=0.05: 467 of 1271 grid points (rho in [0.02,0.99], a in [0.01,100], q*<1, q_M finite) have q_M>=q*  (np.float64(0.74), np.float64(0.01), 0.8615226752600705, 0.8613750126308779)
+s=0.10: 327 of 1476 grid points (rho in [0.02,0.99], a in [0.01,100], q*<1, q_M finite) have q_M>=q*  (np.float64(0.75), np.float64(0.01), 0.735420062608708, 0.7344028520499108)
+s=0.20: 133 of 1763 grid points (rho in [0.02,0.99], a in [0.01,100], q*<1, q_M finite) have q_M>=q*  (np.float64(0.78), np.float64(0.01), 0.5090643057097631, 0.5076504120481176)
+s=0.30: 10 of 2050 grid points (rho in [0.02,0.99], a in [0.01,100], q*<1, q_M finite) have q_M>=q*  (np.float64(0.85), np.float64(0.01), 0.27380022336228743, 0.2731026504126076)
+s=0.40: 0 of 2296 grid points (rho in [0.02,0.99], a in [0.01,100], q*<1, q_M finite) have q_M>=q*  
+s=0.50: 0 of 2583 grid points (rho in [0.02,0.99], a in [0.01,100], q*<1, q_M finite) have q_M>=q*  
+s=0.60: 0 of 2829 grid points (rho in [0.02,0.99], a in [0.01,100], q*<1, q_M finite) have q_M>=q*  
+s=0.80: 0 of 3362 grid points (rho in [0.02,0.99], a in [0.01,100], q*<1, q_M finite) have q_M>=q*  
+s=0.95: 0 of 3895 grid points (rho in [0.02,0.99], a in [0.01,100], q*<1, q_M finite) have q_M>=q*  

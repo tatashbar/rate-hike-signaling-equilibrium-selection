@@ -1,0 +1,16 @@
+up root 0
+disc/4 - q 0
+A_ a + 1  root center (C*a + C + D + a*x1)/(a + 1)
+net form 0
+F min decomposition 0
+delta_b form 0
+g 0
+P+aQ 0
+t* boundary 0
+mx<=m* equiv 0
+argmin L in m 0
+hat r 0
+0.0639 0.08279903249956808
+0.0638 0.08265874596327237
+0.0189 0.023140548335313486
+B 361/432 0.8356481481481481 C/B 55/361

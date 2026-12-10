@@ -1,0 +1,8 @@
+l4_rig self-test: 20000 log-uniform samples per range + edge points; check lo <= f(x) <= hi in 50-digit mpmath
+  ln2 in [0.6931471805599453, 0.6931471805599454]; L2A = 0.6931471803691238 (32 bits); remainders exp 4.40e-26, expm1 1.22e-25, atanh 4.78e-22
+  exp      40034 points: violations 0 ; max width 19956207493382148096.0 ulp (at x = -708.9)
+  log      80016 points: violations 0 ; max width 20.0 ulp (at x = 0.70137)
+  log1p    40027 points: violations 0 ; max width 26.0 ulp (at x = -0.327776)
+  expm1    40034 points: violations 0 ; max width 34.0 ulp (at x = 0.361721)
+  verdict: all enclosures contain the 50-digit value (the proof is the construction; this run only checks the implementation)
+total 4.6s

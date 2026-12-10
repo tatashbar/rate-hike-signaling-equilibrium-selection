@@ -1,0 +1,26 @@
+c21_tz f=0.4: q=72121410/437827309 psi_hat=29937281/870009490 D_L=0.936264758169 ; B: r = 2.72008e-6 (slope radius about Pihat), M = 1/500 ; theta_X = sup_B ||D(P)||_X <= 0.6827306
+[switch] m0 = k p on Pi_L, k = (D_L - s)/(s(1 - D_L)) = 2.6724767 ; through-zero <=> |m0| <= 1 <=> |p| <= p_s = 1/k = 0.37418474 scaled (0.74836949 paper)
+  for P in the ball (anchor-value shift |A0_P - c_L d0| <= a delta): p_s(P) in [0.37399875, 0.37437073] scaled ; on the through-zero set 1 - |m0| takes every value in (0, 1]: inf edge distance = 0 (attained in the limit p -> p_s)
+[base point] Pihat is a C^2 cubic spline (exact: jumps of Pihat'' at the 79 interior knots = 0): M2 = ||Pihat''|| = 2.7312596e-5, M3 = ||Pihat'''|| = 0.00019296739 (scaled)
+  C_W <= 6.927361298 (b4_cw), C3_int <= 291.6124745 (c21_w3), edge constants 2/3 and 4/7
+[band] delta_tz = 4.0e-6: Dl in [0.9362489182, 0.9362805982], x in [0.8861838076, 0.8862346272], B_lo = 1.2557995, g = 19.698482, g' = 18.698482, Phi_D <= 1.007308938
+[TZ3] L1 = |Dl'| <= 0.00046828 ; L2 = |Dl''| <= 0.0197126 ; ell1 = |lambda'| <= 0.000357481 ; ell2 = |lambda''| <= 0.0143558 ; T_tz (TZ1') = 1.0715491
+  G_h : m = 3.17867, m' = 0.092475 (per ||h'||) ; m' = 13.0885 (per ||h''||) ; G_P': m = 0.000183742, m' = 0.00623267 ; mu_hP' (bounded) <= 0.0671325 + 3.55094 ||h''||
+  |D^3V[G_h,G_P',G_P']| <= 0.0763874 ||h'|| + 2.42159 ||h''|| ; |D^2V[G_h',G_P']| <= 0.00278116 ||h'|| + 1.08314 ||h''|| ; |D^2V[G_h,G_P'']| <= 0.00656459 ||h'||
+  through-zero row: (1-q) kappa rho^2 [D3 = 0.00159511, 2 D2(h',P') = 0.000116151, D2(h,P'') = 0.000137081] -> C21_tz <= 0.0018483429 ; theta2_tz = q Nc2 0.0825662 + (1-q)[beta rho^2 T_tz 0.221522 + kappa rho^2 (D3 0.0505674 + 2 D2 0.0452359)] <= 0.39989116
+[anchored] (BOUND4 section 5; sups over A0 in (0, A0max] incl. sliver) T_an <= 0.94654625 ; C21_an <= 115.00446 ; theta2_an <= 0.27824607
+[X2] all priors: ||(D h)''|| <= theta2 ||h''|| + C21 ||h'|| with theta2 = max(an 0.27824607, tz 0.39989116) <= 0.39989116, C21 = max(an 115.00446, tz 0.0018483429) <= 115.00446
+  weighted norm |h|_c = max(||h'||, c ||h''||), c = 0.00245938: ||D(P)||_X2 <= 0.6827306, ||(I - D(P))^{-1}||_X2 <= 3.1518955  [all priors; PASS]
+  Lemma 9 form (norm ||h'|| + mu ||h''||): mu = 1e-3 -> 3.75592 ; mu = 1e-4 -> 3.2123 ; mu = 1e-5 -> 3.15794
+[NK in X2] (||delta''|| <= 0.00030835: f=0.4 from l5_b4_x2, else crude sup_B ||S(P)''|| + ||Pihat''||) defect |S(Pihat) - Pihat|_c <= max(eta 4.074e-7, c ||delta''|| 7.58349e-7) = 7.58349e-7 ; Newton-Kantorovich in X2 would close with any Lipschitz constant L_X2 of D on an X2-ball with 2 K^2 |delta|_c L_X2 <= 1, i.e. L_X2 <= 66367.8 (L_X2 open)
+[robustness] through-zero row on B3(M2, M3) = {P in B : ||P''|| <= M2, ||P'''|| <= M3}:
+  Pihat            M2 = 2.73126e-5, M3 = 0.000192967: L2 = 0.0197126, theta2_tz <= 0.399891, C21_tz <= 0.00184834 ; all priors: c = 0.00245938, ||(I-D)^-1||_X2 <= 3.1518955
+  M3 x10           M2 = 2.73126e-5, M3 = 0.00192967: L2 = 0.0197126, theta2_tz <= 0.399891, C21_tz <= 0.00729253 ; all priors: c = 0.00245938, ||(I-D)^-1||_X2 <= 3.1518955
+  M3 x100          M2 = 2.73126e-5, M3 = 0.0192967: L2 = 0.0197126, theta2_tz <= 0.399891, C21_tz <= 0.0617344 ; all priors: c = 0.00245938, ||(I-D)^-1||_X2 <= 3.1518955
+  M2 = M of B      M2 = 0.002, M3 = 0.000192967: L2 = 1.44348, theta2_tz <= 0.401539, C21_tz <= 0.0935828 ; all priors: c = 0.00244505, ||(I-D)^-1||_X2 <= 3.1518955
+  M2 = M, M3 x100  M2 = 0.002, M3 = 0.0192967: L2 = 1.44348, theta2_tz <= 0.401539, C21_tz <= 0.15394 ; all priors: c = 0.00244505, ||(I-D)^-1||_X2 <= 3.1518955
+  M2 = M, M3 = 1   M2 = 0.002, M3 = 1.0: L2 = 1.44348, theta2_tz <= 0.401539, C21_tz <= 3.25241 ; all priors: c = 0.00244505, ||(I-D)^-1||_X2 <= 3.1518955
+  largest M3 with theta2_tz < theta_X at M2 = ||Pihat''||: M3 >= 10.0 (scan cap 10; = 51822.2 x ||Pihat'''||), where C21_tz <= 31.7231
+  largest M3 with theta2_tz < theta_X at M2 = M of B: M3 >= 10.0 (scan cap 10; = 51822.2 x ||Pihat'''||), where C21_tz <= 31.9887
+[verdict] theta_X < 1: True ; theta2 < 1: True ; C21 finite on all priors ->  PASS
+total 0.9s

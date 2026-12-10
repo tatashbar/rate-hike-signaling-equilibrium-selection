@@ -1,0 +1,29 @@
+L = Phi_z(r-Gbar, Hbar-Gbar)                     0
+Phi_z - a z^2 affine, slope -2aw                 0
+type difference indep. of kappa                  0
+window left                                      0
+window right                                     0
+fact (ii)                                        0
+min_w Phi_z(w,k) = a(z-k)^2/(1+a)                0
+argmin                                           0
+wFI - K = a Delta/(1+a)                          0
+z - wFI = Delta/(1+a)                            0
+P+aQ                                             0
+FOC = 2 P K_prime - 2 w_prime (P+aQ)             0
+jump roots sum = 2 wFI(b)                        0
+wFI(b) - K_b = a(b-K_b)/(1+a)                    0
+pool top factor                                  0
+P_R at w=(K_b+kL)/2                              0
+Updel decomposition                              0
+I2 identity                                      0
+I2 sum of nonnegative terms                      0
+round-2 decomposition                            0
+case 1 second branch                             0
+reflection                                       0
+r' - G' = K' P/(P+aQ)                            0
+g_b on the line gamma^-                          0
+g_b(c(b)) at r(b+)-eps                           0
+w' from the FOC                                  0
+(w-K)-(w-wFI) = a Delta/(1+a)                    0
+case 1 first branch                              0
+all differences are 0

@@ -1,0 +1,16 @@
+noselC (B=1/2,C=3/10,a=1)  D=0.2000 C=0.30000 a=1
+  gap 0 (0.24254,0.28081) at z=0.2500: one-round D1 fails 0/40, iterated D1 fails 0/40 
+  gap 1 (0.28081,0.35533) at z=0.3500: one-round D1 fails 0/40, iterated D1 fails 40/40 e.g. r=0.28263 hull [0.35000,0.35000] after 2 rounds, best gain 3.79e-03
+noselC C=1/10  D=0.4000 C=0.10000 a=1
+  gap 0 (0.26550,0.26985) at z=0.2950: one-round D1 fails 0/40, iterated D1 fails 0/40 
+  gap 1 (0.26985,0.27453) at z=0.3050: one-round D1 fails 0/40, iterated D1 fails 40/40 e.g. r=0.26996 hull [0.30500,0.30500] after 2 rounds, best gain 5.23e-04
+cert pool D=3/4 C=121/792 a=4  D=0.7500 C=0.15278 a=4
+  gap 0 (0.39853,0.41224) at z=0.3500: one-round D1 fails 0/40, iterated D1 fails 0/40 
+  gap 1 (0.41224,0.44070) at z=0.3815: one-round D1 fails 0/40, iterated D1 fails 40/40 e.g. r=0.41293 hull [0.38150,0.38150] after 2 rounds, best gain 2.13e-03
+model prior D=73/100 a=4  D=0.7300 C=0.14056 a=4
+  gap 0 (0.50589,0.52488) at z=0.4500: one-round D1 fails 0/40, iterated D1 fails 0/40 
+  gap 1 (0.52488,0.56610) at z=0.4950: one-round D1 fails 0/40, iterated D1 fails 40/40 e.g. r=0.52588 hull [0.49500,0.49500] after 2 rounds, best gain 4.07e-03
+c1 two adjacent pools  D=0.7656 C=0.40540 a=0.2494
+  gap 0 (0.12094,0.15099) at z=0.0920: one-round D1 fails 0/40, iterated D1 fails 0/40 
+  gap 1 (0.15099,0.19376) at z=0.1198: one-round D1 fails 0/40, iterated D1 fails 2/40 e.g. r=0.15203 hull [0.11980,0.11980] after 2 rounds, best gain 2.61e-05
+  gap 2 (0.19376,0.19442) at z=0.1539: one-round D1 fails 0/40, iterated D1 fails 40/40 e.g. r=0.19377 hull [0.15390,0.15390] after 2 rounds, best gain 1.33e-05

@@ -1,0 +1,17 @@
+== 1 4 0.8 0.1 1 1 0.265 max 1
+wrote /mnt/project-files/research/signaling-hikes/split/merge/r17_floor/out/sol_1_4_0.8_0.265_max_1.json err 9.196683041523025e-09 iters 41
+== 1 4 0.8 0.1 1 1 0.265 max 2
+wrote /mnt/project-files/research/signaling-hikes/split/merge/r17_floor/out/sol_1_4_0.8_0.265_max_2.json err 6.9236585908960535e-09 iters 41
+== 1 4 0.8 0.1 1 1 0.265 poolA 0
+wrote /mnt/project-files/research/signaling-hikes/split/merge/r17_floor/out/sol_1_4_0.8_0.265_poolA_0.json err 7.98577615493401e-09 iters 46
+== 1 4 0.8 0.1 1 1 0.02 freeze 0
+wrote /mnt/project-files/research/signaling-hikes/split/merge/r17_floor/out/sol_1_4_0.8_0.02_freeze_0.json err 7.666923547422488e-09 iters 23
+== 1 4 0.8 0.1 1 1 0.02 max 0
+wrote /mnt/project-files/research/signaling-hikes/split/merge/r17_floor/out/sol_1_4_0.8_0.02_max_0.json err 9.152951934462798e-09 iters 39
+== 1 2 0.8 0.1 1 1 0.265 freeze 0
+wrote /mnt/project-files/research/signaling-hikes/split/merge/r17_floor/out/sol_1_2_0.8_0.265_freeze_0.json err 9.555976787645193e-09 iters 44
+== 1 2 0.8 0.1 1 1 0.265 max 0
+wrote /mnt/project-files/research/signaling-hikes/split/merge/r17_floor/out/sol_1_2_0.8_0.265_max_0.json err 8.931654603416828e-09 iters 66
+== 1 4 0.8 0.1 1 1 0.53 max 0
+wrote /mnt/project-files/research/signaling-hikes/split/merge/r17_floor/out/sol_1_4_0.8_0.53_max_0.json err 8.350932889644724e-09 iters 164
+== 1 4 0.8 0.1 1 1 1 max 1

@@ -1,0 +1,20 @@
+{
+ "mode": "batch",
+ "grid": "32/40",
+ "rho": 0.5,
+ "f": 0.95,
+ "even_float": 1.1022106865205499,
+ "krawczyk_ok": true,
+ "oddness_certified": true,
+ "certified": true,
+ "lower_bound": 1.055262656825795,
+ "detail": {
+  "la": 1.055262656825795,
+  "lb": 1.6022106865205499,
+  "sign_a": -1,
+  "sign_b": 1,
+  "cw_a": 0.9999999992037875,
+  "cw_b": 0.06487831442825592,
+  "ok": true
+ }
+}

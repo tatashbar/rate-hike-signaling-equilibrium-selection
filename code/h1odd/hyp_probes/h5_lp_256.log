@@ -1,0 +1,32 @@
+{"n": 256, "B_delta": {"Lip_Pi": 1.5851984703576049e-06, "Lip_X": 5.619317905354837e-06, "TV_Pi_prime": 2.8266175004632873e-06, "normw": 3.692295409854734e-07}, "alpha_check_PJ0_64": 1.1239381387584133, "defect_n_nodes": {"Pi": 1.8047580309238365e-06, "X": 1.8047580309654698e-05}}
+/mnt/attach/project-files/research/signaling-hikes/fix_r6/hyp/h5_lp.py:44: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+  D2 = (sparse.diags([-1, 1], [0, 1], shape=(len(yu)-2, len(yu)-1))@Dsl)@sparse.csr_matrix(Iu)   # slope jumps of v_Pi
+/mnt/attach/project-files/research/signaling-hikes/fix_r6/hyp/h5_lp.py:46: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+  Dn = sparse.diags([-1, 1], [0, 1], shape=(n-1, n)).tocsr()
+U Pi: linearized worst-case slope of the B term = 5.5072e-04 at cell 0 (p in [-1.000,-0.968]); at v=0: 1.585e-06
+U X: linearized worst-case slope of the B term = 1.3911e-03 at cell 62 (p in [0.968,1.000]); at v=0: 5.619e-06
+U b = TV((B(T(u)-u))_Pi'), linearized: lower 6.7295e-03, upper 1.1079e-02 (at v=0 2.827e-06)
+U nonlinear check at the Pi maximizer: {"member": {"norm_w": 0.00059994, "Lip_vPi": 0.0008639077943232046, "Lip_vX": 0.49995, "TV_uPi_prime": 0.000585941400303297, "ell": 0.9999, "in_U": true}, "Lip_Pi": 0.0005510593447230015, "Lip_X": 0.0012263505846860194, "TV_Pi_prime": 0.0009631691018310753, "lin_Lip_Pi": 0.0005507166475714016, "lin_Lip_X": 0.001225464414337172, "lin_TV_Pi_prime": 0.0009630009239829212}
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+U nonlinear check at the X maximizer: {"member": {"norm_w": 0.00059994, "Lip_vPi": 0.0009719890959375499, "Lip_vX": 0.49995, "TV_uPi_prime": 0.0005859414002855473, "ell": 0.9999, "in_U": true}, "Lip_Pi": 0.0005139365644064751, "Lip_X": 0.001391856836164025, "TV_Pi_prime": 0.0011889728919340548, "lin_Lip_Pi": 0.000513641197775065, "lin_Lip_X": 0.0013910915871800343, "lin_TV_Pi_prime": 0.0011888838669029803}
+U nonlinear check at the b_TV_Pi_prime maximizer: {"member": {"norm_w": 0.00059994, "Lip_vPi": 0.0008244165495032854, "Lip_vX": 0.49995, "TV_uPi_prime": 0.0005859414002555574, "ell": 0.9999, "in_U": true}, "Lip_Pi": 0.0005106082091986747, "Lip_X": 0.0012699306869510133, "TV_Pi_prime": 0.006729436047801242, "lin_Lip_Pi": 0.0005109216524558954, "lin_Lip_X": 0.0012706834599535439, "lin_TV_Pi_prime": 0.006729474811773108}
+U_odd Pi: linearized worst-case slope of the B term = 4.8425e-04 at cell 31 (p in [-0.016,0.016]); at v=0: 1.585e-06
+U_odd X: linearized worst-case slope of the B term = 1.2699e-03 at cell 3 (p in [-0.905,-0.873]); at v=0: 5.619e-06
+U_odd b = TV((B(T(u)-u))_Pi'), linearized: lower 6.9458e-03, upper 1.0842e-02 (at v=0 2.827e-06)
+U_odd nonlinear check at the Pi maximizer: {"member": {"norm_w": 0.00059994, "Lip_vPi": 0.0007329631404464919, "Lip_vX": 0.49995, "TV_uPi_prime": 0.0005859414002473973, "ell": 0.9999, "in_U": true}, "Lip_Pi": 0.0004845988412221163, "Lip_X": 0.001211499970760074, "TV_Pi_prime": 0.0011418847411320194, "lin_Lip_Pi": 0.0004842490857342113, "lin_Lip_X": 0.0012107542997511138, "lin_TV_Pi_prime": 0.0011418526682523925}
+U_odd nonlinear check at the X maximizer: {"member": {"norm_w": 0.00059994, "Lip_vPi": 0.0006965896254821963, "Lip_vX": 0.49995, "TV_uPi_prime": 0.0005859414002674923, "ell": 0.9999, "in_U": true}, "Lip_Pi": 0.00041803112896695964, "Lip_X": 0.0012704597195613843, "TV_Pi_prime": 0.0012660165510471303, "lin_Lip_Pi": 0.0004177853716567613, "lin_Lip_X": 0.0012699058779352538, "lin_TV_Pi_prime": 0.0012659925749058125}
+U_odd nonlinear check at the b_TV_Pi_prime maximizer: {"member": {"norm_w": 0.00059994, "Lip_vPi": 0.0007069820583278373, "Lip_vX": 0.49995, "TV_uPi_prime": 0.0005859414003548669, "ell": 0.9999, "in_U": true}, "Lip_Pi": 0.0004032487310311316, "Lip_X": 0.0011526302827768666, "TV_Pi_prime": 0.006945764048984309, "lin_Lip_Pi": 0.00040349408900113536, "lin_Lip_X": 0.0011530859367969411, "lin_TV_Pi_prime": 0.006945770697800554}
+U_vX=0 Pi: linearized worst-case slope of the B term = 4.4197e-04 at cell 0 (p in [-1.000,-0.968]); at v=0: 1.585e-06
+U_vX=0 X: linearized worst-case slope of the B term = 3.1012e-04 at cell 62 (p in [0.968,1.000]); at v=0: 5.619e-06
+U_vX=0 b = TV((B(T(u)-u))_Pi'), linearized: lower 2.6998e-04, upper 3.3872e-04 (at v=0 2.827e-06)
+U_vX=0 nonlinear check at the Pi maximizer: {"member": {"norm_w": 0.00059994, "Lip_vPi": 0.0008639077943232046, "Lip_vX": 0.0, "TV_uPi_prime": 0.000585941400303297, "ell": 0.022151481905723195, "in_U": true}, "Lip_Pi": 0.00044230867388148597, "Lip_X": 0.00023624719663226709, "TV_Pi_prime": 0.00026874013693461, "lin_Lip_Pi": 0.00044196597672989217, "lin_Lip_X": 0.00023554266573821894, "lin_TV_Pi_prime": 0.0002684810024687811}
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+U_vX=0 nonlinear check at the X maximizer: {"member": {"norm_w": 0.00059994, "Lip_vPi": 0.0009719890959375499, "Lip_vX": 0.0, "TV_uPi_prime": 0.0005859414002855473, "ell": 0.024922797331732048, "in_U": true}, "Lip_Pi": 0.0004054178882601572, "Lip_X": 0.000310889843080385, "TV_Pi_prime": 0.00017943122744039385, "lin_Lip_Pi": 0.0004051225216287436, "lin_Lip_X": 0.0003101245940963877, "lin_TV_Pi_prime": 0.000179298063400185}
+U_vX=0 nonlinear check at the b_TV_Pi_prime maximizer: {"member": {"norm_w": 0.0005999400000000217, "Lip_vPi": 0.0005300140752160477, "Lip_vX": 0.0, "TV_uPi_prime": 0.0005859414002733487, "ell": 0.013590104492719171, "in_U": true}, "Lip_Pi": 0.0002679630908437886, "Lip_X": 0.00017940195726223046, "TV_Pi_prime": 0.0002698580374186216, "lin_Lip_Pi": 0.0002678924605292333, "lin_Lip_X": 0.0001792044866741737, "lin_TV_Pi_prime": 0.0002699807179933171}
+done in 1380s
+
+real	23m1.283s
+user	29m11.330s
+sys	0m34.980s

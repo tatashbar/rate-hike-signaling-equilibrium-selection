@@ -1,0 +1,14 @@
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+LR check: max |E[e|z]-s z| = 0.0008333333333337967
+linear zero D=0.5801 D_M=0.4667 psi=0.0935 chi=0.1945
+it 0 err 5.57e-03 kinds {'through-zero': 69, 'anchored-lo': 46, 'anchored-hi': 46}
+it 5 err 1.25e-04 kinds {'through-zero': 69, 'anchored-lo': 46, 'anchored-hi': 46}
+it 10 err 1.19e-05 kinds {'through-zero': 69, 'anchored-lo': 46, 'anchored-hi': 46}
+it 15 err 1.96e-06 kinds {'through-zero': 69, 'anchored-lo': 46, 'anchored-hi': 46}
+it 20 err 4.38e-07 kinds {'through-zero': 69, 'anchored-lo': 46, 'anchored-hi': 46}
+it 25 err 1.09e-07 kinds {'through-zero': 69, 'anchored-lo': 46, 'anchored-hi': 46}
+it 30 err 2.89e-08 kinds {'through-zero': 69, 'anchored-lo': 46, 'anchored-hi': 46}
+it 35 err 8.87e-09 kinds {'through-zero': 69, 'anchored-lo': 46, 'anchored-hi': 46}
+{'params': {'n1': 1, 'n2': 2, 's': 0.3333333333333333, 'rho': 0.8, 'kappa': 0.1, 'sigma': 1.0, 'a': 1.1111111111, 'q': 0.265}, 'err': np.float64(8.872501067180849e-09), 'iters': 35, 'linear_zero_D': np.float64(0.5801459335133423), 'DM': 0.46666666666666656, 'Gp_min': np.float64(0.0553207875524387), 'Dl_min': np.float64(0.5154526313955298), 'Dl_max': np.float64(0.5814738044009395), 'backfire_mass_max': np.float64(0.0), 'slope_Pi_center': 0.09353691544295749, 'psi_linear': np.float64(0.09348962128030643), 'max_dev_from_linear_fit': 0.0007334887319181971}
+kinds by p: {'through-zero': 69, 'anchored-lo': 46, 'anchored-hi': 46} | anchored priors: [np.float64(-4.0), np.float64(-3.95), np.float64(-3.9), np.float64(-3.85), np.float64(-3.8), np.float64(-3.75)] ...

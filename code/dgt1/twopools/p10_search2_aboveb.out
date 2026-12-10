@@ -1,0 +1,9 @@
+# command: python -I p10_search2.py aboveb 2000 301 NPROC (NPROC at most 4; not recorded)
+mode=aboveb draws=2000 seed=301 time=290s
+  first failure window        : 1068
+  first failure outside       : 932
+  first failure window-dense  : 0
+  first failure outside-dense : 0
+  first failure SURVIVES      : 0
+  regime a > D(D-2): 2000 draws, 0 survive
+  regime a < D(D-2): 0 draws, 0 survive

@@ -1,0 +1,39 @@
+{
+ "fail_intervals": [],
+ "fail_measure": 0,
+ "rho": 0.7,
+ "f": 1.17,
+ "Np": 31,
+ "K": 321,
+ "r": 1.7e-06,
+ "x": "kc2_x3_0.7_1.17.npy",
+ "p_cells_initial": 160,
+ "depth_limit": 18,
+ "m_cells_per_side": 1500,
+ "cells_passed": 292,
+ "node_cells": 60,
+ "max_depth_used": 6,
+ "failures": 0,
+ "pass_kinds": {
+  "one sign": 226,
+  "unimodal saddle-node": 3,
+  "node": 60,
+  "unimodal node-saddle": 3
+ },
+ "pass_measure": {
+  "one sign": 4.575520833333343,
+  "unimodal saddle-node": 0.005468750000000022,
+  "node": 0.08020833333333366,
+  "unimodal node-saddle": 0.005468750000000022
+ },
+ "p_monotone": true,
+ "a_cond": true,
+ "prange": null,
+ "fail_examples": [],
+ "Dglob": [
+  0.9176350109380582,
+  1.034356329833563
+ ],
+ "secs": 99,
+ "all_priors_ok": true
+}

@@ -1,0 +1,26 @@
+b4_x2 f=0.4: q=72121410/437827309 psi_hat=29937281/870009490 D_L=0.936264758169 ; delta=1/250000, M=1/500 (scaled units)
+  BOUND2 (Pi_L): int|k|+c0 <= 0.9431063364, N2 <= 0.05331755, N3 = |d_m0 T| <= 0.000734, N_c <= 0.9599377, inf int min(A_c,B_c) >= 0.16628115
+  BOUND1/3: eps0 = ||Pihat'-psi_hat|| <= 1.27992e-6, eta = ||delta'|| <= 4.073e-7 ; NL/G'>0 caps r < 0.0130508 ; C_W <= 6.927361298
+  ||Pihat''||_inf = 2.7312596e-5 (scaled, exact rational spline; = 2 x paper units)
+  ball: r = delta - eps0 = 2.720084e-6 ; every P in B has ||P - Pi_L||_X <= delta
+  anchored sups over A0 in (0, A0max]: max of l4_b4_anch (A0 >= 1e-12) and l5_sliver (0 < A0 <= 1e-12)
+  engine (ball delta): TV0 <= 1.39048, TV1(a,b) <= 457.022, TV2(a,b) <= 351589, TV1(2a,b) <= 859.977, TV2(1,b/2a) <= 4970.52, TV1(eps_g,bM) <= 0.110252, TV1(|c|+eps_g,bM) <= 17.4424
+[TZ constants] Dl in [0.9362489182, 0.9362805982]; lambda in [0.9430919038, 0.9431173136]; x in [0.8861838076, 0.8862346272]
+  -Phi_lambda in [1.2557995, 1.2559449]; g = 19.698482; g' = alpha_lo = 18.698482; alpha_hi/alpha_lo = 1.000645791; Phi_D <= 1.007308938; b <= 0.064217035; |lambda*'| <= 0.81361543
+  |Dl'| <= L_D = 0.0342904 ; |lambda'| <= ell1 = 0.0265676 ; ||T||_TV <= T_tz = 1.1391864 (Lemma TZ1)
+[theta_B] through-zero priors: (1-q)[beta rho T_tz = 0.471009, rho|c|V12(a,b;1,0) = 0.0507214, rho V12(a,b;g~) = 0.00287383] -> 0.6827305
+  anchored priors: (1-q)[beta rho ||T|| = 0.39136, rho kappa |c| e1 = 0.0839155, rho kappa TV1 eps_g = 0.000755843] -> 0.63415752
+  q N_c = 0.15812641 ; theta_B = sup_{P in B} ||D(P)||_X <= 0.6827305   [Certified; S4, S5 closed in CLOSE45.md]
+[contraction] need eta <= (1 - theta_B) r: r_min = eta/(1-theta_B) = 1.2837666e-6 <= r = 2.720084e-6 : True
+[invariance] Nc2 = sup ||Pi_c''||/||P''|| <= 0.50123442 ; anchored constant term (1-q) rho^2 kappa c^2 e1(1,0) = 0.0007911
+  sup_{P in B} ||S(P)''|| <= max(through-zero 0.000831997, anchored 0.00144213) vs M = 0.002 ; ||Pihat''|| = 2.73126e-5 <= M : True
+  equivalently ||S(P)''|| <= theta_M M + C_0 with theta_M (tz) = 0.415998, theta_M (an) = 0.325515
+  smallest M (bisection, same engine envelopes) with S(B_M) in K_M: M_min <= 0.00117306
+[X2] theta2 = q Nc2 + (1-q) beta rho^2 max(T_an, T_tz) <= 0.31807065   [Certified, all priors]
+  C21 (anchored priors) <= 115.004 = (1-q) rho^2 [kappa (A2/a) TV2 A2 = 107.604, 2 beta TV1(G_P') = 7.21175, beta M TV1 = 0.188961]
+  weighted norm max(||h'||, c||h''||) with c = (theta_B - theta2)/C21 = 0.00317083: ||D(P)||_X2 <= theta_B = 0.6827305, ||(I - D(P))^{-1}||_X2 <= 3.1518945 on the anchored-prior part [through-zero C21 open]
+  Lemma 9 form (norm ||h'|| + mu ||h''||): mu = 1e-3 -> 3.68345 ; mu = 1e-4 -> 3.20505
+[defect X2] ||S(Pihat)''|| <= 0.000281037 ; ||delta''|| <= ||S(Pihat)''|| + ||Pihat''|| <= 0.000308349 ; ||delta'|| <= 4.073e-7
+[verdict] theta_B < 1: True ; contraction radius: True ; K_M invariance: True  ->  PASS
+  => S has a unique fixed point Pi* in B = {||P - Pihat||_X <= 2.72008e-6, ||P''|| <= 0.002}; ||Pi* - Pihat||_X <= 1.28377e-6 ; Pi* in W^{2,infty} with ||Pi*''|| <= 0.00117306   [Certified; BOUND4 Section 8 lemmas in LEMMAS.md, S4 and S5 in CLOSE45.md]
+total 1.0s

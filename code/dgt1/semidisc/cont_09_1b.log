@@ -1,0 +1,7 @@
+{"rho": 0.9, "a": 1.0, "f": 1.21, "q": 0.11433, "qs": 0.10101, "it": 120, "res": 9.912795584376966e-08, "Dmax": 0.707766707974512, "Dm0max": 0.7075951700783771, "slack": 0.23407165717844713, "bf_share_max": 0.0, "kinds": ["anchor_hi", "anchor_lo", "through_zero"], "secs": 299}
+{"rho": 0.9, "a": 1.0, "f": 1.5, "q": 0.13271, "qs": 0.10101, "it": 120, "res": 9.391019040183579e-08, "Dmax": 0.7751741296185329, "Dm0max": 0.7735612491486805, "slack": 0.1882362285330237, "bf_share_max": 0.0, "kinds": ["anchor_hi", "anchor_lo", "through_zero"], "secs": 315}
+{"rho": 0.9, "a": 1.0, "f": 2.0, "q": 0.16442, "qs": 0.10101, "it": 120, "res": 5.114848336540412e-08, "Dmax": 0.9618164839146008, "Dm0max": 0.9397786460983057, "slack": 0.04251587314361882, "bf_share_max": 0.0, "kinds": ["anchor_hi", "anchor_lo", "through_zero"], "secs": 360}
+{"rho": 0.9, "a": 1.0, "f": 3.0, "q": 0.22782587791007491, "error": "RuntimeError('band regime at node: a<4D(D-1), D=1.2266')"}
+{"rho": 0.9, "a": 1.0, "f": 4.5, "q": 0.3229377105850553, "error": "RuntimeError('band regime at node: a<4D(D-1), D=1.6251')"}
+{"rho": 0.9, "a": 1.0, "f": 6.5, "q": 0.44975348748502925, "error": "RuntimeError('band regime at node: a<4D(D-1), D=1.4516')"}
+{"rho": 0.9, "a": 1.0, "f": 9.0, "q": 0.6082732086099966, "error": "RuntimeError('band regime at node: a<4D(D-1), D=2.0538')"}

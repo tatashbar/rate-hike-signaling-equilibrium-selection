@@ -1,0 +1,14 @@
+(1) root check (1+a)u^2-(2D+a)u+D^2 at u_+ : 0
+(1) 1-u_+ - 2(1-D)^2/(2(1-D)+a+S) = 0
+    num: 1.1102230246251565e-16
+    num: 0.0
+    num: -1.1102230246251565e-16
+    num: 0.0
+    num: 1.1102230246251565e-16
+(2) phi' - 2a/(S E) = 0
+(3) 2phi'-(1-y)phi'' - 2a Z/(S^3 E^2) = 0
+(4) G0'' - (kappa/s)[(D-s)phi''-2phi'] = 0
+(5) 1-x-K1 - rho(1-x+sigma kappa) = 0
+(5) 1/q* - 1/q_low = beta*rho*s/((s - 1)*(beta*rho - 1)) (positive, so q* < q_low)
+(6) G(q,1) - [psi*(1-x)(1-q rho)-q kappa(1+sigma rho psi*)] = 0
+(6) G(q*,1) = 0

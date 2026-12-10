@@ -1,0 +1,42 @@
+N = (D-u)^2 - a u(1-u): 0
+K = V - a: 0   K - N = -a u: 0
+N(uF) - aD(D-1)/(1+a): 0
+K(uF) - a(D(D-2)-a)/(1+a): 0
+K(1) - ((D-1)^2-a): 0
+N(D/(2D-1))(2D-1)^2/D - (D-1)(4D(D-1)-a): 0
+r'-C - D(D-u)/E: 0
+r'-B + aD(1-u)/E: 0
+z u' = r' - (C+u) = N/E: 0
+full-pool min at z=M minus aM^2[(D-1)^2/(1+a)-1]: 0
+
+Theorem 5: closed form vs quadrature of d ln z/du = E/N
+  D=1.1579 a=1.0: u-=0.6994 u+=0.9585 D/(2D-1)=0.8800  max|closed-int|=1.3e-14  Phi(1)=0.8574
+  D=1.089 a=10.0: u-=0.1079 u+=0.9992 D/(2D-1)=0.9244  max|closed-int|=1.1e-15  Phi(1)=0.9853
+  D=1.3 a=2.0: u-=0.6103 u+=0.9230 D/(2D-1)=0.8125  max|closed-int|=5.6e-16  Phi(1)=0.8927
+  D=1.05 a=0.5: u-=0.7397 u+=0.9936 D/(2D-1)=0.9545  max|closed-int|=1.4e-14  Phi(1)=0.8639
+  Phi(1) over D in [1.01,1.6], a in [4D(D-1),100]: min 0.743 max 1.000
+
+Theorem 5 profile, brute force (max gain from mimicry / from off-path rates; should be <= ~0):
+  D=1.1579 a=1.0 C=0.0: increasing=True on-path gain 0.0e+00 off-path gain 0.0e+00 r'(0)~0.9585 vs c+=0.9585  backfire for 0<z<0.857 (Phi(1)=0.857)
+    C=0 D1 survivor is the end type at every tested off-path rate: True
+  D=1.1579 a=1.0 C=0.205: increasing=True on-path gain 0.0e+00 off-path gain 0.0e+00 r'(0)~1.1635 vs c+=1.1635  backfire for 0<z<0.857 (Phi(1)=0.857)
+  D=1.089 a=10.0 C=0.3: increasing=True on-path gain 0.0e+00 off-path gain 0.0e+00 r'(0)~1.2992 vs c+=1.2992  backfire for 0<z<0.985 (Phi(1)=0.985)
+
+Theorem 6: z1/M formula vs quadrature
+  D=1.4 a=0.5: u1=0.7210 z1/M formula=0.3441720158 quad=0.3441720158  (D-1)^2=0.160 -> tails backfire near band: True
+  D=1.8 a=0.5: u1=1.0962 z1/M formula=0.7396545216 quad=0.7396545216  (D-1)^2=0.640 -> tails backfire near band: False
+  D=1.4 a=1.5: u1=0.4106 z1/M formula=0.0376364224 quad=0.0376364224  (D-1)^2=0.160 -> tails backfire near band: True
+  D=2.2 a=1.0: u1=1.2258 z1/M formula=0.8907642580 quad=0.8907642580  (D-1)^2=1.440 -> tails backfire near band: False
+
+Theorem 6 profile, brute force (C=0 gap belief z1; C>0 gap belief z1 as in the note):
+  D=1.4 a=0.5 C=0.0: z1=0.3442 on-path gain 1.4e-17 off-path gain 0.0e+00. C=0 gap D1 survivor = +-z1: True
+    inflation just above z1: +0.2338 (in band: 0) -> discrete exit from band raises inflation by (D-u1)z1 = +0.2337
+  D=1.8 a=0.5 C=0.0: z1=0.7397 on-path gain 0.0e+00 off-path gain 0.0e+00. C=0 gap D1 survivor = +-z1: True
+    inflation just above z1: +0.5205 (in band: 0) -> discrete exit from band raises inflation by (D-u1)z1 = +0.5206
+  D=1.4 a=0.5 C=0.2: z1=0.3442 on-path gain 0.0e+00 off-path gain 0.0e+00.
+    inflation just above z1: +0.2338 (in band: 0) -> discrete exit from band raises inflation by (D-u1)z1 = +0.2337
+
+Theorem 7: complete pool at r=0, belief +-M off path
+  D=2.5 a=1.0 C=0.0 (D(D-2)=1.250): best gain under belief M for all r: -1.25e-01
+  D=2.5 a=1.25 C=0.3 (D(D-2)=1.250): best gain under belief M for all r: -1.00e-06
+  D=2.5 a=1.3 C=0.0 (D(D-2)=1.250): best gain under belief M for all r: +2.83e-02

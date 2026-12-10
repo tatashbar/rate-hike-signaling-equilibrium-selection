@@ -1,0 +1,30 @@
+hp_qm: D_M = 9/10, psi_M = 5/198, k = 5/4 (k Pbar = 1: switch prior at Pbar), R = lambda*(D_M) = 0.915475947423
+[base] psi_c = 0.1201388889, psi_u = beta rho R psi_M = 0.01144344934, psi_c - psi_u = 0.1086954395 ; q_M = (psi_M - psi_u)/(psi_c - psi_u) = 0.12704374689 (= G0/(G0-G1))
+[defect] S_q(Pi_M) - Pi_M = (q - q_M)(psi_c - psi_u) p exactly: eta(q) = 0.1086954395 (q - q_M), ||delta''|| = 0  [Proved]
+[through-zero rows on B_M(r, M)]  theta_tz(q) = q N_c + (1-q) N_tzU ; N_c <= 0.9599377 (P- and q-free, l4_b2_cert)
+  r         M        band x_lo     g            N_tzU        theta_tz(q_M) S2_tz(q_M)  
+  1e-7      1e-3     0.83095132    14.0343      0.59359137   0.64013338   0.000359881 
+  1e-7      1e-2     0.83095132    14.0343      0.62901679   0.67105822   0.00365141  
+  1e-6      1e-3     0.83094615    14.0336      0.59359981   0.64014075   0.000359891 
+  1e-6      1e-2     0.83094615    14.0336      0.62902989   0.67106966   0.00365152  
+  1e-5      1e-3     0.83089449    14.0269      0.59368426   0.64021447   0.000359996 
+  1e-5      1e-2     0.83089449    14.0269      0.62916094   0.67118406   0.00365263  
+  1e-4      1e-3     0.83037816    13.9593      0.59453373   0.64095602   0.000361058 
+  1e-4      1e-2     0.83037816    13.9593      0.63047988   0.67233544   0.00366379  
+  1e-3      1e-3     0.8252409     13.3112      0.60354906   0.64882601   0.000372608 
+  1e-3      1e-2     0.8252409     13.3112      0.64455279   0.68462047   0.00378519  
+  (H1.md: theta_B <= 0.73702 at the point Pi_M itself, by the constant-gamma kernel bound; the through-zero row above is the TZ1' bound, uniform on the ball)
+[anchored priors in B_M] Delta_{Pi_M,p}(-1) = -(1 - D_M)(1 + k p) <= 0 for |p| <= Pbar, and |Delta_{P,p} - Delta_{Pi_M,p}| <= a r, so an anchored prior of P in B_M has A0 in (0, a r] = (0, 7.92 r]: only the sliver / switch-layer regime.
+[epsilon IF anchored rows <= through-zero rows]  eps(r) = max eps with theta(q_M+eps) r + (psi_c - psi_u) eps <= r and S2(q_M + eps) <= M  [conditional; NOT certified]:
+  r = 1e-7   M = 1e-3   eps = 3.311e-7  (S2 test True ; NL cap r < r_NL = 0.379 psi_M = 0.009571: True)
+  r = 1e-7   M = 1e-2   eps = 3.026e-7  (S2 test True ; NL cap r < r_NL = 0.379 psi_M = 0.009571: True)
+  r = 1e-6   M = 1e-3   eps = 3.311e-6  (S2 test True ; NL cap r < r_NL = 0.379 psi_M = 0.009571: True)
+  r = 1e-6   M = 1e-2   eps = 3.026e-6  (S2 test True ; NL cap r < r_NL = 0.379 psi_M = 0.009571: True)
+  r = 1e-5   M = 1e-3   eps = 3.31e-5  (S2 test True ; NL cap r < r_NL = 0.379 psi_M = 0.009571: True)
+  r = 1e-5   M = 1e-2   eps = 3.025e-5  (S2 test True ; NL cap r < r_NL = 0.379 psi_M = 0.009571: True)
+  r = 1e-4   M = 1e-3   eps = 0.0003302  (S2 test True ; NL cap r < r_NL = 0.379 psi_M = 0.009571: True)
+  r = 1e-4   M = 1e-2   eps = 0.0003014  (S2 test True ; NL cap r < r_NL = 0.379 psi_M = 0.009571: True)
+  r = 1e-3   M = 1e-3   eps = 0.00322  (S2 test True ; NL cap r < r_NL = 0.379 psi_M = 0.009571: True)
+  r = 1e-3   M = 1e-2   eps = 0.002893  (S2 test True ; NL cap r < r_NL = 0.379 psi_M = 0.009571: True)
+[what is still needed] the anchored rows on B_M: sup over A0 in (0, a r] and Dl in [D_M - b r, D_M + b r] of the engine bounds TV0, TV1, TV2 (BOUND3 Prop. 4 + CLOSE45 Prop. S, which assume a band near D_L = 0.936: profile tables, lstar = 0.932 in l5_sliver.layer_constants), and a reference for Lemma REF: on Pi_M the set of anchored priors is EMPTY (d0max = k Pbar - 1 = 0), so the shifted linear reference of LEMMAS REF must be replaced by virtual priors p' > Pbar of the linear field (BOUND2-type data N_1ref, N_2, N_3 at D_M); l4_b2_core.Calib asserts d0max > 0 and cannot be used as is.
+[verdict] base point and defect [Proved]; through-zero half [Certified]; anchored half [Open] ; 1s

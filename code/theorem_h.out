@@ -1,0 +1,9 @@
+paper thresholds, odd: eps .05, eta .01, alpha 1.2, Z2 20 KB=3.758, theta=0.2755, Kc=7.605, Y0=3.612e-05, disc=0.5139, r in [5.01e-05, 0.00948]
+float values, odd (eps .019, eta .0027, alpha 1.124, Z2 10) KB=3.658, theta=0.09712, Kc=5.661, Y0=2.689e-05, disc=0.8122, r in [2.98e-05, 0.0319]
+full space, eps .019, eta .01, alpha 1.2, Z2 20 KB=20.18, theta=0.4791, Kc=48.4, Y0=0.0002299, disc=-0.1737, DOES NOT CLOSE
+largest eps closing at eta .01, alpha 1.2, Z2 20: odd 0.1315, full 0.0163
+paper radius r = 0.0006: in closing interval: True; X radius = r/w = 2.40e-03
+(G3b) Pi: 1e-4 + Ls r + L1 sPi + 1e-3 = 0.0383 < sPi = 0.039
+(G3b) X : 1e-3 + Ls r + L1 sX + 1e-2 = 0.4170 < sX = 0.5
+Pi* slopes in [0.06951, 0.14754] inside (0, psi*=0.2020)
+(X+sigma Pi)_N slope >= 0.656 > s_X + sigma s_Pi = 0.539

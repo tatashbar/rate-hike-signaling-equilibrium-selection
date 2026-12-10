@@ -1,0 +1,26 @@
+c21_tz f=0.6: q=35912317/195636363 psi_hat=30771950/780939059 D_L=0.956038964367 ; B: r = 1/100000 (slope radius about Pihat), M = 1/200 ; theta_X = sup_B ||D(P)||_X <= 0.7437664
+[switch] m0 = k p on Pi_L, k = (D_L - s)/(s(1 - D_L)) = 4.4368542 ; through-zero <=> |m0| <= 1 <=> |p| <= p_s = 1/k = 0.22538491 scaled (0.45076983 paper)
+  for P in the ball (anchor-value shift |A0_P - c_L d0| <= a delta): p_s(P) in [0.22495755, 0.22581228] scaled ; on the through-zero set 1 - |m0| takes every value in (0, 1]: inf edge distance = 0 (attained in the limit p -> p_s)
+[base point] Pihat is a C^2 cubic spline (exact: jumps of Pihat'' at the 79 interior knots = 0): M2 = ||Pihat''|| = 0.00014852722, M3 = ||Pihat'''|| = 0.00066411352 (scaled)
+  C_W <= 6.927361298 (b4_cw), C3_int <= 291.6124745 (c21_w3), edge constants 2/3 and 4/7
+[band] delta_tz = 1.05248e-5: Dl in [0.955997286, 0.9560806428], x in [0.9188467067, 0.9189889578], B_lo = 1.1759757, g = 26.725073, g' = 25.725073, Phi_D <= 1.003583763
+[TZ3] L1 = |Dl'| <= 0.00254653 ; L2 = |Dl''| <= 0.107198 ; ell1 = |lambda'| <= 0.00209498 ; ell2 = |lambda''| <= 0.0851457 ; T_tz (TZ1') = 1.047837
+  G_h : m = 3.39359, m' = 0.590889 (per ||h'||) ; m' = 14.105 (per ||h''||) ; G_P': m = 0.00119708, m' = 0.0366143 ; mu_hP' (bounded) <= 0.460741 + 4.68021 ||h''||
+  |D^3V[G_h,G_P',G_P']| <= 0.573036 ||h'|| + 3.66314 ||h''|| ; |D^2V[G_h',G_P']| <= 0.0187803 ||h'|| + 1.32275 ||h''|| ; |D^2V[G_h,G_P'']| <= 0.0250349 ||h'||
+  through-zero row: (1-q) kappa rho^2 [D3 = 0.0116961, 2 D2(h',P') = 0.000766645, D2(h,P'') = 0.000510983] -> C21_tz <= 0.012973761 ; theta2_tz = q Nc2 0.0920099 + (1-q)[beta rho^2 T_tz 0.211734 + kappa rho^2 (D3 0.0747678 + 2 D2 0.0539969)] <= 0.4325082
+[anchored] 64 cells (LOC radii, F95.md); worst C21 cell [5.063e-12, 7.594e-12]: (1-q) rho^2 [kappa (A2/a) TV2 A2 = 260.324, 2 beta TV1(A2,bM) = 12.5141 (envelope inclusion), beta M TV1 = 0.635001] -> C21_an <= 273.47346 ; max T_an <= 0.96951711 ; theta2_an <= 0.28791759
+[X2] all priors: ||(D h)''|| <= theta2 ||h''|| + C21 ||h'|| with theta2 = max(an 0.28791759, tz 0.4325082) <= 0.4325082, C21 = max(an 273.47346, tz 0.012973761) <= 273.47346
+  weighted norm |h|_c = max(||h'||, c ||h''||), c = 0.00113817: ||D(P)||_X2 <= 0.7437664, ||(I - D(P))^{-1}||_X2 <= 3.9026888  [all priors; PASS]
+  Lemma 9 form (norm ||h'|| + mu ||h''||): mu = 1e-3 -> 5.78339 ; mu = 1e-4 -> 4.09076 ; mu = 1e-5 -> 3.9215
+[NK in X2] (||delta''|| <= 0.00475921: f=0.4 from l5_b4_x2, else crude sup_B ||S(P)''|| + ||Pihat''||) defect |S(Pihat) - Pihat|_c <= max(eta 2.1216e-6, c ||delta''|| 5.41677e-6) = 5.41677e-6 ; Newton-Kantorovich in X2 would close with any Lipschitz constant L_X2 of D on an X2-ball with 2 K^2 |delta|_c L_X2 <= 1, i.e. L_X2 <= 6060.41 (L_X2 open)
+[robustness] through-zero row on B3(M2, M3) = {P in B : ||P''|| <= M2, ||P'''|| <= M3}:
+  Pihat            M2 = 0.000148527, M3 = 0.000664114: L2 = 0.107198, theta2_tz <= 0.432508, C21_tz <= 0.0129738 ; all priors: c = 0.00113817, ||(I-D)^-1||_X2 <= 3.9026888
+  M3 x10           M2 = 0.000148527, M3 = 0.00664114: L2 = 0.107198, theta2_tz <= 0.432508, C21_tz <= 0.0357004 ; all priors: c = 0.00113817, ||(I-D)^-1||_X2 <= 3.9026888
+  M3 x100          M2 = 0.000148527, M3 = 0.0664114: L2 = 0.107198, theta2_tz <= 0.432508, C21_tz <= 0.262966 ; all priors: c = 0.00113817, ||(I-D)^-1||_X2 <= 3.9026888
+  M2 = M of B      M2 = 0.005, M3 = 0.000664114: L2 = 3.6087, theta2_tz <= 0.436054, C21_tz <= 0.369844 ; all priors: c = 0.0011252, ||(I-D)^-1||_X2 <= 3.9026888
+  M2 = M, M3 x100  M2 = 0.005, M3 = 0.0664114: L2 = 3.6087, theta2_tz <= 0.436054, C21_tz <= 0.623454 ; all priors: c = 0.0011252, ||(I-D)^-1||_X2 <= 3.9026888
+  M2 = M, M3 = 1   M2 = 0.005, M3 = 1.0: L2 = 3.6087, theta2_tz <= 0.436054, C21_tz <= 4.22464 ; all priors: c = 0.0011252, ||(I-D)^-1||_X2 <= 3.9026888
+  largest M3 with theta2_tz < theta_X at M2 = ||Pihat''||: M3 >= 10.0 (scan cap 10; = 15057.7 x ||Pihat'''||), where C21_tz <= 38.6238
+  largest M3 with theta2_tz < theta_X at M2 = M of B: M3 >= 10.0 (scan cap 10; = 15057.7 x ||Pihat'''||), where C21_tz <= 39.2391
+[verdict] theta_X < 1: True ; theta2 < 1: True ; C21 finite on all priors ->  PASS
+total 1.0s

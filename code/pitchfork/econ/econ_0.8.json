@@ -1,0 +1,52 @@
+[
+ {
+  "f": 0.8,
+  "odd": {
+   "branch": "odd",
+   "r": 3e-12,
+   "specrad_DT_float": 1.0637720595550981,
+   "specrad_DT_bound": null,
+   "D3_i_sup_slope_over_psi": 0.866514656445296,
+   "D3_ii_inf_slope_over_psi": 0.8545003818969672,
+   "D3iii_cells": 0.10087743084190304,
+   "D3iii_fine": 0.10354774453820859,
+   "z_min": 1.036532616415176,
+   "D3_holds_cells": true,
+   "D3_holds_fine": true,
+   "Pi_at_0": 0.0,
+   "X_at_0": 0.0,
+   "mean_Pi": 0.00013728551365694333,
+   "mean_X": 0.0006937737424466593,
+   "sd_Pi": 0.05818856803280728,
+   "sd_X": 0.293944116112796,
+   "mean_Pi2_plus_X2": 0.08978955301635948,
+   "P_Pi_pos": 0.50113,
+   "slope_lo": 0.1726263397771653,
+   "slope_hi": 0.1750534659485444
+  },
+  "nonodd": {
+   "branch": "nonodd (Pi(0)>0)",
+   "r": 3e-12,
+   "specrad_DT_float": 0.9123364072990324,
+   "specrad_DT_bound": 0.9124749022060443,
+   "D3_i_sup_slope_over_psi": 0.8123231709990327,
+   "D3_ii_inf_slope_over_psi": 0.788966521529468,
+   "D3iii_cells": 0.0934026814473944,
+   "D3iii_fine": 0.09586820183005149,
+   "z_min": 0.9596353212054081,
+   "D3_holds_cells": true,
+   "D3_holds_fine": true,
+   "Pi_at_0": 0.1904004685127361,
+   "X_at_0": 0.0200241416884728,
+   "mean_Pi": 0.1903951193183814,
+   "mean_X": 0.019671691911686277,
+   "sd_Pi": 0.053711057237965404,
+   "sd_X": 0.2712281249941152,
+   "mean_Pi2_plus_X2": 0.11308685038037236,
+   "P_Pi_pos": 1.0,
+   "slope_lo": 0.1593871760665594,
+   "slope_hi": 0.16410569111091547
+  },
+  "nonodd_certified": true
+ }
+]

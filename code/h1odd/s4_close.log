@@ -1,0 +1,9 @@
+{"KN_odd_float": 3.548688954875355, "KN_full_float": 14.181386692634803, "KN_odd_cert": 3.6219599644609035, "eps_odd": 0.018994670613170464, "eps_full": 0.01899593961518617, "alpha_odd_PJ0": 1.1237679921496269, "alpha_full_PJ0": 1.1239377484464859, "eta_odd": 0.00268977191755678, "eta_full": 0.0029176439011421263}
+full certified 16.79       Z2=10  eps_max=0.0200 | eps_odd=0.0190: closes=True theta=0.479 Kc=48.39 margin=1.05 | eps=0.019: closes=True theta=0.479 r=(0.0006197075213662599, 0.0015329812326717437)
+full certified 16.79       Z2=20  eps_max=0.0163 | eps_odd=0.0190: closes=False theta=0.479 Kc=48.39 margin=0.86 | eps=0.019: closes=False theta=0.479 r=None
+full float 14.1814         Z2=10  eps_max=0.0264 | eps_odd=0.0190: closes=True theta=0.396 Kc=34.47 margin=1.39 | eps=0.019: closes=True theta=0.396 r=(0.0002959920318994926, 0.003209545858053984)
+full float 14.1814         Z2=20  eps_max=0.0223 | eps_odd=0.0190: closes=True theta=0.396 Kc=34.47 margin=1.17 | eps=0.019: closes=True theta=0.396 r=(0.00033504378159333106, 0.0014177251633834074)
+odd float 3.5487           Z2=10  eps_max=0.1422 | eps_odd=0.0190: closes=True theta=0.103 Kc=6.04 margin=7.49 | eps=0.019: closes=True theta=0.103 r=(3.1994395108941176e-05, 0.0296927007610326)
+odd float 3.5487           Z2=20  eps_max=0.1342 | eps_odd=0.0190: closes=True theta=0.103 Kc=6.04 margin=7.07 | eps=0.019: closes=True theta=0.103 r=(3.2028981502117434e-05, 0.014830318596568652)
+odd certified 3.6220       Z2=10  eps_max=0.1394 | eps_odd=0.0190: closes=True theta=0.105 Kc=6.15 margin=7.34 | eps=0.019: closes=True theta=0.105 r=(3.268559729428797e-05, 0.029064789345796316)
+odd certified 3.6220       Z2=20  eps_max=0.1315 | eps_odd=0.0190: closes=True theta=0.105 Kc=6.15 margin=6.92 | eps=0.019: closes=True theta=0.105 r=(3.272247929294089e-05, 0.01451601499225236)

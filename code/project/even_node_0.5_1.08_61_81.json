@@ -1,0 +1,20 @@
+{
+ "mode": "node",
+ "grid": "61/81",
+ "rho": 0.5,
+ "f": 1.08,
+ "even_float": 1.1366089086368794,
+ "krawczyk_ok": true,
+ "oddness_certified": true,
+ "certified": true,
+ "lower_bound": 1.1366081774635373,
+ "detail": {
+  "la": 1.1366081774635373,
+  "lb": 1.6366089086368794,
+  "sign_a": -1,
+  "sign_b": 1,
+  "cw_a": 0.9999575746848938,
+  "cw_b": 1.468860883109286e-06,
+  "ok": true
+ }
+}

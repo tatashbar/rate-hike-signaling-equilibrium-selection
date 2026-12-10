@@ -1,0 +1,33 @@
+{
+ "mode": "batch",
+ "grid": "32/40",
+ "rho": 0.5,
+ "f": 0.7,
+ "r": 1e-10,
+ "frozen_at": "Newton starting point (as cert_all.py)",
+ "kinds": "lllllllllllltttttttthhhhhhhhhhhh",
+ "krawczyk_ok": true,
+ "kraw_lhs_max": 4.2579670395823145e-11,
+ "centre_odd_dev": 1.1379786002407857e-15,
+ "oddness_certified": true,
+ "sym_nodes": true,
+ "sym_Wbar": true,
+ "sym_kinds": true,
+ "sym_counts": true,
+ "n_frozen_counts": 8,
+ "impl_equiv_test_max": 4.440892098500626e-16,
+ "max_width_DT": 0.00667153312811589,
+ "odd_float": 0.619639355752259,
+ "odd_bound": 0.621632268899633,
+ "odd_k": 512,
+ "even_float": 1.038148067122753,
+ "even_bound": 1.0454334699566845,
+ "even_k": 512,
+ "even_eig": {
+  "ok": false,
+  "why": "Krawczyk failed up to rad 8e-02",
+  "lam_mid": 1.038148067122753,
+  "last_ratio": 1.2253658977303534
+ },
+ "secs": 29.730610609054565
+}

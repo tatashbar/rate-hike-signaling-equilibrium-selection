@@ -1,0 +1,49 @@
+below certified boxes 40 min margin 3.720e-03 t=56s
+above certified boxes 40 min margin 3.102e-03 t=110s
+{
+ "rise_pi_over_kappa": [
+  0.00032125709539007526,
+  0.00032125709539007526
+ ],
+ "monotone_w": true,
+ "wb_above_kz2": true,
+ "branch_steps": 705,
+ "w_hi": [
+  0.9835620433741811,
+  0.9837314617643763
+ ],
+ "w_hi_minus_k": 0.0375620433741811,
+ "branch_time_s": 0.3,
+ "gaps": [
+  {
+   "gap": "below",
+   "certified": true,
+   "r_boxes": 40,
+   "min_margin": 0.0037199829972963797
+  },
+  {
+   "gap": "above",
+   "certified": true,
+   "r_boxes": 40,
+   "min_margin": 0.003102197182803602
+  }
+ ],
+ "rise_model_units_pi_over_kappa": [
+  0.0006425141907801505,
+  0.0006425141907801505
+ ],
+ "rm_rp_rb": [
+  [
+   0.5058917172668096,
+   0.5058917172668096
+  ],
+  [
+   0.524879464910756,
+   0.524879464910756
+  ],
+  [
+   0.5660965710999545,
+   0.5660965710999545
+  ]
+ ]
+}

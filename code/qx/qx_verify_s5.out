@@ -1,0 +1,4 @@
+engine #2 [93809579/100000000, 93950289/100000000]: recomputed, identical to stored: True [151s]
+ball 31 (D = 187735731/200000000): recomputed ok True, theta 0.819283, lhs 2.987081e-05 <= r 3/100000; identical to stored: True  [182s]
+ball 32 (D = 93874111/100000000): recomputed ok True, theta 0.819417, lhs 2.987284e-05 <= r 3/100000; identical to stored: True  [213s]
+[verdict] s5 balls [31, 32] re-certified and identical: True

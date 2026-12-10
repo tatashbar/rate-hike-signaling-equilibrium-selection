@@ -1,0 +1,4 @@
+K1=0 at rho = 0.732915631238698219335599792662
+s=0.5 rho=0.9 a=1.0: q*=0.1010 q_ell=0.5795; first q on a 1/200 grid above q_ell with a zero D<s: None
+s=0.5 rho=0.8 a=1.0: q*=0.2003 q_ell=0.8442; first q on a 1/200 grid above q_ell with a zero D<s: None
+s=0.8 rho=0.9 a=1.0: q*=0.0291 q_ell=0.5795; first q on a 1/200 grid above q_ell with a zero D<s: None

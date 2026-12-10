@@ -1,0 +1,19 @@
+hp_lip f=0.6: q_N = 35912317/195636363, psi_hat = 30771950/780939059 ; B: r = 1/100000, M = 1/200 (LOC radii, F95.md) ; B3: ||P'''|| <= M3 = 10.0 ; ||Pihat'''|| = 0.000664114
+[repro] theta_B = max(tz 0.67713517, an 0.7437663) <= 0.7437663 (printed 0.7437664) ; sup||S''|| <= max(tz 0.00217354, an 0.00461067) (printed 0.00217355, 0.00461068)
+[X2] on B3(M2 = M, M3): theta2 = max(tz 0.43605436, an 0.28791759) <= 0.43605436 ; C21 = max(tz 39.239132, an 273.47346) <= 273.47346 ; c = (theta_B - theta2)/C21 >= 0.0011251986
+  TZ3 on the band (M2 = M, M3): L1 = 0.0857261, L2 = 7.07143, ell1 = 0.0705252, ell2 = 5.6387, T_tz = 1.0508698
+  X2 contraction factor of S on B3 (mean value in X: Theorem MV; in the second derivative: theta2 ||g''|| + C21 ||g'||): |S(P1) - S(P0)|_c <= 0.7437663 |P1 - P0|_c ; ||(I - D(P))^{-1}||_{X2} <= 3.9026873
+[Lambda] through-zero (TZ3 on B3): Lambda_tz <= 876.81101 ||h'|| ||g'|| + 5.4871269 (||h'|| ||g''|| + ||h''|| ||g'||) + 0.0 ||h''|| ||g''||
+  anchored (BOUND3 Thm 5 form, engine sups std (a, b)): Lambda_an <= rho [kappa A2 TV2 + 2 beta TV1] ||h'|| ||g'|| <= 13565.974 ||h'|| ||g'||
+  => for P0, P1 in B3, h in X2: ||(D(P1) - D(P0)) h||_X <= (1-q)[13565.974 ||h'|| ||g'|| + 5.4871269 (||h'|| ||g''|| + ||h''|| ||g'||)]
+  => P -> D(P) is Lipschitz from (B3, |.|_c) to L(X2, X): L21 = (1-q) max(a11 + 2 a12/c, Lambda_an) <= 11075.713
+[Frechet] ||S(P+g) - S(P) - D(P) g||_X <= 5537.8567 ||g'||^2 + 4.4798732 ||g'|| ||g''||  <= (L21/2) |g|_c^2 = 5537.8567 |g|_c^2
+  interpolation (Landau on [-Pbar, Pbar], ||g'''|| <= 2 M3): ||g''|| <= 2 sqrt(2 M3 ||g'||) + (4/Pbar) ||g'||, so ||S(P+g) - S(P) - D(P) g||_X <= 40.069204 ||g||_X^{3/2} + 5560.256 ||g||_X^2  (P, P+g in B3)
+  and ||(D(P1) - D(P0)) h||_X <= [40.069204 ||g||_X^{1/2} + 11102.593 ||g||_X] max(||h'||, ||h''||): D is 1/2-Hoelder (B3, X) -> L(X2, X)
+[K3] sup_{B3} ||S(P)'''|| <= q Nc3 M + (1-q) max(K3_tz, K3_an) = 0.00169321 + (1-q) max(3.22955, 9.10767) <= 7.4375 vs M3 = 10.0 : True
+  Nc3 = [(1+beta+sigma kappa) rho^2 + beta rho^5] ||f_e'||_1 <= 1.84479 (||f_e'||_1 = 2 f_e(0) = 10/3)
+  smallest certified invariant level (bisection): K3(M3*) <= M3* for M3* = 7.16033 ; hence ||Pi*'''|| <= 7.16033
+[X2 ball] |S(Pihat) - Pihat|_c <= max(eta 2.1216e-6, c ||delta''|| 3.47453e-6) = 3.47453e-6 (||delta''|| <= 0.00308793) ; r2 = d/(1 - theta_B) <= 1.356e-5 ; r2 <= r: False ; ||Pihat''|| + r2/c = 0.0121997 <= M: False  -> FAIL
+  (fails: the X2 ball must sit inside B, i.e. r2 <= min(r, c (M - ||Pihat''||)) = 5.45887e-6, but d/(1-theta_B) >= eta/(1-theta_B) = 8.27994e-6)
+[NK in X2] classical NK needs a Lipschitz bound of P -> D(P) in L(X2, X2); at through-zero priors the variation of (D h)'' contains D^4 V and second-derivative envelopes of G_g and of the h-slots (h''' enters) (loss of one derivative), so L(X2,X2) Lipschitz is [Open]; the X2 contraction above gives the existence-uniqueness that NK would give.
+[verdict] theta_B < 1, theta2 < theta_B, K3 <= M3: True -> S is a |.|_c contraction of B3 into itself; Pi* in B3(M3* = 7.16033); (H1') constants certified ; X2 ball: FAIL ; 1s

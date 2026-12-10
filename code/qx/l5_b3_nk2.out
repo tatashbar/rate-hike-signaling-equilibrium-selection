@@ -1,0 +1,14 @@
+inputs (rigorous chain): theta <= 0.5964902 (l4_b2_cert), eta <= 4.072e-7, slopes in [0.03440901, 0.03441157], psi_hat = 29937281/870009490 (l4_b1_run) -> eps0 <= 1.279915e-6
+L_anch: A0 >= 1e-12 (l4_b3_anch) <= 5424.7279 ; sliver 0 < A0 <= 1e-12 (l5_sliver: TV1 <= 459.27762, TV2 <= 354389.7) <= 5424.728
+====================================================================================================
+f = 0.4:  theta_L <= 0.5964902, K_L <= 2.478255, eps0 <= 1.279915e-6, eta <= 4.072e-7 ; certified L_anch <= 5425.0 on B_rb(Pi_L), rb = 2e-05
+  NK passes iff L < L_max = 63665.77 ; transfer iff L < 315262.9
+  (a) ||(I - D(Pihat))^{-1}||_X <= Khat = K_L / (1 - K_L L eps0) = 2.521647   [Certified given (TZ); S1-S7 hold, CLOSE45.md]
+  (b) NK1 at L = L_anch: Y = 1.009145e-6, Z1 = 0.01720786, Z2 = 13444.53 ; p(r) < 0 for r in (r-, r+) = (1.041658e-6, 7.205811e-5)
+      NK2 (A = (I - D(Pihat))^{-1}): (r-, r+) = (1.041658e-6, 7.205811e-5)
+      admissible r: r- < r < min(r+, rb - eps0, caps) = min(7.205811e-5, 1.872008e-5, 0.0130509) = 1.872008e-05  ->  OK
+      => unique fixed point Pi* of S in B_r(Pihat) for every such r; ||Pi* - Pihat||_X <= r- = 1.041658e-6 = 2.062483e-5 psi_s ; ||Pi* - Pi_L||_X <= 2.321573e-6
+      NL on the ball: 0 < Pi' < psi_s and G' > 0 hold on B_rhi(Pihat) (caps 0.0130509)
+      (C) S is a contraction on B_r(Pihat) for r in (1.041658e-6, 7.205811e-5) with factor theta_L + L(eps0 + r) < 1
+  hypothesis (TZ) needed: the through-zero/switch-layer part L_tz of the Lipschitz constant on B_rb(Pi_L) satisfies L_tz < 63665.77 (numerical estimate of the whole L: about 11, b3_num)
+====================================================================================================

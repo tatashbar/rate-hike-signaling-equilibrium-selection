@@ -1,0 +1,46 @@
+NOTE: the last block of this log (f9_x2.py 0.52, PASS with the cap 0.005) was made with a program that had an error; it is wrong and is superseded by f9_x2_0.52_M0.005.out, where the invariance test fails. The earlier blocks are valid as run.
+Wed Dec  9 23:16:49 UTC 2026
+== f9_solve.py 0.52
+Nh=41 Nm=801 f=0.52 q=0.176030286069304 iters=5 res(nodes)=2.44e-12 res(mid)=2.09e-11  (18s)
+-- 26 s
+== f9_psi.py 0.52 2e-5
+   A0 9.673e-03  TV1(a,b) 359.5  TV2(1,b/a) 4150.6
+   A0 2.078e-02  TV1(a,b) 326.2  TV2(1,b/a) 3245.7
+   A0 4.465e-02  TV1(a,b) 274.37  TV2(1,b/a) 2175.6
+   A0 9.593e-02  TV1(a,b) 214.12  TV2(1,b/a) 1300.1
+chosen psi_hat = 12114189/324175454 = 0.0373692358583 (objective 0.1611; midpoint 0.0373644685603 gives see scan); global E0 = 9.7855e-06
+total 135s
+-- 137 s
+== f9_wrap.py l4_b1_run.py 0.52 160 8000
+      cell [1.5500, 1.5600] an: delta' in [-9.970e-07,  8.064e-07]
+
+(c) SUP NORM: sup_{|p| <= 8/5} |delta(p)| <= 3.7717e-08   (nodes alone: 2.8075e-08)
+    in scaled units (RESULT.md, z in [-1,1]): sup |delta| <= 1.8859e-08; slope norm unchanged
+
+runtime 1278.3s
+-- 1286 s
+== f9_wrap.py l4_b2_cert.py 0.52
+  N_c = sup_p int|(1+b+sk) rho f_{rho e} - b rho^2 f_{rho^2 e + rho e'}| <= 0.95993769 (crude L_c = 1.292500)  [1.8s]
+
+[assembly] q_N N_c = 0.16897811; (1-q_N) max(N_tz, N_an) = 0.44495717
+  theta(Pi_L) <= 0.61393528  =>  ||(I - D(Pi_L))^{-1}||_slope <= 1/(1-theta) = 2.590239
+  (anchored side alone would give 0.61393528; through-zero side alone 0.60836175)
+total time 3498.8s
+-- 3516 s
+== f9_anch.py 0.52 1/50000 1/200
+  [4.842e-03, 7.263e-03] 2.0333e-05 1.139733 391.243 5001.65 0.19965 [0.94790165, 0.94806269]
+  [1.089e-02, 1.634e-02] 2.0622e-05 1.188284 380.515 4482.3 0.21802 [0.94790051, 0.94806384]
+  [2.451e-02, 3.677e-02] 2.1670e-05 1.267997 354.044 3593.53 0.250414 [0.94789636, 0.94806799]
+  [5.515e-02, 8.273e-02] 2.7155e-05 1.373048 305.18 2505.27 0.297608 [0.94787464, 0.94808971]
+  [8.273e-02, 9.620e-02] 2.9786e-05 1.200369 196.747 1152.1 0.218335 [0.94786422, 0.94810012]
+  total 589s
+-- 595 s
+== f9_x2.py 0.52
+  largest anchored constant term (1-q) rho^2 kappa c^2 e1(1,0) = 0.00368191
+  smallest M with S(B_M) in K_M (same engine envelopes): M_min <= 0.00264612
+[X2] theta2 = q Nc2 + (1-q) beta rho^2 max(T_an, T_tz) <= 0.30459048
+[verdict] theta_B < 1: True ; contraction radius: True ; K_M invariance: True  ->  PASS
+  => S has a unique fixed point Pi* in B = {||P - Pihat||_X <= 2.0e-5, ||P''|| <= 0.005}; ||Pi* - Pihat||_X <= 5.03005e-6 ; ||Pi*''|| <= 0.00264612   [Certified, given LEMMAS.md, CLOSE45.md and F95.md Lemmas LOC, TZ1']
+total 5.5s
+-- 6 s
+Thu Dec 10 00:49:35 UTC 2026

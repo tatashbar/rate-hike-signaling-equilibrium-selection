@@ -1,0 +1,15 @@
+# command: python -I p10_sanity.py
+full pool at 0: D=3.00 a=2.00 C=0.00  a/(D(D-2))=0.667  failing rates 0/800  none
+full pool at 0: D=3.00 a=2.90 C=0.00  a/(D(D-2))=0.967  failing rates 0/800  none
+full pool at 0: D=5.50 a=9.00 C=0.00  a/(D(D-2))=0.468  failing rates 0/800  none
+full pool at 0: D=2.50 a=1.00 C=0.00  a/(D(D-2))=0.800  failing rates 0/800  none
+full pool at 0: D=3.00 a=3.50 C=0.00  a/(D(D-2))=1.167  failing rates 20/800  first at r=1.169 (margin 0.0478, rounds 2, hull [1.000, 1.000]); range of failing r [-1.689, 1.689]
+full pool at 0: D=3.00 a=10.00 C=0.00  a/(D(D-2))=3.333  failing rates 74/800  first at r=0.4386 (margin 0.287, rounds 2, hull [1.000, 1.000]); range of failing r [-1.909, 1.909]
+full pool at 0: D=1.50 a=1.00 C=0.00  a/(D(D-2))=-1.333  failing rates 60/800  first at r=0.592 (margin 0.00897, rounds 2, hull [1.000, 1.000]); range of failing r [-1.871, 1.871]
+full pool at 0: D=3.00 a=2.00 C=0.50  a/(D(D-2))=0.667  failing rates 0/800  none
+full pool at 0: D=5.50 a=9.00 C=1.90  a/(D(D-2))=0.468  failing rates 0/800  none
+full pool at 0: D=5.50 a=9.00 C=0.10  a/(D(D-2))=0.468  failing rates 0/800  none
+full pool at 0: D=5.50 a=9.00 C=0.01  a/(D(D-2))=0.468  failing rates 0/800  none
+S19 window: D=1.50 a=1.00 C=0.050 b=0.10 delta=0.50  window (-0.1500, 0.2500): deterred at 0 of 41 window rates (the proposition says 0)
+S19 window: D=3.00 a=2.00 C=0.020 b=-0.20 delta=0.30  window (-0.4586, -0.1986): deterred at 0 of 41 window rates (the proposition says 0)
+S19 window: D=5.50 a=9.00 C=0.001 b=0.30 delta=0.10  window (0.8810, 0.9790): deterred at 0 of 41 window rates (the proposition says 0)

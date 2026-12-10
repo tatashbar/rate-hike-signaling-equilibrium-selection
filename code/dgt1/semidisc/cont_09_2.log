@@ -1,0 +1,6 @@
+{"rho": 0.9, "a": 1.0, "f": 2.15, "q": 0.17392917272758596, "error": "RuntimeError('ends miss the node: 1.017 2.001 vs 1.017')"}
+{"rho": 0.9, "a": 1.0, "f": 2.3, "q": 0.18344, "qs": 0.10101, "it": 120, "res": 2.609985436108353e-08, "Dmax": 1.1242881200399286, "Dm0max": 1.069608363133688, "slack": -0.12066009685531287, "bf_share_max": 0.9620000000000007, "kinds": ["anchor_hi", "anchor_lo", "node_D>1"], "secs": 344}
+{"rho": 0.9, "a": 1.0, "f": 2.45, "q": 0.19295, "qs": 0.10101, "it": 120, "res": 4.147915202978858e-08, "Dmax": 1.216953945769964, "Dm0max": 1.1407306442890413, "slack": -0.2395761107564236, "bf_share_max": 0.9538000000000008, "kinds": ["anchor_hi", "anchor_lo", "node_D>1"], "secs": 373}
+{"rho": 0.9, "a": 1.0, "f": 2.6, "q": 0.20246272253008013, "error": "RuntimeError('band regime at node: a<4D(D-1), D=1.2100')"}
+{"rho": 0.9, "a": 1.0, "f": 2.75, "q": 0.2119739057975782, "error": "RuntimeError('band regime at node: a<4D(D-1), D=1.2273')"}
+{"rho": 0.9, "a": 1.0, "f": 2.9, "q": 0.2214850890650762, "error": "RuntimeError('band regime at node: a<4D(D-1), D=1.2727')"}

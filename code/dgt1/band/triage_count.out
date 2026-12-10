@@ -1,0 +1,3 @@
+re-tested profiles: 743
+{'fails D1 (Prop PP)': 277, 'fails D1 (medium scan)': 386, 'fails D1 (dense scan)': 40, 'fails (fine d1)': 4, 'survives': 36}
+survivor shapes: {'pool|riley|K1': 14, 'riley|pool|K1': 7, 'riley|riley|K1': 8, 'pool|pool|K1': 7}

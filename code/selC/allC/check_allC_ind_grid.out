@@ -1,0 +1,6 @@
+(0.5, 0.3, 1) {'CD': 1.5, 'maxgain': np.float64(-0.013530722331265333), 'mismatch': 0, 'right_end_beyond_hi': 0}
+(0.5, 0.1, 1) {'CD': 0.25, 'maxgain': np.float64(-0.00401090716444444), 'mismatch': 0, 'right_end_beyond_hi': 0}
+(0.7, 0.6, 20) {'CD': 6.0, 'maxgain': np.float64(-0.024730457078652332), 'mismatch': 0, 'right_end_beyond_hi': 0}
+(0.95, 0.05, 2) {'CD': 0.056, 'maxgain': np.float64(-0.00047349933174753315), 'mismatch': 0, 'right_end_beyond_hi': 0}
+(0.2, 0.19, 0.05) {'CD': 19.0, 'maxgain': np.float64(-0.0035567651950657517), 'mismatch': 0, 'right_end_beyond_hi': 0}
+(0.5, 0.001, 1) {'CD': 0.002, 'maxgain': np.float64(-3.623387312967283e-05), 'mismatch': 0, 'right_end_beyond_hi': 0}

@@ -1,0 +1,43 @@
+it 0 err 2.12e+00  (1s)
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+it 5 err 1.36e-01  (48s)
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+it 10 err 5.49e-02  (111s)
+it 15 err 2.39e-02  (164s)
+it 20 err 1.19e-02  (216s)
+/usr/local/lib/python3.13/dist-packages/scipy/integrate/_ivp/radau.py:171: RuntimeWarning: divide by zero encountered in scalar divide
+  multiplier = h_abs / h_abs_old * (error_norm_old / error_norm) ** 0.25
+it 25 err 7.92e-03  (270s)
+it 30 err 5.15e-03  (322s)
+it 35 err 3.22e-03  (373s)
+it 40 err 1.95e-03  (425s)
+it 45 err 1.14e-03  (476s)
+it 50 err 6.53e-04  (528s)
+it 55 err 3.66e-04  (580s)
+it 60 err 2.02e-04  (633s)
+it 65 err 1.10e-04  (684s)
+it 70 err 5.93e-05  (739s)
+it 75 err 3.17e-05  (791s)
+it 80 err 1.69e-05  (842s)
+it 85 err 8.92e-06  (894s)
+it 90 err 4.69e-06  (948s)
+it 95 err 2.47e-06  (1001s)
+it 100 err 1.29e-06  (1056s)
+it 105 err 6.76e-07  (1111s)
+it 110 err 3.51e-07  (1167s)
+it 115 err 1.89e-07  (1225s)
+it 120 err 9.81e-08  (1281s)
+it 125 err 5.22e-08  (1338s)
+it 130 err 2.88e-08  (1395s)
+it 135 err 2.12e-08  (1451s)
+it 140 err 1.58e-08  (1507s)
+it 145 err 1.43e-08  (1562s)
+it 150 err 1.57e-08  (1615s)
+it 155 err 1.15e-08  (1669s)
+it 160 err 1.13e-08  (1722s)
+it 164 err 8.35e-09  (1765s)
+wrote /mnt/project-files/research/signaling-hikes/split/merge/r17_floor/out/sol_1_4_0.8_0.53_max_0.json err 8.350932889644724e-09 iters 164

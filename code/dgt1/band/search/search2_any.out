@@ -1,0 +1,18 @@
+0 Counter() Counter()
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: overflow encountered in exp
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: invalid value encountered in multiply
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:30: RuntimeWarning: overflow encountered in add
+  ok = (dm*sgn >= -1e-12) & (dr*sgn > -1e-12) & (np.abs(r[1:]) + np.abs(m[1:]) < 1e3)
+100 Counter({('2pool[none,hi,none]', 'D1-fail'): 24, ('2pool[none,lo,none]', 'D1-fail'): 4, ('2pool[none,lo,riley]', 'D1-fail'): 3, ('2pool[riley,hi,none]', 'D1-fail'): 2, ('2pool[none,hi,riley]', 'D1-fail'): 2, ('2pool[none,lo,riley]', 'iter-fail'): 1, ('2pool[riley,lo,riley]', 'D1-fail'): 1}) Counter({'D1-fail': 36, 'IC-fail': 10, 'iter-fail': 1})
+/mnt/attach/project-files/research/signaling-hikes/checks/code/dgt1_band/bandlib.py:18: RuntimeWarning: overflow encountered in multiply
+  X = (s.V[:, :, None]*(c[:, None]*np.exp(np.outer(s.w, t)))[None, :, :]).sum(1)
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:49: RuntimeWarning: overflow encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:49: RuntimeWarning: invalid value encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+200 Counter({('2pool[none,hi,none]', 'D1-fail'): 38, ('2pool[none,lo,none]', 'D1-fail'): 11, ('2pool[riley,hi,none]', 'D1-fail'): 5, ('2pool[none,hi,riley]', 'D1-fail'): 5, ('2pool[none,lo,riley]', 'D1-fail'): 4, ('2pool[none,lo,riley]', 'iter-fail'): 2, ('2pool[riley,lo,riley]', 'D1-fail'): 2, ('2pool[riley,hi,riley]', 'D1-fail'): 1, ('2pool[riley,lo,none]', 'D1-fail'): 1}) Counter({'D1-fail': 67, 'IC-fail': 25, 'iter-fail': 2})
+300 Counter({('2pool[none,hi,none]', 'D1-fail'): 47, ('2pool[none,lo,none]', 'D1-fail'): 23, ('2pool[riley,hi,none]', 'D1-fail'): 8, ('2pool[none,lo,riley]', 'D1-fail'): 6, ('2pool[none,hi,riley]', 'D1-fail'): 6, ('2pool[riley,lo,riley]', 'D1-fail'): 4, ('2pool[riley,hi,riley]', 'D1-fail'): 3, ('2pool[none,lo,riley]', 'iter-fail'): 2, ('2pool[riley,lo,none]', 'D1-fail'): 2, ('2pool[riley,lo,none]', 'iter-fail'): 1}) Counter({'D1-fail': 99, 'IC-fail': 37, 'iter-fail': 3})
+DONE Counter({('2pool[none,hi,none]', 'D1-fail'): 54, ('2pool[none,lo,none]', 'D1-fail'): 28, ('2pool[none,hi,none]', 'IC-fail'): 27, ('2pool[riley,hi,none]', 'D1-fail'): 10, ('2pool[none,hi,riley]', 'D1-fail'): 8, ('2pool[none,lo,riley]', 'D1-fail'): 6, ('2pool[riley,hi,none]', 'IC-fail'): 5, ('2pool[none,hi,riley]', 'IC-fail'): 5, ('2pool[riley,lo,riley]', 'D1-fail'): 4, ('2pool[riley,hi,riley]', 'D1-fail'): 4, ('2pool[riley,hi,riley]', 'IC-fail'): 4, ('2pool[none,lo,none]', 'IC-fail'): 3, ('2pool[none,lo,riley]', 'iter-fail'): 2, ('2pool[riley,lo,none]', 'D1-fail'): 2, ('2pool[riley,lo,none]', 'iter-fail'): 1})
+survivors with a hike lowering P inside the band: 0

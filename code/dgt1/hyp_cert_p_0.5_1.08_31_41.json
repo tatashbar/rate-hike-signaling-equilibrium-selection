@@ -1,0 +1,22 @@
+{
+ "rho": 0.5,
+ "f": 1.08,
+ "Np": 31,
+ "K": 41,
+ "r": 1e-10,
+ "x": "nodeN_x_0.5_1.08_31_41.npy",
+ "p_cells_initial": 160,
+ "depth_limit": 14,
+ "m_cells_per_side": 1500,
+ "cells_passed": 264,
+ "node_cells": 10,
+ "max_depth_used": 6,
+ "failures": 0,
+ "fail_examples": [],
+ "Dglob": [
+  1.0073086027087905,
+  1.021697337505155
+ ],
+ "secs": 37,
+ "all_priors_ok": true
+}

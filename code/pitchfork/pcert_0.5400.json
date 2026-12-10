@@ -1,0 +1,43 @@
+{
+ "f": 0.54,
+ "rho": 0.5,
+ "grid": "32/40",
+ "frozen_at": "centre",
+ "float_res": 1.6653345369377348e-16,
+ "full_krawczyk": [
+  [
+   1e-10,
+   false,
+   6.518189576518726
+  ],
+  [
+   1e-09,
+   false,
+   26.445541282741793
+  ]
+ ],
+ "odd_kraw_normB": 0.0006868754707218703,
+ "r": 3e-12,
+ "odd_krawczyk_ok": true,
+ "kraw_lhs_max": 2.914845016782342e-12,
+ "centre_odd_dev": 5e-324,
+ "counts_not_canonical": [],
+ "kinds": "lllllllllltttttttttttthhhhhhhhhh",
+ "sym_kinds": true,
+ "sym_nodes": true,
+ "sym_Wbar": true,
+ "sym_counts": true,
+ "n_frozen_counts": 12,
+ "impl_equiv_test_max": 3.3306690738754696e-16,
+ "max_width_DT": 0.00013803502130731518,
+ "odd_float": 0.5945368753963621,
+ "odd_bound": 0.5951704310985566,
+ "odd_k": 1024,
+ "even_float": [
+  0.9978382539283492,
+  0.0
+ ],
+ "even_bound": 0.9980343263174722,
+ "even_k": 4096,
+ "secs": 58.10112953186035
+}

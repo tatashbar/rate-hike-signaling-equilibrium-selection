@@ -1,0 +1,11 @@
+Prop 13: D=0.04 C=0.76 a=0.25 -> C/D=19.00, T=5.1957, Lambda=1.951
+core_verify pt: D=0.18 C=0.72 a=2 -> C/D=4.00, T=2.2496
+min T on D in [.01,.99], a in [.01,100]: 0.1236 at D=0.99 a=0.01
+ a=0.1: min_D T=0.681
+ a=0.5: min_D T=3.118
+ a=1: min_D T=2.474
+ a=2: min_D T=1.842
+ a=4: min_D T=1.300
+ a=10: min_D T=0.679
+ a=100: min_D T=0.125
+paper computed model, linear branch: max (C/D)/T = 0.1130 at rho=0.5 a=4 D=0.750 (C/D=0.2037, T=1.802)

@@ -1,0 +1,35 @@
+# command: python -I p03_switch_check.py
+a = 1.5  I = [-1, 1]  Dl in [0.517, 0.800]  min G' = 0.100
+Delta_0(lo) = 0.000e+00, Delta_0(hi) = 0.6181
+
+[1] switch game, Gamma_+ :
+  lambda range on (lo, hi]: [0.780533, 0.889475]  (band is (0.600000, 1)); lambda*(Dl(lo)) = 0.780476
+  min r' = 0.99402, min (r' - H') on grid = 0.18176  (>0: no backfire)
+  r(lo) - H(lo) = 0.00e+00;  r(hi) - rFI(hi) = 0.12500 (>0)
+  c_- , c_+ = 0.219497, 0.993919 ; H'(lo) = 0.616771 ; slope of play at lo (finite difference) = 0.994311
+
+[2] global IC: max over types of (own loss - best mimic loss) = 1.388e-17 (should be ~0)
+
+[3] off-path rates, switch game, Gamma_+ (gains must be <= 0, violations 0):
+  Gamma_+ below the range: D1/dominance violations = 0; max gain of end type under end belief = -2.500e-12; max gain of any type = -2.500e-12
+  Gamma_+ above the range: D1/dominance violations = 0; max gain of end type under end belief = -6.250e-07; max gain of any type = -6.250e-07
+
+[4] sup-distance between the D1 play of the eta-game and Gamma_+ of the switch game:
+  eta = -1e-01 (anchored): sup|r_eta - r_0| = 4.000e-02 ; sup|H_eta - H_0| = 1.0e-01
+  eta = -1e-02 (anchored): sup|r_eta - r_0| = 4.000e-03 ; sup|H_eta - H_0| = 1.0e-02
+  eta = -1e-03 (anchored): sup|r_eta - r_0| = 4.000e-04 ; sup|H_eta - H_0| = 1.0e-03
+  eta = -1e-04 (anchored): sup|r_eta - r_0| = 4.000e-05 ; sup|H_eta - H_0| = 1.0e-04
+  eta = -1e-05 (anchored): sup|r_eta - r_0| = 4.000e-06 ; sup|H_eta - H_0| = 1.0e-05
+  eta = +1e-05 (through-zero): sup|r_eta - r_0| = 2.195e-06 ; sup|H_eta - H_0| = 1.0e-05
+  eta = +1e-04 (through-zero): sup|r_eta - r_0| = 2.195e-05 ; sup|H_eta - H_0| = 1.0e-04
+  eta = +1e-03 (through-zero): sup|r_eta - r_0| = 2.195e-04 ; sup|H_eta - H_0| = 1.0e-03
+  eta = +1e-02 (through-zero): sup|r_eta - r_0| = 2.193e-03 ; sup|H_eta - H_0| = 1.0e-02
+  eta = +1e-01 (through-zero): sup|r_eta - r_0| = 2.167e-02 ; sup|H_eta - H_0| = 1.0e-01
+
+[5] other continuous increasing candidates at the switch game:
+  Gamma_-: lambda range [-1.8281, -0.8224]; increasing: True; r(hi) - rFI(hi) = -1.36228 (<0: top type gains at a higher rate with belief hi)
+     gain of type hi at rate -0.1595 under belief hi: 0.33432 (>0)
+  start at H(lo)+0.05: r(lo) - rFI(lo) = +0.0500 > 0, so type lo gains at a lower rate with belief lo: gain at rFI(lo) = 0.00625
+  start at H(lo)+0.01: r(lo) - rFI(lo) = +0.0100 > 0, so type lo gains at a lower rate with belief lo: gain at rFI(lo) = 0.00025
+  start at H(lo)-0.01: max(r - H) on I = -0.01000 (<0), r(hi) - rFI(hi) = -1.36753 (<0): fails at the top
+  start at H(lo)-0.05: max(r - H) on I = -0.05000 (<0), r(hi) - rFI(hi) = -1.39453 (<0): fails at the top

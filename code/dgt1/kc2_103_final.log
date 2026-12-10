@@ -1,0 +1,6 @@
+{"S": 400000, "secs": 3929, "width_P": 5.415736881175804e-08, "width_X": 5.415166774991321e-07, "mid_P": 2.848187935500235e-10, "mid_X": 2.834854573308121e-09}
+|A d| max 4.866944481621627e-07
+/mnt/attach/project-files/research/signaling-hikes/thm12-extend/neofisher/dyn/var_enc.py:208: RuntimeWarning: overflow encountered in divide
+  a_lo=np.where((w.lo>0)&(absD.lo>0),-_up(den.hi/_dn(_dn(w.lo*w.lo)*absD.lo)),-INF)
+{"r": 1.5e-06, "ok": true, "kappa": 0.14560381392447155, "max_rhs": 7.400259304888437e-07, "max_tail_term": 5.533516979962706e-07, "max_kappa_r": 2.1840572088692576e-07, "tail_max": 2.621077255075439e-07, "m0_bracket": [-0.004770573923760791, 0.0047705744079753485], "D_node_lo": 1.004162287323447, "D_gt_1": true, "kinds": "lllllllllllllllnhhhhhhhhhhhhhhh", "secs": 250}
+{"r": 2e-06, "ok": true, "kappa": 0.14772502743923296, "max_rhs": 8.193984185078252e-07, "max_tail_term": 5.902381660648711e-07, "max_kappa_r": 2.9545005487876137e-07, "tail_max": 2.7957984727472587e-07, "m0_bracket": [-0.004770573923760791, 0.0047705744079753485], "D_node_lo": 1.0041574099034514, "D_gt_1": true, "kinds": "lllllllllllllllnhhhhhhhhhhhhhhh", "secs": 224}

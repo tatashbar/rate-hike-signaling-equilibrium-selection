@@ -1,0 +1,15 @@
+B=0.9 C=0.72 a=2.0 D=0.1800 u-=0.01398 u+=0.77269 c-=0.73398 (<B: backfires on core)
+on-path rates: [-1.49272,-0.64781] U [-0.22019,0.22019] U [0.64781,1.49272]
+w(hi)-FI_w(hi)=4.6051e-02  FI_w(lo)-w(lo)=4.6051e-02
+IC: max_z U(z)-min_pairs L = 0.000e+00
+PBE failures 0, D1 failures 0 out of 1300 off-path rates
+  r=0.2591: survivors [-0.3  0.3]; deterring means [(np.float64(-0.3), np.float64(-0.1642))]
+  r=0.2979: survivors [-0.3  0.3]; deterring means [(np.float64(-0.3), np.float64(-0.1184))]
+  r=0.3368: survivors [-0.3  0.3]; deterring means [(np.float64(-0.3), np.float64(-0.0725))]
+  r=0.3757: survivors [-0.3  0.3]; deterring means [(np.float64(-0.3), np.float64(-0.0264))]
+  r=0.4146: survivors [-0.3  0.3]; deterring means [(np.float64(-0.3), np.float64(0.0198))]
+  r=0.4534: survivors [-0.3  0.3]; deterring means [(np.float64(-0.3), np.float64(0.0662))]
+  r=0.4923: survivors [-0.3  0.3]; deterring means [(np.float64(-0.3), np.float64(0.1127))]
+  r=0.5312: survivors [-0.3  0.3]; deterring means [(np.float64(-0.3), np.float64(0.1594))]
+  r=0.5701: survivors [-0.3  0.3]; deterring means [(np.float64(-0.3), np.float64(0.2061))]
+  r=0.6089: survivors [-0.3  0.3]; deterring means [(np.float64(-0.3), np.float64(0.253))]

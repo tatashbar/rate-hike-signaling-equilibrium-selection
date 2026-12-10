@@ -1,0 +1,88 @@
+\newlabel{csec:intro}{{1}{1}{Introduction}{section.1}{}}
+\newlabel{csec:MN}{{2}{3}{The discretized model $M_N$ and its certificates}{section.2}{}}
+\newlabel{app:MN}{{2.1}{3}{The model and the Krawczyk test}{subsection.2.1}{}}
+\newlabel{lem:krawPC}{{1}{3}{Krawczyk test for piecewise-$C^1$ maps}{lemma.1}{}}
+\newlabel{csec:MNcert}{{2.2}{5}{The certificates}{subsection.2.2}{}}
+\newlabel{thm:E}{{1}{5}{Certified discretized equilibrium}{theorem.1}{}}
+\newlabel{cor:batch}{{1}{6}{A batch across persistence and frozen-rate risk}{corollary.1}{}}
+\newlabel{cpar:symbreak}{{2.2}{7}{Symmetry breaking at $\rho =\tfrac 12$}{section*.10}{}}
+\newlabel{cpar:region}{{2.2}{8}{The region of multiplicity in $\rho $}{section*.11}{}}
+\newlabel{csec:Gcert}{{2.3}{8}{Forecast horizons in the gap}{subsection.2.3}{}}
+\newlabel{csec:cont}{{3}{9}{A priori bounds and the continuous map}{section.3}{}}
+\newlabel{app:apriori}{{3.1}{9}{A priori bounds in the gap}{subsection.3.1}{}}
+\newlabel{prop:I}{{1}{9}{A priori slope bound; conditional}{proposition.1}{}}
+\newlabel{cor:C}{{1}{10}{A conditional bound at $\rho =0.5$, $f=0.1$; not proved, not used}{claim.1}{}}
+\newlabel{app:cap}{{3.2}{10}{A computer-assisted analysis at $\rho =\tfrac 12$, $f=0.1$}{subsection.3.2}{}}
+\newlabel{lem:refl}{{2}{11}{Reflection}{lemma.2}{}}
+\newlabel{lem:G0}{{3}{11}{}{lemma.3}{}}
+\newlabel{thm:G}{{2}{11}{Schauder--Newton}{theorem.2}{}}
+\newlabel{lem:P}{{4}{12}{Two-sided $\lambda $ enclosure}{lemma.4}{}}
+\newlabel{lem:N}{{5}{12}{Contraction and lift-off}{lemma.5}{}}
+\newlabel{thm:F}{{3}{12}{Certified defect}{theorem.3}{}}
+\newlabel{lem:Bprime}{{6}{12}{From samples to a sup bound}{lemma.6}{}}
+\newlabel{prop:K}{{2}{12}{Certified discrete inverse}{proposition.2}{}}
+\newlabel{lem:Q}{{7}{13}{From the discrete to the continuous inverse}{lemma.7}{}}
+\newlabel{prop:C}{{3}{13}{Continuity}{proposition.3}{}}
+\newlabel{app:I}{{3.3}{13}{Proof of Proposition~\ref {prop:I}}{subsection.3.3}{}}
+\newlabel{app:C}{{3.4}{14}{Proof of Proposition~\ref {prop:C}}{subsection.3.4}{}}
+\newlabel{sec:numerics}{{4}{16}{Numerical evidence}{section.4}{}}
+\newlabel{tab:gap}{{1}{17}{Worst case over $a\in \{0.5,1,4\}$ and $f\in \{0.1,0.4,0.7,0.95\}$ in the gap (36 cases). Numerical. Sources: \src {code/project/r6\_gap.py}, \src {code/project/r7\_anderson.py}}{table.1}{}}
+\newlabel{tab:above}{{2}{17}{At and above $q^*$, $a=1$ (numerical; \src {code/project/r7\_anderson.py}, \src {code/project/r8\_qhat.py})}{table.2}{}}
+\newlabel{csec:fold}{{4.1}{17}{The linear branch: folds, the order of the thresholds and sweeps}{subsection.4.1}{}}
+\newlabel{fig:thresholds}{{1}{18}{Thresholds at $s=\tfrac 12$. Below $q_M$ the refined linear-stage equilibrium is conventional (proved); between $q_M$ and $q^*$ the slope conditions of Section~M\ref {M-sec:gap} hold in every computed case; $q_M=\infty $ for $\rho \le \bar \rho (\tfrac 12)=0.311$. Source: \src {code/closed_forms.py}}{figure.1}{}}
+\newlabel{csec:stagecert}{{5}{18}{Certified stage-game examples}{section.5}{}}
+\newlabel{prop:stretchbound}{{4}{20}{The rise along a backfiring stretch}{proposition.4}{}}
+\newlabel{prop:topgap}{{5}{21}{A D1 cap on the jump above a pool}{proposition.5}{}}
+\newlabel{cor:topgap}{{2}{22}{How much a stretch above a pool can backfire}{corollary.2}{}}
+\newlabel{csec:dgt1cert}{{6}{23}{The dynamic certificate for $D>1$}{section.6}{}}
+\newlabel{csec:Ttilde}{{6.1}{24}{The semi-discrete map: exact stage play}{subsection.6.1}{}}
+\newlabel{eq:lamODE}{{1}{24}{The semi-discrete map: exact stage play}{equation.1}{}}
+\newlabel{prop:Ttilde}{{6}{25}{Fixed points of $\tilde T$ with $D>1$; computer-assisted}{proposition.6}{}}
+\newlabel{tab:Ttilde}{{3}{26}{Certified fixed points of $\tilde T$ with $\Dl >1$, $a=1$, $N_p=31$. $\|\bar x-x_N\|$: sup-norm distance from the centre to the certified point of $M_N$ on the $31/41$ grid. $S$: validated steps per path for $d$; The Jacobian over the ball uses $S_J=2{,}000$ steps at $\rho =\tfrac 12$ and $8{,}000$ at $\rho =0.7$ and $4{,}000$ at $\rho =0.9$. $^{*}$Second-order enclosure; the rows at $\rho =\tfrac 12$ use the first-order one. $\Dl (m_0)$: lower bound at the central prior over the whole ball}{table.3}{}}
+\newlabel{csec:certcalib}{{7}{27}{Discretized fixed points at the uncovered calibration points}{section.7}{}}
+\newlabel{ctab:certcalib}{{4}{29}{Certified fixed points of $M_N'$ ($\beta =0.99$, $q=0.265$, $J=16$, $K=40$). $r$: radius of the Krawczyk box (smaller where $\kappa $ is small, since $\Delta $ magnifies an error in $\Pi $ by $\beta /\kappa $); t.z.: number of the $16$ node priors $p_j>0$ with through-zero play; band: $1/(1+a)$ rounded down; dev.: largest distance of $\Pi $ and of $X$ from the grid solution of Table~\ref {S-tab:gapcalib}, relative to their maxima. Bounds are rounded outward. The first row is the benchmark. Source: \src {code/gap_calib/cert/make_cert_table.py}, which reads the Krawczyk and read-off records of \src {code/gap_calib/cert/}}{table.4}{}}
+\newlabel{csec:gapB}{{8}{29}{Exact gap fixed points at another calibration ($s=\tfrac 45$, $\rho =\tfrac 12$, $a=1$, $f=0.4$ and $f=0.6$)}{section.8}{}}
+\newlabel{prop:gapB}{{7}{31}{Computer-assisted; calibration $s=\tfrac 45$, $\rho =\tfrac 12$, $a=1$, $f=0.4$; scaled units}{proposition.7}{}}
+\newlabel{prop:gapB06}{{8}{32}{Computer-assisted; calibration $s=\tfrac 45$, $\rho =\tfrac 12$, $a=1$, $f=0.6$; scaled units}{proposition.8}{}}
+\newlabel{prop:gapBreg}{{9}{32}{Computer-assisted, given the lemmas of the derivation notes, one of which is not proved; scaled units}{proposition.9}{}}
+\newlabel{cpar:gapBqM}{{8}{33}{A connected branch from $q_M$}{section*.42}{}}
+\newlabel{lem:DEFshift}{{8}{34}{Defect of a linear base point above its own risk}{lemma.8}{}}
+\newlabel{lem:DG}{{9}{34}{Direct glue}{lemma.9}{}}
+\newlabel{prop:gapBqM}{{10}{34}{Computer-assisted, given the lemmas of the derivation notes; calibration $s=\tfrac 45$, $\rho =\tfrac 12$, $a=1$; scaled units}{proposition.10}{}}
+\newlabel{csec:codemap}{{9}{37}{Code map}{section.9}{}}
+\newlabel{app:status}{{10}{41}{Status of each result}{section.10}{}}
+\newlabel{tab:status}{{7}{41}{Status of each numbered result. Proved: complete proof; ``identities checked in sympy'': the proof's identities are also checked in exact symbolic arithmetic, which checks them and does not replace the proof. Conditional: proved given hypotheses that are not proved. Certified: computer-assisted proof in outward-rounded interval arithmetic, for the discretized model $M_N$ unless the row says otherwise. Numerical: computed, not certified. Not proved: stated for reference and not used. The prefixes M and S mark the paper and its supplement; numbers without a prefix are those of this paper}{table.7}{}}
+\newlabel{csec:how}{{11}{47}{How this work was carried out}{section.11}{}}
+\newlabel{app:lemmas-f04}{{A}{48}{The lemmas behind Propositions~\ref {prop:gapB} and~\ref {prop:gapB06} and their proofs}{appendix.A}{}}
+\newlabel{app:f04-conv}{{A.1}{49}{Conventions and standing facts}{subsection.A.1}{}}
+\newlabel{app:f04-W}{{A.2}{50}{The window operator}{subsection.A.2}{}}
+\newlabel{lem:W}{{10}{50}{Window operator}{lemma.10}{}}
+\newlabel{app:f04-PC}{{A.3}{51}{Path calculus}{subsection.A.3}{}}
+\newlabel{lem:PC}{{11}{51}{Path calculus}{lemma.11}{}}
+\newlabel{eq:TZ3}{{2}{51}{Path calculus}{equation.2}{}}
+\newlabel{eq:TZ7}{{3}{51}{Path calculus}{equation.3}{}}
+\newlabel{eq:PCframe}{{4}{53}{Path calculus}{equation.4}{}}
+\newlabel{app:f04-TZ}{{A.4}{54}{Through-zero paths}{subsection.A.4}{}}
+\newlabel{lem:TZ}{{12}{54}{Through-zero paths}{lemma.12}{}}
+\newlabel{eq:TZ6}{{5}{55}{Through-zero paths}{equation.5}{}}
+\newlabel{eq:TZ8}{{6}{55}{Through-zero paths}{equation.6}{}}
+\newlabel{app:f04-ENV}{{A.5}{56}{Envelopes, uniform first variation and the switch priors}{subsection.A.5}{}}
+\newlabel{lem:ENV}{{13}{56}{Envelopes, uniform first variation, switch priors}{lemma.13}{}}
+\newlabel{app:f04-anch}{{A.6}{58}{The anchored kernel and the anchored rows}{subsection.A.6}{}}
+\newlabel{lem:AN}{{14}{59}{Anchored rows}{lemma.14}{}}
+\newlabel{app:f04-MV}{{A.7}{60}{The mean-value inequality on \texorpdfstring {$\mathcal K$}{K}}{subsection.A.7}{}}
+\newlabel{eq:SF}{{7}{60}{The mean-value inequality on \texorpdfstring {$\mathcal K$}{K}}{equation.7}{}}
+\newlabel{thm:MV}{{4}{60}{Mean-value inequality}{theorem.4}{}}
+\newlabel{cor:K}{{3}{60}{Invariance of the curvature bound}{corollary.3}{}}
+\newlabel{app:f04-R}{{A.8}{61}{Rigorous elementary functions}{subsection.A.8}{}}
+\newlabel{lem:R}{{15}{61}{Rigorous elementary functions}{lemma.15}{}}
+\newlabel{app:f04-L}{{A.9}{61}{The anchored sliver}{subsection.A.9}{}}
+\newlabel{lem:L}{{16}{62}{Layer}{lemma.16}{}}
+\newlabel{prop:sliver}{{11}{63}{Anchored sliver}{proposition.11}{}}
+\newlabel{app:f06}{{A.10}{64}{The second point, \texorpdfstring {$f=0.6$}{f=0.6}}{subsection.A.10}{}}
+\newlabel{lem:TZp}{{17}{64}{Sharper through-zero constants}{lemma.17}{}}
+\newlabel{lem:LOC}{{18}{64}{Radii that depend on the prior}{lemma.18}{}}
+\newlabel{ctab:gapB}{{5}{66}{Certified constants at the calibration of Proposition~\ref {prop:gapB}, $f=0.4$, all in scaled units ($\Pi _L$ is the linear profile). The scripts are in \src {code/gapeq/}; run each with \texttt {python3 -I} from that folder (\texttt {l4\_b1\_run.py}, \texttt {l4\_b2\_cert.py} and \texttt {l4\_b4\_anch.py} take 2 to 16 minutes, the others seconds). \texttt {l4\_b4\_x2.py 0.4} prints the same numbers as \texttt {l5\_b4\_x2.py 0.4}, except that its anchored suprema cover $A_0\ge 10^{-12}$ only}{table.5}{}}
+\newlabel{ctab:gapB06}{{6}{67}{Certified constants of Propositions~\ref {prop:gapB06} and~\ref {prop:gapBreg}, in scaled units. The scripts are in \src {code/gapeq/}; each runs with \texttt {python3 -I} from any folder, and the arguments of every recorded run are at the top of its \texttt {.out} file. \texttt {f9\_wrap.py} runs the unchanged scripts of Table~\ref {ctab:gapB} at $f=0.6$. The two runs behind the first rows take about $10$ and $15$ minutes, \texttt {f9\_anch.py} about three minutes, the others seconds}{table.6}{}}
+\newlabel{tab:tz}{{8}{68}{Constants of Lemma~\ref {lem:TZ} ($f=0.4$, scaled units; \src {code/gapeq/l5_b4_x2.py})}{table.8}{}}
+\newlabel{tab:layer}{{9}{68}{Constants of Lemma~\ref {lem:L} for the envelope $(\bar a,\bar b)$ and the $\delta $-ball (\src {code/gapeq/l5_sliver.py}); the other constants are the formulas of the lemma in these}{table.9}{}}

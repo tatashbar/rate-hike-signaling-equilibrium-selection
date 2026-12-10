@@ -1,0 +1,141 @@
+mn_selfcons.py: self-consistent step counts; Krawczyk at the cert_all radius; count constancy on the box; read-off (sub-cells=32)
+grid 32/40       counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.3385 r=1e-09 | existing box: counts const True dist 0.4535 allzeros True | new box: counts const True (match frozen) dist 0.4535 allzeros True dist 0.4535
+                 Pi' in [0.108513, 0.108538] = [0.53714, 0.53727] psi* | Ups=2.860e-04 psi* | z_min=0.656392 | D3iii cell +0.063906 sub(32) +0.065585 | PC_dev=1.30e-06 | X' >= 0.547879 (direct), 0.547854 (via z) | PASS (59s)
+    outer 0: counts used differ from start at -; Newton residuals ['1.1e-16']
+grid 32/80       counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.3503 r=1e-09 | existing box: counts const True dist 0.0037 allzeros True | new box: counts const True (match frozen) dist 0.0037 allzeros True dist 0.0036
+                 Pi' in [0.108524, 0.108539] = [0.53719, 0.53727] psi* | Ups=1.599e-04 psi* | z_min=0.656501 | D3iii cell +0.063917 sub(32) +0.065596 | PC_dev=1.84e-07 | X' >= 0.547977 (direct), 0.547962 (via z) | PASS (73s)
+    outer 0: counts used differ from start at -; Newton residuals ['8.3e-17']
+grid 48/60       counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.2939 r=1e-10 | existing box: counts const True dist 0.0158 allzeros True | new box: counts const True (match frozen) dist 0.0158 allzeros True dist 0.0158
+                 Pi' in [0.108518, 0.108539] = [0.53717, 0.53727] psi* | Ups=2.155e-04 psi* | z_min=0.656443 | D3iii cell +0.064501 sub(32) +0.065608 | PC_dev=3.81e-07 | X' >= 0.547925 (direct), 0.547904 (via z) | PASS (170s)
+    outer 0: counts used differ from start at -; Newton residuals ['5.6e-17']
+grid 64/40       counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.7247 r=1e-10 | existing box: counts const True dist 0.0064 allzeros True | new box: counts const True (match frozen) dist 0.0064 allzeros True dist 0.0064
+                 Pi' in [0.108509, 0.108539] = [0.53712, 0.53727] psi* | Ups=4.876e-04 psi* | z_min=0.656348 | D3iii cell +0.064782 sub(32) +0.065608 | PC_dev=1.28e-06 | X' >= 0.547839 (direct), 0.547809 (via z) | PASS (339s)
+    outer 0: counts used differ from start at -; Newton residuals ['1.1e-16']
+grid 64/80       counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.7511 r=1e-10 | existing box: counts const True dist 0.0131 allzeros True | new box: counts const True (match frozen) dist 0.0131 allzeros True dist 0.0130
+                 Pi' in [0.108521, 0.108539] = [0.53718, 0.53727] psi* | Ups=1.867e-04 psi* | z_min=0.656469 | D3iii cell +0.064794 sub(32) +0.065620 | PC_dev=1.64e-07 | X' >= 0.547948 (direct), 0.547930 (via z) | PASS (377s)
+    outer 0: counts used differ from start at -; Newton residuals ['1.1e-16']
+grid 64/160      counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.7650 r=1e-10 | existing box: counts const True dist 0.0011 allzeros True | new box: counts const True (match frozen) dist 0.0011 allzeros True dist 0.0011
+                 Pi' in [0.108526, 0.108539] = [0.53720, 0.53727] psi* | Ups=1.296e-04 psi* | z_min=0.656524 | D3iii cell +0.064800 sub(32) +0.065626 | PC_dev=2.26e-08 | X' >= 0.547998 (direct), 0.547985 (via z) | PASS (494s)
+    outer 0: counts used differ from start at -; Newton residuals ['1.1e-16']
+rho=0.5 f=0.1    counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.3385 r=1e-09 | existing box: counts const True dist 0.4535 allzeros True | new box: counts const True (match frozen) dist 0.4535 allzeros True dist 0.4535
+                 Pi' in [0.108513, 0.108538] = [0.53714, 0.53727] psi* | Ups=2.860e-04 psi* | z_min=0.656392 | D3iii cell +0.063906 sub(32) +0.065585 | PC_dev=1.30e-06 | X' >= 0.547879 (direct), 0.547854 (via z) | PASS (63s)
+    outer 0: counts used differ from start at -; Newton residuals ['1.1e-16']
+rho=0.5 f=0.4    counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.3872 r=1e-10 | existing box: counts const True dist 0.1173 allzeros True | new box: counts const True (match frozen) dist 0.1173 allzeros True dist 0.1173
+                 Pi' in [0.133347, 0.133728] = [0.66007, 0.66195] psi* | Ups=3.787e-03 psi* | z_min=0.805271 | D3iii cell +0.078395 sub(32) +0.080458 | PC_dev=8.32e-07 | X' >= 0.671924 (direct), 0.671544 (via z) | PASS (43s)
+    outer 0: counts used differ from start at -; Newton residuals ['1.1e-16']
+rho=0.5 f=0.7    counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.4258 r=1e-10 | existing box: counts const True dist 0.4517 allzeros True | new box: counts const True (match frozen) dist 0.4517 allzeros True dist 0.4517
+                 Pi' in [0.162085, 0.163743] = [0.80232, 0.81053] psi* | Ups=1.642e-02 psi* | z_min=0.974995 | D3iii cell +0.094898 sub(32) +0.097405 | PC_dev=4.10e-07 | X' >= 0.812910 (direct), 0.811252 (via z) | PASS (26s)
+    outer 0: counts used differ from start at -; Newton residuals ['1.9e-15']
+rho=0.5 f=0.95   counts converged (outer 1, 1 Newton steps, |dx|=2.9e-09) | Kraw PASS ratio=0.8500 r=1e-10 | existing box: counts const True dist 0.0030 allzeros True | new box: counts const True (match frozen) dist 0.0030 allzeros True dist 0.0030
+                 Pi' in [0.189413, 0.193429] = [0.93759, 0.95747] psi* | Ups=3.976e-02 psi* | z_min=1.133857 | D3iii cell +0.110329 sub(32) +0.113259 | PC_dev=8.45e-08 | X' >= 0.944444 (direct), 0.940428 (via z) | PASS (17s)
+    outer 0: counts used differ from start at -; Newton residuals ['2.9e-09', '1.7e-16']
+rho=0.7 f=0.1    counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.0283 r=1e-09 | existing box: counts const True dist 0.0085 allzeros True | new box: counts const True (match frozen) dist 0.0085 allzeros True dist 0.0085
+                 Pi' in [0.048370, 0.048404] = [0.33521, 0.33544] psi* | Ups=5.163e-04 psi* | z_min=0.196663 | D3iii cell +0.017142 sub(32) +0.019587 | PC_dev=2.75e-06 | X' >= 0.148293 (direct), 0.148259 (via z) | PASS (64s)
+    outer 0: counts used differ from start at -; Newton residuals ['1.1e-16']
+rho=0.7 f=0.4    counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.0406 r=1e-09 | existing box: counts const True dist 0.0235 allzeros True | new box: counts const True (match frozen) dist 0.0235 allzeros True dist 0.0235
+                 Pi' in [0.065335, 0.066081] = [0.45277, 0.45794] psi* | Ups=1.037e-02 psi* | z_min=0.262497 | D3iii cell +0.022822 sub(32) +0.026124 | PC_dev=2.12e-06 | X' >= 0.197161 (direct), 0.196415 (via z) | PASS (47s)
+    outer 0: counts used differ from start at -; Newton residuals ['1.3e-15']
+rho=0.7 f=0.7    counts converged (outer 1, 1 Newton steps, |dx|=2.7e-08) | Kraw PASS ratio=0.0681 r=1e-09 | existing box: counts const True dist 0.0555 allzeros True | new box: counts const True (match frozen) dist 0.0555 allzeros True dist 0.0555
+                 Pi' in [0.084829, 0.089183] = [0.58786, 0.61804] psi* | Ups=6.036e-02 psi* | z_min=0.330760 | D3iii cell +0.028551 sub(32) +0.032837 | PC_dev=1.42e-06 | X' >= 0.245932 (direct), 0.241577 (via z) | PASS (31s)
+    outer 0: counts used differ from start at -; Newton residuals ['2.7e-08', '4.7e-16']
+rho=0.7 f=0.95   counts converged (outer 1, 1 Newton steps, |dx|=5.1e-08) | Kraw PASS ratio=0.2406 r=1e-09 | existing box: counts const True dist 0.0659 allzeros True | new box: counts const True (match frozen) dist 0.0659 allzeros True dist 0.0659
+                 Pi' in [0.102714, 0.116326] = [0.71181, 0.80614] psi* | Ups=1.887e-01 psi* | z_min=0.384656 | D3iii cell +0.032849 sub(32) +0.038039 | PC_dev=7.13e-07 | X' >= 0.281942 (direct), 0.268331 (via z) | PASS (23s)
+    outer 0: counts used differ from start at -; Newton residuals ['4.8e-08', '1.4e-15']
+rho=0.9 f=0.1    counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.0005 r=1e-09 | existing box: counts const True dist 0.0126 allzeros True | new box: counts const True (match frozen) dist 0.0126 allzeros True dist 0.0126
+                 Pi' in [0.013339, 0.013364] = [0.11885, 0.11907] psi* | Ups=4.772e-04 psi* | z_min=0.027738 | D3iii cell -0.000680 sub(32) +0.002663 | PC_dev=4.25e-06 | X' >= 0.014399 (direct), 0.014374 (via z) | PASS (65s)
+    outer 0: counts used differ from start at -; Newton residuals ['1.5e-16']
+rho=0.9 f=0.4    counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.0009 r=1e-09 | existing box: counts const True dist 0.0085 allzeros True | new box: counts const True (match frozen) dist 0.0085 allzeros True dist 0.0085
+                 Pi' in [0.019736, 0.020355] = [0.17585, 0.18136] psi* | Ups=1.104e-02 psi* | z_min=0.039643 | D3iii cell -0.001186 sub(32) +0.003760 | PC_dev=3.87e-06 | X' >= 0.019906 (direct), 0.019288 (via z) | PASS (50s)
+    outer 0: counts used differ from start at -; Newton residuals ['3.6e-16']
+rho=0.9 f=0.7    counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.0012 r=1e-09 | existing box: counts const True dist 0.0568 allzeros True | new box: counts const True (match frozen) dist 0.0568 allzeros True dist 0.0568
+                 Pi' in [0.025836, 0.028449] = [0.23020, 0.25348] psi* | Ups=4.658e-02 psi* | z_min=0.050088 | D3iii cell -0.001794 sub(32) +0.004685 | PC_dev=3.46e-06 | X' >= 0.024252 (direct), 0.021639 (via z) | PASS (35s)
+    outer 0: counts used differ from start at -; Newton residuals ['4.2e-16']
+rho=0.9 f=0.95   counts converged (outer 1, 0 Newton steps, |dx|=0.0e+00) | Kraw PASS ratio=0.0017 r=1e-09 | existing box: counts const True dist 0.1185 allzeros True | new box: counts const True (match frozen) dist 0.1185 allzeros True dist 0.1185
+                 Pi' in [0.030676, 0.036421] = [0.27332, 0.32451] psi* | Ups=1.024e-01 psi* | z_min=0.058658 | D3iii cell -0.002396 sub(32) +0.005454 | PC_dev=3.07e-06 | X' >= 0.027982 (direct), 0.022237 (via z) | PASS (25s)
+    outer 0: counts used differ from start at -; Newton residuals ['6.1e-16']
+--- summary ---
+{
+ "grids": {
+  "all_pass": true,
+  "failures": [],
+  "slope_lo_min": 0.10850925991080348,
+  "slope_hi_max": 0.10853899776086193,
+  "L_over_psi_min": 0.5371208365584766,
+  "S_over_psi_max": 0.5372680389162673,
+  "Ups_over_psi_max": 0.00048757705267878516,
+  "z_min_min": 0.6563477719862364,
+  "D3iii_cell_min": 0.063906312821936,
+  "D3iii_sub_min": 0.06558487987457838,
+  "PC_dev_max": 1.2985929813691401e-06,
+  "Xslope_direct_min": 0.547838512075433,
+  "Xslope_via_z_min": 0.5478087742253744
+ },
+ "batch": {
+  "all_pass": true,
+  "failures": [],
+  "slope_lo_min": 0.013339142941923472,
+  "slope_hi_max": 0.19342879433083418,
+  "L_over_psi_min": 0.11885176361253798,
+  "S_over_psi_max": 0.9574725319376305,
+  "Ups_over_psi_max": 0.18865910905969924,
+  "z_min_min": 0.027737908625957312,
+  "D3iii_cell_min": -0.00239638286319651,
+  "D3iii_sub_min": 0.0026627414721293557,
+  "PC_dev_max": 4.248218567926011e-06,
+  "Xslope_direct_min": 0.014398765684033801,
+  "Xslope_via_z_min": 0.0143738158887615
+ },
+ "batch_rho_0.5": {
+  "D3iii_cell_min": 0.063906312821936,
+  "D3iii_sub_min": 0.06558487987457838,
+  "D3iii_cell_max": 0.1103291582568796,
+  "D3iii_sub_max": 0.11325913957629792
+ },
+ "batch_rho_0.7": {
+  "D3iii_cell_min": 0.0171423650239567,
+  "D3iii_sub_min": 0.01958657124974587,
+  "D3iii_cell_max": 0.0328487895928184,
+  "D3iii_sub_max": 0.03803907765130799
+ },
+ "batch_rho_0.9": {
+  "D3iii_cell_min": -0.00239638286319651,
+  "D3iii_sub_min": 0.0026627414721293557,
+  "D3iii_cell_max": -0.0006799653694738174,
+  "D3iii_sub_max": 0.00545358721349828
+ },
+ "counts_constant_all": true,
+ "min_dist_new_boxes": 0.0011363685791394573,
+ "min_dist_existing_boxes": 0.0011363685791394573
+}
+--- summary entries that differ from cert_all.json [old, new] ---
+{
+ "batch.slope_hi_max": [
+  0.19342888544849,
+  0.19342879433083418
+ ],
+ "batch.S_over_psi_max": [
+  0.9574729829700268,
+  0.9574725319376305
+ ],
+ "batch.Ups_over_psi_max": [
+  0.18865931726812252,
+  0.18865910905969924
+ ],
+ "batch_rho_0.5.D3iii_cell_max": [
+  0.1103291573670423,
+  0.1103291582568796
+ ],
+ "batch_rho_0.5.D3iii_sub_max": [
+  0.11325913869544142,
+  0.11325913957629792
+ ],
+ "batch_rho_0.7.D3iii_cell_max": [
+  0.03284878930514339,
+  0.0328487895928184
+ ],
+ "batch_rho_0.7.D3iii_sub_max": [
+  0.03803907724370303,
+  0.03803907765130799
+ ]
+}
+total 507s

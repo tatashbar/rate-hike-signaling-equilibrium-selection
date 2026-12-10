@@ -1,0 +1,5 @@
+a=  0.5: grid min 2.9663  limit D->0 2.9663  limit D->1 8.2426  inf=2.9663
+a=  1.0: grid min 2.4142  limit D->0 2.4142  limit D->1 inf  inf=2.4142
+a=  2.0: grid min 1.8214  limit D->0 1.8214  limit D->1 8.2426  inf=1.8214
+a=  4.0: grid min 1.2944  limit D->0 1.2944  limit D->1 2.0000  inf=1.2944
+a= 10.0: grid min 0.6764  limit D->0 0.7848  limit D->1 0.6764  inf=0.6764

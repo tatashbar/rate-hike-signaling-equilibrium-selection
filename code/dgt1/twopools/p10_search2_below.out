@@ -1,0 +1,12 @@
+# command: python -I p10_search2.py below 3000 601 NPROC (NPROC at most 4; not recorded)
+mode=below draws=3000 seed=601 time=105s
+  first failure window        : 2966
+  first failure outside       : 31
+  first failure window-dense  : 0
+  first failure outside-dense : 0
+  first failure SURVIVES      : 3
+  regime a > D(D-2): 0 draws, 0 survive
+  regime a < D(D-2): 3000 draws, 3 survive
+  SURVIVES D=5.0324 a=5.6017 C=3.7105 b=-0.02074 delta=2.180e-04 a/(D(D-2))=0.367
+  SURVIVES D=6.4328 a=6.3642 C=3.6219 b=-0.01633 delta=6.222e-06 a/(D(D-2))=0.223
+  SURVIVES D=4.7871 a=4.0413 C=3.8485 b=+0.04096 delta=9.378e-04 a/(D(D-2))=0.303

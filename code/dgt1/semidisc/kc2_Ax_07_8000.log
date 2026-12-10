@@ -1,0 +1,3 @@
+/mnt/attach/project-files/research/signaling-hikes/thm12-extend/neofisher/dyn/var_enc.py:208: RuntimeWarning: overflow encountered in divide
+  a_lo=np.where((w.lo>0)&(absD.lo>0),-_up(den.hi/_dn(_dn(w.lo*w.lo)*absD.lo)),-INF)
+S 8000 normA 174.6041329932053 kappa point 0.5360920675354299 max width DT 0.01148316484032963 651 s

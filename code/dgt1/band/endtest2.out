@@ -1,0 +1,10 @@
+{('end', True): 20, ('interior', False): 8, ('end', False): 1, ('full', True): 4, ('full', False): 3}
+profiles failing at cFI*end: 24
+1075 end -1.0 other types surviving D1: 0 end gain at own belief: 0.2409
+1075 end 0.8699738503410146 other types surviving D1: 0 end gain at own belief: 0.0223
+1068 end -1.0 other types surviving D1: 0 end gain at own belief: 0.2437
+1068 end 1.433839904939997 other types surviving D1: 0 end gain at own belief: 0.1277
+1039 end -1.0 other types surviving D1: 0 end gain at own belief: 26.3590
+1039 end 1.9760493863033013 other types surviving D1: 3985 end gain at own belief: 1.1389
+1074 end -1.0 other types surviving D1: 0 end gain at own belief: 0.2157
+1074 end 1.0 other types surviving D1: 0 end gain at own belief: -0.0875

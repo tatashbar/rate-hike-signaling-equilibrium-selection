@@ -1,0 +1,4 @@
+engine #1 [9402547/10000000, 94164907/100000000]: recomputed, identical to stored: True [746s]
+ball 29 (D = 37638381/40000000): recomputed ok True, theta 0.822324, lhs 2.799885e-05 <= r 7/250000; identical to stored: False ['RmT', 'RmTp', 'eta', 'etaQ', 'lhs', 'hmax', 'etabar'] [942s]
+ball 30 (D = 94096977/100000000): recomputed ok True, theta 0.822346, lhs 2.799618e-05 <= r 7/250000; identical to stored: False ['RmTp', 'theta', 'lhs', 's2', 'NanU', 'hmax'] [1127s]
+[verdict] s6g balls [29, 30] re-certified and identical: False

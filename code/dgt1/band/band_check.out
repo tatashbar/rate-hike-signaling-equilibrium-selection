@@ -1,0 +1,4 @@
+sympy identities: ok
+closed form of zeta(1): 2000 draws (1080 complex case), max rel. error 1.1e-26, range [0.109, 1.000]
+jump lemma, with r1 <= (1+C)z: 164363 cases, 0 where inflation does not rise
+jump lemma, with (1+C)z < r1 < r_FI(z) in place of r1 <= (1+C)z: 82977 cases, 10142 where inflation does not rise

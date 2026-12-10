@@ -1,0 +1,25 @@
+# command: python -I p10_survivor_check.py D a C b delta (the profile printed in the next line, with unrounded values; the command line was not recorded)
+D=5.6714 a=11.4809 C=1.9472 b=-0.00030 delta=4.101e-05  a/(D(D-2))=0.551  wA=-0.00087126 rA=-0.97476334 rB=0.97247767 types=1210
+  rB - delta*[1e-8..1], 500 log-spaced      :  500 rates, not deterred at    0 ; largest margin -96.57 (deterred iff <= 0)
+  rB - delta*[1..1e4], 300 log-spaced       :  300 rates, not deterred at    0 ; largest margin -73.55 (deterred iff <= 0)
+  rA + delta*[1e-8..1], 500 log-spaced      :  500 rates, not deterred at    0 ; largest margin -96.75 (deterred iff <= 0)
+  rA + delta*[1..1e4], 300 log-spaced       :  300 rates, not deterred at    0 ; largest margin -73.71 (deterred iff <= 0)
+  interior of the gap, 4000 equally spaced  : 4000 rates, not deterred at    0 ; largest margin -48.82 (deterred iff <= 0)
+  above rB by [1e-12..30], 600 log-spaced   :  600 rates, not deterred at    0 ; largest margin -0.5377 (deterred iff <= 0)
+  below rA by [1e-12..30], 600 log-spaced   :  600 rates, not deterred at    0 ; largest margin -0.578 (deterred iff <= 0)
+  variant: deleting type over types in play, tolerance 1e-11: 1340 rates, not deterred at 0
+  variant: deleting type over I, tolerance 1e-09: 1340 rates, not deterred at 0
+  variant: deleting type over I, tolerance 1e-13: 1340 rates, not deterred at 0
+TOTAL not deterred (main run): 0
+D=5.5048 a=10.6173 C=1.9846 b=-0.00083 delta=7.292e-05  a/(D(D-2))=0.550  wA=-0.00232116 rA=-0.99544477 rB=0.98922815 types=1210
+  rB - delta*[1e-8..1], 500 log-spaced      :  500 rates, not deterred at    0 ; largest margin -95.01 (deterred iff <= 0)
+  rB - delta*[1..1e4], 300 log-spaced       :  300 rates, not deterred at    0 ; largest margin -58.26 (deterred iff <= 0)
+  rA + delta*[1e-8..1], 500 log-spaced      :  500 rates, not deterred at    0 ; largest margin -95.47 (deterred iff <= 0)
+  rA + delta*[1..1e4], 300 log-spaced       :  300 rates, not deterred at    0 ; largest margin -58.62 (deterred iff <= 0)
+  interior of the gap, 4000 equally spaced  : 4000 rates, not deterred at    0 ; largest margin -48.2 (deterred iff <= 0)
+  above rB by [1e-12..30], 600 log-spaced   :  600 rates, not deterred at    0 ; largest margin -0.308 (deterred iff <= 0)
+  below rA by [1e-12..30], 600 log-spaced   :  600 rates, not deterred at    0 ; largest margin -0.4035 (deterred iff <= 0)
+  variant: deleting type over types in play, tolerance 1e-11: 1340 rates, not deterred at 0
+  variant: deleting type over I, tolerance 1e-09: 1340 rates, not deterred at 0
+  variant: deleting type over I, tolerance 1e-13: 1340 rates, not deterred at 0
+TOTAL not deterred (main run): 0
