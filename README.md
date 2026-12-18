@@ -1,6 +1,6 @@
 # When Does a Rate Hike Backfire? Equilibrium Selection in a Sticky-Price Signaling Game with Frozen-Rate Risk
 
-Tohid Atashbar. Version v1.0, 10 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v1.1, 18 December 2026. Not yet peer reviewed.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25051702 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25051703 .
 
@@ -33,6 +33,21 @@ Limits. The paper does not show that the refined equilibrium is conventional at 
 given a stated hypothesis, what is certified by computer, what is only computed, and what is open; the note in
 `openproblems/` states the open problems.
 
+## Changes in version 1.1
+
+Version 1.1 (18 December 2026) changes only the paper. Its section on related literature now says that the
+selection results of the paper are about its game in the rate and are not claimed for the whole class of quadratic
+signaling games of Weng, Wu and Yin (Journal of Economic Theory, 2023), where selection by iterated D1 among pure-strategy equilibria fails: Fan Wu (private communication, December 2026) has shown that the two conditions of their Theorem 1 are insufficient for iterated D1 to uniquely select the linear Riley equilibrium, since there exists a continuous, nondecreasing, partially pooling pure-strategy PBE (perfect Bayesian equilibrium) that survives every round of D1, even under a continuous prior density bounded away from zero and infinity and pointwise belief consistency.
+The paper says why this does not touch its own selection by iterated D1 (Theorem 4): the loss in its stage game
+has a term in the product of the rate and the public belief, which their class does not have, the two games agree
+on separating play only after a change of variable that depends on the belief, and a D1 deviation fixes the rate.
+The same scope is noted after Theorem 4 and in the last section, and the paper thanks Fan Wu. The first sentence
+of the section "How this work was carried out" now says "along with his own AI modeling tool" where it said
+"inside". No statement, proof, number, certificate or program has changed, and the numbering of the statements is
+the same as in version 1.0. The supplement, the companion and the note on open problems are unchanged and keep the
+version line of version 1.0; `main/main_labels.aux` holds the label lines of the new build of the paper (only page
+numbers differ).
+
 ## How to run
 
 Python 3 with NumPy, SciPy, SymPy and mpmath. Each program is run from its own folder inside `code/`.
@@ -51,7 +66,7 @@ reference lists are written out in the sources, so no bibliography program is ne
 ## How this work was carried out
 
 The modeling work in this paper was carried out by the author with the use of two AI systems, Claude Fable 5.2
-(Anthropic) and Astra 6.2 (OpenAI), inside his own AI modeling tool, Economic Modeling Studio ("The Studio"),
+(Anthropic) and Astra 6.2 (OpenAI), along with his own AI modeling tool, Economic Modeling Studio ("The Studio"),
 https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance;
 see the section of that name in the paper. The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to separate AI-assisted checks of the arguments, with corrections where needed. The author is responsible for the content and for any errors.
 
