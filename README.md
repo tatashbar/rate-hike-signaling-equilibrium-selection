@@ -1,8 +1,8 @@
 # When Does a Rate Hike Backfire? Equilibrium Selection in a Sticky-Price Signaling Game with Frozen-Rate Risk
 
-Tohid Atashbar. Version v1.1, 18 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v1.2, 19 December 2026. Not yet peer reviewed.
 
-Archived on Zenodo: https://doi.org/10.5281/zenodo.25051702 (all versions). Version 1.1: https://doi.org/10.5281/zenodo.25391825 . Version 1.0: https://doi.org/10.5281/zenodo.25051703 .
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25051702 (all versions). Version 1.2: (added after the release). Version 1.1: https://doi.org/10.5281/zenodo.25391825 . Version 1.0: https://doi.org/10.5281/zenodo.25051703 .
 
 ## What this is
 
@@ -26,12 +26,19 @@ fundamental news in policy surprises, about 30% at the share the data suggest (o
 that next period's rate is frozen weakens hikes further but, with linear stage play, does not reverse them below
 a threshold that is given in closed form. Above that threshold the result rests on slope conditions that hold in
 every computed case (numerical) and are certified in interval arithmetic only for a discretized model, with no
-proved bound on its distance from the model of the paper. A hike can backfire at liftoff from a hard floor and when a slope coefficient exceeds one. The
-current-quarter output nowcast, and not later forecasts, separates the equilibria.
+proved bound on its distance from the model of the paper. A hike can backfire at liftoff from a hard floor and when a slope coefficient exceeds one. Without
+frozen-rate risk the current-quarter output nowcast, not later forecasts, separates the selected equilibrium
+from the backfiring linear equilibrium of the same stage game. Beyond that case it is not a general test: it falls
+in the selected equilibrium with linear stage play, but it can also fall in a backfiring equilibrium, with
+frozen-rate risk or in an expectation trap.
 
 Limits. The paper does not show that the refined equilibrium is conventional at every frozen-rate risk. Below the threshold the result is proved for linear stage play and for outcome functions without a constant term. Above it, the result for the continuous model is conditional on slope conditions; for the computed model it is not proved that an equilibrium exists there, nor that the conditions hold at one. There the evidence is a floating-point solution in 36 cases and certificates for a discretized model, and no error bound from the discretized model to the continuous one is proved. The computer-assisted fixed points of the continuous map are at another calibration, with five uniform shock components and not two, at one persistence and one output weight; the connected branch there covers the first 49.2 percent of the interval of frozen-rate risk between the closed-form threshold and the upper threshold of the paper (the gap), and two further points beyond it are separate and not joined to it. Some of the lemmas behind these computer-assisted results are written out only in the derivation notes of the code archive, and one of them is a hypothesis that is not proved. The correctness of the interval library, of the compiler and of the hardware is assumed. The programs that produce the numerical evidence and the figures carry no guarantee. Uniqueness, where a certificate gives it, is local; for the map with exact stage play at the five points where the slope coefficient exceeds one only existence is certified, on two short intervals of priors only given a theorem and a lemma proved in a derivation note of the code archive, and the enclosure code has not been checked by a second program; at low persistence the discretized model has further equilibria, which D1 does not distinguish, and no hike backfires in those that are certified. Selection by D1 among all equilibria is proved in the stage game when output expectations do not respond and the belief coefficient is below one. When they respond, one round of D1 leaves equilibria with a pool in which a hike backfires at a jump; iterated D1 removes them, and this is proved only among pure-strategy equilibria, under a condition on off-path beliefs and for a prior density bounded away from zero and infinity. Without frozen-rate risk the uniqueness of the equilibrium of the dynamic model is proved among Markov equilibria with affine outcome functions and linear refined stage play, and beyond them only in a small ball with conventional stage play taken as given. Above the threshold, also when the slope conditions hold, the play is the D1 play among continuous increasing separating profiles only; with pools and jumps, iterated D1 selects it under a condition that is checked numerically and not at the top of a pool. Frozen-rate risk is independent over time, symmetric and independent of the state: with a floor that binds on one side only the signs are numerical and later output forecasts can fall, and with persistent constrained spells the reduction holds only inside a bound that the observed persistence violates at a shock persistence of 0.8. With a hard floor on the current rate, and when the slope coefficient exceeds one, refined play can backfire and D1 does not select; the dynamic examples there are for zero persistence and for the discretized model. With Gaussian shocks every rate is on the equilibrium path, D1 does not select, and there are linear Markov equilibria in which a hike backfires; the selection results need bounded shocks. The information structure is one unobserved fundamental and one policy shock with linear conditional expectations; nothing is shown for persistent or cost-push private information or for shock components that are not log-concave. The calibration numbers are illustrations and not estimates, and the output weight is not calibrated. The last section of the paper lists, result by result, what is proved, what is proved
 given a stated hypothesis, what is certified by computer, what is only computed, and what is open; the note in
 `openproblems/` states the open problems.
+
+## Changes in version 1.2
+
+Version 1.2 (19 December 2026) restricts the statement on the current-quarter output nowcast in the abstract, Section 1, Remark 4 and Section 9 of the paper, and in one sentence of the supplement, to the cases the text proves, and adds to Remark 4 an exact condition and two examples. No other result changed.
 
 ## Changes in version 1.1
 
